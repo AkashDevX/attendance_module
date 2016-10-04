@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type='text/xsl' href='_UpgradeReport_Files/UpgradeReport.xslt'?><UpgradeLog>
+<Properties><Property Name="Solution" Value="cc_attendance">
+</Property><Property Name="Solution File" Value="C:\Documents and Settings\Administrator\Desktop\Attendance\cc_attendance\cc_attendance.sln">
+</Property><Property Name="User Options File" Value="C:\Documents and Settings\Administrator\Desktop\Attendance\cc_attendance\cc_attendance.suo">
+</Property><Property Name="Date" Value="Thursday, October 22, 2009">
+</Property><Property Name="Time" Value="8:15 AM">
+</Property></Properties><Event ErrorLevel="0" Project="" Source="cc_attendance.sln" Description="File successfully backed up as C:\Documents and Settings\Administrator\Desktop\Attendance\cc_attendance\Back_Up\Backup\cc_attendance.sln">
+</Event><Event ErrorLevel="0" Project="" Source="cc_attendance.suo" Description="File successfully backed up as C:\Documents and Settings\Administrator\Desktop\Attendance\cc_attendance\Back_Up\Backup\cc_attendance.suo">
+</Event><Event ErrorLevel="0" Project="cc_attendance" Source="cc_attendance\cc_attendance.csproj" Description="Project file successfully backed up as C:\Documents and Settings\Administrator\Desktop\Attendance\cc_attendance\Back_Up\Backup\cc_attendance\cc_attendance.csproj">
+</Event><Event ErrorLevel="0" Project="cc_attendance" Source="cc_attendance\cc_attendance.csproj.user" Description="Project user file successfully backed up as C:\Documents and Settings\Administrator\Desktop\Attendance\cc_attendance\Back_Up\Backup\cc_attendance\cc_attendance.csproj.user">
+</Event><Event ErrorLevel="0" Project="cc_attendance" Source="cc_attendance\AssemblyInfo.cs" Description="File successfully backed up as C:\Documents and Settings\Administrator\Desktop\Attendance\cc_attendance\Back_Up\Backup\cc_attendance\AssemblyInfo.cs">
+</Event><Event ErrorLevel="0" Project="cc_attendance" Source="cc_attendance\Form1.cs" Description="File successfully backed up as C:\Documents and Settings\Administrator\Desktop\Attendance\cc_attendance\Back_Up\Backup\cc_attendance\Form1.cs">
+</Event><Event ErrorLevel="0" Project="cc_attendance" Source="cc_attendance\App.config" Description="File successfully backed up as C:\Documents and Settings\Administrator\Desktop\Attendance\cc_attendance\Back_Up\Backup\cc_attendance\App.config">
+</Event><Event ErrorLevel="0" Project="cc_attendance" Source="cc_attendance\App.ico" Description="File successfully backed up as C:\Documents and Settings\Administrator\Desktop\Attendance\cc_attendance\Back_Up\Backup\cc_attendance\App.ico">
+</Event><Event ErrorLevel="0" Project="cc_attendance" Source="cc_attendance\Form1.resx" Description="File successfully backed up as C:\Documents and Settings\Administrator\Desktop\Attendance\cc_attendance\Back_Up\Backup\cc_attendance\Form1.resx">
+</Event><Event ErrorLevel="0" Project="cc_attendance" Source="cc_attendance\cc_attendance.csproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="cc_attendance" Source="cc_attendance\cc_attendance.csproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="cc_attendance_test" Source="cc_attendance_test\cc_attendance_test.csproj" Description="Project file successfully backed up as C:\Documents and Settings\Administrator\Desktop\Attendance\cc_attendance\Back_Up\Backup\cc_attendance_test\cc_attendance_test.csproj">
+</Event><Event ErrorLevel="0" Project="cc_attendance_test" Source="cc_attendance_test\cc_attendance_test.csproj.user" Description="Project user file successfully backed up as C:\Documents and Settings\Administrator\Desktop\Attendance\cc_attendance\Back_Up\Backup\cc_attendance_test\cc_attendance_test.csproj.user">
+</Event><Event ErrorLevel="0" Project="cc_attendance_test" Source="cc_attendance_test\AssemblyInfo.cs" Description="File successfully backed up as C:\Documents and Settings\Administrator\Desktop\Attendance\cc_attendance\Back_Up\Backup\cc_attendance_test\AssemblyInfo.cs">
+</Event><Event ErrorLevel="0" Project="cc_attendance_test" Source="cc_attendance_test\Form1.cs" Description="File successfully backed up as C:\Documents and Settings\Administrator\Desktop\Attendance\cc_attendance\Back_Up\Backup\cc_attendance_test\Form1.cs">
+</Event><Event ErrorLevel="0" Project="cc_attendance_test" Source="cc_attendance_test\App.ico" Description="File successfully backed up as C:\Documents and Settings\Administrator\Desktop\Attendance\cc_attendance\Back_Up\Backup\cc_attendance_test\App.ico">
+</Event><Event ErrorLevel="0" Project="cc_attendance_test" Source="cc_attendance_test\Form1.resx" Description="File successfully backed up as C:\Documents and Settings\Administrator\Desktop\Attendance\cc_attendance\Back_Up\Backup\cc_attendance_test\Form1.resx">
+</Event><Event ErrorLevel="0" Project="cc_attendance_test" Source="cc_attendance_test\cc_attendance_test.csproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="cc_attendance_test" Source="cc_attendance_test\cc_attendance_test.csproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="" Source="cc_attendance.sln" Description="Solution converted successfully">
+</Event><Event ErrorLevel="3" Project="" Source="cc_attendance.sln" Description="Converted">
+</Event><Event ErrorLevel="0" Project="cc_attendance" Source="cc_attendance\cc_attendance.csproj" Description="Scan complete: Upgrade not required for project files.">
+</Event><Event ErrorLevel="0" Project="cc_attendance_test" Source="cc_attendance_test\cc_attendance_test.csproj" Description="Scan complete: Upgrade not required for project files.">
+</Event></UpgradeLog>

@@ -1,0 +1,1 @@
+    USERID   Department Name           No.           Date/Time           Clock-in/out Device ID   Machine Name                   ID Number            

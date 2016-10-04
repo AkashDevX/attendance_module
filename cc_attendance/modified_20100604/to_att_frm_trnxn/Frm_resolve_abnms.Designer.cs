@@ -1,0 +1,472 @@
+namespace cc_attendance.att_frm_trnxn
+{
+    partial class Frm_resolve_abnms
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.label1 = new System.Windows.Forms.Label();
+            this.label2 = new System.Windows.Forms.Label();
+            this.cmb_abtype = new System.Windows.Forms.ComboBox();
+            this.cmb_empname = new System.Windows.Forms.ComboBox();
+            this.dg_abnmgrid = new System.Windows.Forms.DataGridView();
+            this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.btn_clear = new System.Windows.Forms.Button();
+            this.dtp_indate = new System.Windows.Forms.DateTimePicker();
+            this.dtp_out = new System.Windows.Forms.DateTimePicker();
+            this.label3 = new System.Windows.Forms.Label();
+            this.btn_exit = new System.Windows.Forms.Button();
+            this.btn_cancel = new System.Windows.Forms.Button();
+            this.btn_save = new System.Windows.Forms.Button();
+            this.txt_outtime = new System.Windows.Forms.TextBox();
+            this.txt_outdate = new System.Windows.Forms.TextBox();
+            this.txt_intime = new System.Windows.Forms.TextBox();
+            this.txt_indate = new System.Windows.Forms.TextBox();
+            this.cmb_wrkrule = new System.Windows.Forms.ComboBox();
+            this.txt_emp_name = new System.Windows.Forms.TextBox();
+            this.txt_seq = new System.Windows.Forms.TextBox();
+            this.groupBox2 = new System.Windows.Forms.GroupBox();
+            this.btn_acpt = new System.Windows.Forms.Button();
+            this.btn_ch_in = new System.Windows.Forms.Button();
+            this.btn_quikad = new System.Windows.Forms.Button();
+            this.btn_repro = new System.Windows.Forms.Button();
+            this.btn_ins_in = new System.Windows.Forms.Button();
+            this.btn_remove = new System.Windows.Forms.Button();
+            this.btn_ins_out = new System.Windows.Forms.Button();
+            this.btn_ch_out = new System.Windows.Forms.Button();
+            this.btn_ch_rule = new System.Windows.Forms.Button();
+            this.btn_selall = new System.Windows.Forms.Button();
+            ((System.ComponentModel.ISupportInitialize)(this.dg_abnmgrid)).BeginInit();
+            this.groupBox1.SuspendLayout();
+            this.groupBox2.SuspendLayout();
+            this.SuspendLayout();
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Location = new System.Drawing.Point(32, 16);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(88, 13);
+            this.label1.TabIndex = 0;
+            this.label1.Text = "Abnormality Type";
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Location = new System.Drawing.Point(453, 16);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(35, 13);
+            this.label2.TabIndex = 1;
+            this.label2.Text = "Name";
+            // 
+            // cmb_abtype
+            // 
+            this.cmb_abtype.BackColor = System.Drawing.SystemColors.Window;
+            this.cmb_abtype.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.cmb_abtype.FormattingEnabled = true;
+            this.cmb_abtype.Location = new System.Drawing.Point(144, 16);
+            this.cmb_abtype.Name = "cmb_abtype";
+            this.cmb_abtype.Size = new System.Drawing.Size(300, 21);
+            this.cmb_abtype.TabIndex = 2;
+            this.cmb_abtype.SelectedIndexChanged += new System.EventHandler(this.cmb_abtype_SelectedIndexChanged);
+            // 
+            // cmb_empname
+            // 
+            this.cmb_empname.BackColor = System.Drawing.SystemColors.Window;
+            this.cmb_empname.Enabled = false;
+            this.cmb_empname.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.cmb_empname.FormattingEnabled = true;
+            this.cmb_empname.Location = new System.Drawing.Point(494, 16);
+            this.cmb_empname.Name = "cmb_empname";
+            this.cmb_empname.Size = new System.Drawing.Size(399, 21);
+            this.cmb_empname.TabIndex = 3;
+            this.cmb_empname.SelectedIndexChanged += new System.EventHandler(this.cmb_empname_SelectedIndexChanged);
+            // 
+            // dg_abnmgrid
+            // 
+            this.dg_abnmgrid.AllowUserToAddRows = false;
+            this.dg_abnmgrid.AllowUserToDeleteRows = false;
+            this.dg_abnmgrid.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dg_abnmgrid.Location = new System.Drawing.Point(28, 105);
+            this.dg_abnmgrid.Name = "dg_abnmgrid";
+            this.dg_abnmgrid.Size = new System.Drawing.Size(865, 297);
+            this.dg_abnmgrid.TabIndex = 4;
+            // 
+            // groupBox1
+            // 
+            this.groupBox1.Controls.Add(this.btn_clear);
+            this.groupBox1.Controls.Add(this.dtp_indate);
+            this.groupBox1.Controls.Add(this.dtp_out);
+            this.groupBox1.Controls.Add(this.label3);
+            this.groupBox1.Controls.Add(this.btn_exit);
+            this.groupBox1.Controls.Add(this.btn_cancel);
+            this.groupBox1.Controls.Add(this.btn_save);
+            this.groupBox1.Controls.Add(this.txt_outtime);
+            this.groupBox1.Controls.Add(this.txt_outdate);
+            this.groupBox1.Controls.Add(this.txt_intime);
+            this.groupBox1.Controls.Add(this.txt_indate);
+            this.groupBox1.Controls.Add(this.cmb_wrkrule);
+            this.groupBox1.Controls.Add(this.txt_emp_name);
+            this.groupBox1.Controls.Add(this.txt_seq);
+            this.groupBox1.Location = new System.Drawing.Point(19, 408);
+            this.groupBox1.Name = "groupBox1";
+            this.groupBox1.Size = new System.Drawing.Size(874, 108);
+            this.groupBox1.TabIndex = 5;
+            this.groupBox1.TabStop = false;
+            // 
+            // btn_clear
+            // 
+            this.btn_clear.Enabled = false;
+            this.btn_clear.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btn_clear.Location = new System.Drawing.Point(615, 75);
+            this.btn_clear.Name = "btn_clear";
+            this.btn_clear.Size = new System.Drawing.Size(75, 23);
+            this.btn_clear.TabIndex = 13;
+            this.btn_clear.Text = "Clear All";
+            this.btn_clear.UseVisualStyleBackColor = true;
+            this.btn_clear.Click += new System.EventHandler(this.btn_clear_Click);
+            // 
+            // dtp_indate
+            // 
+            this.dtp_indate.Enabled = false;
+            this.dtp_indate.Location = new System.Drawing.Point(16, 47);
+            this.dtp_indate.Name = "dtp_indate";
+            this.dtp_indate.Size = new System.Drawing.Size(192, 20);
+            this.dtp_indate.TabIndex = 12;
+            // 
+            // dtp_out
+            // 
+            this.dtp_out.Enabled = false;
+            this.dtp_out.Location = new System.Drawing.Point(325, 46);
+            this.dtp_out.Name = "dtp_out";
+            this.dtp_out.Size = new System.Drawing.Size(228, 20);
+            this.dtp_out.TabIndex = 11;
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Location = new System.Drawing.Point(717, 46);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(36, 13);
+            this.label3.TabIndex = 10;
+            this.label3.Text = "[Time]";
+            // 
+            // btn_exit
+            // 
+            this.btn_exit.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btn_exit.Location = new System.Drawing.Point(696, 75);
+            this.btn_exit.Name = "btn_exit";
+            this.btn_exit.Size = new System.Drawing.Size(75, 23);
+            this.btn_exit.TabIndex = 9;
+            this.btn_exit.Text = "Exit";
+            this.btn_exit.UseVisualStyleBackColor = true;
+            this.btn_exit.Click += new System.EventHandler(this.btn_exit_Click);
+            // 
+            // btn_cancel
+            // 
+            this.btn_cancel.Enabled = false;
+            this.btn_cancel.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btn_cancel.Location = new System.Drawing.Point(534, 75);
+            this.btn_cancel.Name = "btn_cancel";
+            this.btn_cancel.Size = new System.Drawing.Size(75, 23);
+            this.btn_cancel.TabIndex = 8;
+            this.btn_cancel.Text = "Cancel";
+            this.btn_cancel.UseVisualStyleBackColor = true;
+            this.btn_cancel.Click += new System.EventHandler(this.btn_cancel_Click);
+            // 
+            // btn_save
+            // 
+            this.btn_save.Enabled = false;
+            this.btn_save.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btn_save.Location = new System.Drawing.Point(453, 75);
+            this.btn_save.Name = "btn_save";
+            this.btn_save.Size = new System.Drawing.Size(75, 23);
+            this.btn_save.TabIndex = 7;
+            this.btn_save.Text = "Save";
+            this.btn_save.UseVisualStyleBackColor = true;
+            this.btn_save.Click += new System.EventHandler(this.btn_save_Click);
+            // 
+            // txt_outtime
+            // 
+            this.txt_outtime.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txt_outtime.Location = new System.Drawing.Point(573, 46);
+            this.txt_outtime.Name = "txt_outtime";
+            this.txt_outtime.ReadOnly = true;
+            this.txt_outtime.Size = new System.Drawing.Size(138, 20);
+            this.txt_outtime.TabIndex = 6;
+            this.txt_outtime.Text = "Out Time";
+            this.txt_outtime.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txt_outtime_KeyPress);
+            // 
+            // txt_outdate
+            // 
+            this.txt_outdate.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txt_outdate.Location = new System.Drawing.Point(16, 75);
+            this.txt_outdate.Name = "txt_outdate";
+            this.txt_outdate.ReadOnly = true;
+            this.txt_outdate.Size = new System.Drawing.Size(168, 20);
+            this.txt_outdate.TabIndex = 5;
+            this.txt_outdate.Text = "Out Date";
+            // 
+            // txt_intime
+            // 
+            this.txt_intime.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txt_intime.Location = new System.Drawing.Point(219, 47);
+            this.txt_intime.Name = "txt_intime";
+            this.txt_intime.ReadOnly = true;
+            this.txt_intime.Size = new System.Drawing.Size(100, 20);
+            this.txt_intime.TabIndex = 4;
+            this.txt_intime.Text = "in time";
+            this.txt_intime.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txt_intime_KeyPress);
+            // 
+            // txt_indate
+            // 
+            this.txt_indate.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txt_indate.Location = new System.Drawing.Point(190, 75);
+            this.txt_indate.Name = "txt_indate";
+            this.txt_indate.ReadOnly = true;
+            this.txt_indate.Size = new System.Drawing.Size(129, 20);
+            this.txt_indate.TabIndex = 3;
+            this.txt_indate.Text = "in date";
+            // 
+            // cmb_wrkrule
+            // 
+            this.cmb_wrkrule.BackColor = System.Drawing.SystemColors.Window;
+            this.cmb_wrkrule.Enabled = false;
+            this.cmb_wrkrule.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.cmb_wrkrule.FormattingEnabled = true;
+            this.cmb_wrkrule.Location = new System.Drawing.Point(573, 21);
+            this.cmb_wrkrule.Name = "cmb_wrkrule";
+            this.cmb_wrkrule.Size = new System.Drawing.Size(198, 21);
+            this.cmb_wrkrule.TabIndex = 2;
+            // 
+            // txt_emp_name
+            // 
+            this.txt_emp_name.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txt_emp_name.Location = new System.Drawing.Point(151, 21);
+            this.txt_emp_name.Name = "txt_emp_name";
+            this.txt_emp_name.ReadOnly = true;
+            this.txt_emp_name.Size = new System.Drawing.Size(402, 20);
+            this.txt_emp_name.TabIndex = 1;
+            // 
+            // txt_seq
+            // 
+            this.txt_seq.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txt_seq.Location = new System.Drawing.Point(16, 21);
+            this.txt_seq.Name = "txt_seq";
+            this.txt_seq.ReadOnly = true;
+            this.txt_seq.Size = new System.Drawing.Size(129, 20);
+            this.txt_seq.TabIndex = 0;
+            // 
+            // groupBox2
+            // 
+            this.groupBox2.Controls.Add(this.btn_selall);
+            this.groupBox2.Controls.Add(this.btn_acpt);
+            this.groupBox2.Controls.Add(this.btn_ch_in);
+            this.groupBox2.Controls.Add(this.btn_quikad);
+            this.groupBox2.Controls.Add(this.btn_repro);
+            this.groupBox2.Controls.Add(this.btn_ins_in);
+            this.groupBox2.Controls.Add(this.btn_remove);
+            this.groupBox2.Controls.Add(this.btn_ins_out);
+            this.groupBox2.Controls.Add(this.btn_ch_out);
+            this.groupBox2.Controls.Add(this.btn_ch_rule);
+            this.groupBox2.Location = new System.Drawing.Point(28, 43);
+            this.groupBox2.Name = "groupBox2";
+            this.groupBox2.Size = new System.Drawing.Size(865, 56);
+            this.groupBox2.TabIndex = 6;
+            this.groupBox2.TabStop = false;
+            this.groupBox2.Text = "Action";
+            // 
+            // btn_acpt
+            // 
+            this.btn_acpt.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btn_acpt.Location = new System.Drawing.Point(630, 19);
+            this.btn_acpt.Name = "btn_acpt";
+            this.btn_acpt.Size = new System.Drawing.Size(73, 23);
+            this.btn_acpt.TabIndex = 8;
+            this.btn_acpt.Text = "Accept";
+            this.btn_acpt.UseVisualStyleBackColor = true;
+            this.btn_acpt.Click += new System.EventHandler(this.btn_acpt_Click);
+            // 
+            // btn_ch_in
+            // 
+            this.btn_ch_in.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btn_ch_in.Location = new System.Drawing.Point(191, 19);
+            this.btn_ch_in.Name = "btn_ch_in";
+            this.btn_ch_in.Size = new System.Drawing.Size(85, 23);
+            this.btn_ch_in.TabIndex = 7;
+            this.btn_ch_in.Text = "Change in";
+            this.btn_ch_in.UseVisualStyleBackColor = true;
+            this.btn_ch_in.Click += new System.EventHandler(this.btn_ch_in_Click);
+            // 
+            // btn_quikad
+            // 
+            this.btn_quikad.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btn_quikad.Location = new System.Drawing.Point(446, 19);
+            this.btn_quikad.Name = "btn_quikad";
+            this.btn_quikad.Size = new System.Drawing.Size(100, 23);
+            this.btn_quikad.TabIndex = 6;
+            this.btn_quikad.Text = "Quick Add Emp";
+            this.btn_quikad.UseVisualStyleBackColor = true;
+            this.btn_quikad.Click += new System.EventHandler(this.btn_quikad_Click);
+            // 
+            // btn_repro
+            // 
+            this.btn_repro.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btn_repro.Location = new System.Drawing.Point(709, 19);
+            this.btn_repro.Name = "btn_repro";
+            this.btn_repro.Size = new System.Drawing.Size(73, 23);
+            this.btn_repro.TabIndex = 5;
+            this.btn_repro.Text = "Reprocess";
+            this.btn_repro.UseVisualStyleBackColor = true;
+            this.btn_repro.Click += new System.EventHandler(this.btn_repro_Click);
+            // 
+            // btn_ins_in
+            // 
+            this.btn_ins_in.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btn_ins_in.Location = new System.Drawing.Point(7, 19);
+            this.btn_ins_in.Name = "btn_ins_in";
+            this.btn_ins_in.Size = new System.Drawing.Size(85, 23);
+            this.btn_ins_in.TabIndex = 4;
+            this.btn_ins_in.Text = "Insert Clockin";
+            this.btn_ins_in.UseVisualStyleBackColor = true;
+            this.btn_ins_in.Click += new System.EventHandler(this.btn_ins_in_Click);
+            // 
+            // btn_remove
+            // 
+            this.btn_remove.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btn_remove.Location = new System.Drawing.Point(788, 19);
+            this.btn_remove.Name = "btn_remove";
+            this.btn_remove.Size = new System.Drawing.Size(70, 23);
+            this.btn_remove.TabIndex = 3;
+            this.btn_remove.Text = "Remove";
+            this.btn_remove.UseVisualStyleBackColor = true;
+            this.btn_remove.Click += new System.EventHandler(this.btn_remove_Click);
+            // 
+            // btn_ins_out
+            // 
+            this.btn_ins_out.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btn_ins_out.Location = new System.Drawing.Point(92, 19);
+            this.btn_ins_out.Name = "btn_ins_out";
+            this.btn_ins_out.Size = new System.Drawing.Size(93, 23);
+            this.btn_ins_out.TabIndex = 2;
+            this.btn_ins_out.Text = "Insert Clockout";
+            this.btn_ins_out.UseVisualStyleBackColor = true;
+            this.btn_ins_out.Click += new System.EventHandler(this.btn_ins_out_Click);
+            // 
+            // btn_ch_out
+            // 
+            this.btn_ch_out.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btn_ch_out.Location = new System.Drawing.Point(273, 19);
+            this.btn_ch_out.Name = "btn_ch_out";
+            this.btn_ch_out.Size = new System.Drawing.Size(85, 23);
+            this.btn_ch_out.TabIndex = 1;
+            this.btn_ch_out.Text = "Change out";
+            this.btn_ch_out.UseVisualStyleBackColor = true;
+            this.btn_ch_out.Click += new System.EventHandler(this.btn_ch_out_Click);
+            // 
+            // btn_ch_rule
+            // 
+            this.btn_ch_rule.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btn_ch_rule.Location = new System.Drawing.Point(357, 19);
+            this.btn_ch_rule.Name = "btn_ch_rule";
+            this.btn_ch_rule.Size = new System.Drawing.Size(89, 23);
+            this.btn_ch_rule.TabIndex = 0;
+            this.btn_ch_rule.Text = "Change Rule";
+            this.btn_ch_rule.UseVisualStyleBackColor = true;
+            this.btn_ch_rule.Click += new System.EventHandler(this.btn_ch_rule_Click);
+            // 
+            // btn_selall
+            // 
+            this.btn_selall.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btn_selall.Location = new System.Drawing.Point(558, 19);
+            this.btn_selall.Name = "btn_selall";
+            this.btn_selall.Size = new System.Drawing.Size(67, 23);
+            this.btn_selall.TabIndex = 9;
+            this.btn_selall.Text = "Select All";
+            this.btn_selall.UseVisualStyleBackColor = true;
+            this.btn_selall.Click += new System.EventHandler(this.btn_selall_Click);
+            // 
+            // Frm_resolve_abnms
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(238)))));
+            this.ClientSize = new System.Drawing.Size(914, 528);
+            this.Controls.Add(this.groupBox2);
+            this.Controls.Add(this.groupBox1);
+            this.Controls.Add(this.dg_abnmgrid);
+            this.Controls.Add(this.cmb_empname);
+            this.Controls.Add(this.cmb_abtype);
+            this.Controls.Add(this.label2);
+            this.Controls.Add(this.label1);
+            this.Name = "Frm_resolve_abnms";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "Resolve Abnormals";
+            this.Load += new System.EventHandler(this.Frm_resolve_abnms_Load);
+            ((System.ComponentModel.ISupportInitialize)(this.dg_abnmgrid)).EndInit();
+            this.groupBox1.ResumeLayout(false);
+            this.groupBox1.PerformLayout();
+            this.groupBox2.ResumeLayout(false);
+            this.ResumeLayout(false);
+            this.PerformLayout();
+
+        }
+
+        #endregion
+
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.ComboBox cmb_abtype;
+        private System.Windows.Forms.ComboBox cmb_empname;
+        private System.Windows.Forms.DataGridView dg_abnmgrid;
+        private System.Windows.Forms.GroupBox groupBox1;
+        private System.Windows.Forms.TextBox txt_emp_name;
+        private System.Windows.Forms.TextBox txt_seq;
+        private System.Windows.Forms.ComboBox cmb_wrkrule;
+        private System.Windows.Forms.Button btn_exit;
+        private System.Windows.Forms.Button btn_cancel;
+        private System.Windows.Forms.Button btn_save;
+        private System.Windows.Forms.TextBox txt_outtime;
+        private System.Windows.Forms.TextBox txt_outdate;
+        private System.Windows.Forms.TextBox txt_intime;
+        private System.Windows.Forms.TextBox txt_indate;
+        private System.Windows.Forms.GroupBox groupBox2;
+        private System.Windows.Forms.Button btn_remove;
+        private System.Windows.Forms.Button btn_ins_out;
+        private System.Windows.Forms.Button btn_ch_out;
+        private System.Windows.Forms.Button btn_ch_rule;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.DateTimePicker dtp_out;
+        private System.Windows.Forms.DateTimePicker dtp_indate;
+        private System.Windows.Forms.Button btn_clear;
+        private System.Windows.Forms.Button btn_ins_in;
+        private System.Windows.Forms.Button btn_quikad;
+        private System.Windows.Forms.Button btn_repro;
+        private System.Windows.Forms.Button btn_ch_in;
+        private System.Windows.Forms.Button btn_acpt;
+        private System.Windows.Forms.Button btn_selall;
+    }
+}

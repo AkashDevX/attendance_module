@@ -1,0 +1,33 @@
+<?xml version="1.0" standalone="yes"?>
+<xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+  <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Table">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="abnormality" type="xs:string" minOccurs="0" />
+              <xs:element name="work_rule" type="xs:string" minOccurs="0" />
+              <xs:element name="emp_name" type="xs:string" minOccurs="0" />
+              <xs:element name="cat_id" type="xs:string" minOccurs="0" />
+              <xs:element name="cat_name" type="xs:string" minOccurs="0" />
+              <xs:element name="emp_id" type="xs:string" minOccurs="0" />
+              <xs:element name="clock_in_date" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="clock_in_time" type="xs:string" minOccurs="0" />
+              <xs:element name="clock_out_time" type="xs:string" minOccurs="0" />
+              <xs:element name="clock_out_date" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="dept_id" type="xs:string" minOccurs="0" />
+              <xs:element name="confirmed" type="xs:string" minOccurs="0" />
+              <xs:element name="downl_id" type="xs:string" minOccurs="0" />
+              <xs:element name="record_seq" type="xs:int" minOccurs="0" />
+              <xs:element name="work_rule1" type="xs:string" minOccurs="0" />
+              <xs:element name="row_no" type="xs:int" minOccurs="0" />
+              <xs:element name="wrkrule_status" type="xs:int" minOccurs="0" />
+              <xs:element name="hrs_in_shift" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

@@ -1,0 +1,61 @@
+<?xml version="1.0" standalone="yes"?>
+<xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+  <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Table">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="emp_id" type="xs:string" minOccurs="0" />
+              <xs:element name="dept_id" type="xs:string" minOccurs="0" />
+              <xs:element name="desig_id" type="xs:string" minOccurs="0" />
+              <xs:element name="cat_id" type="xs:string" minOccurs="0" />
+              <xs:element name="emp_name" type="xs:string" minOccurs="0" />
+              <xs:element name="emp_nic_no" type="xs:string" minOccurs="0" />
+              <xs:element name="epf_no" type="xs:string" minOccurs="0" />
+              <xs:element name="emp_add1" type="xs:string" minOccurs="0" />
+              <xs:element name="emp_add2" type="xs:string" minOccurs="0" />
+              <xs:element name="emp_add3" type="xs:string" minOccurs="0" />
+              <xs:element name="emp_add4" type="xs:string" minOccurs="0" />
+              <xs:element name="hire_date" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="current_salary" type="xs:decimal" minOccurs="0" />
+              <xs:element name="daily_rate" type="xs:decimal" minOccurs="0" />
+              <xs:element name="active" type="xs:string" minOccurs="0" />
+              <xs:element name="telephone" type="xs:int" minOccurs="0" />
+              <xs:element name="email" type="xs:string" minOccurs="0" />
+              <xs:element name="default_shift" type="xs:string" minOccurs="0" />
+              <xs:element name="paye" type="xs:decimal" minOccurs="0" />
+              <xs:element name="row_id" type="xs:int" minOccurs="0" />
+              <xs:element name="old_empid" type="xs:string" minOccurs="0" />
+              <xs:element name="gender" type="xs:string" minOccurs="0" />
+              <xs:element name="imagePath" type="xs:string" minOccurs="0" />
+              <xs:element name="empImage" type="xs:base64Binary" minOccurs="0" />
+              <xs:element name="prmState" type="xs:string" minOccurs="0" />
+              <xs:element name="dept_id1" type="xs:string" minOccurs="0" />
+              <xs:element name="dept_name" type="xs:string" minOccurs="0" />
+              <xs:element name="comp_id" type="xs:string" minOccurs="0" />
+              <xs:element name="active_dept" type="xs:string" minOccurs="0" />
+              <xs:element name="row_id1" type="xs:int" minOccurs="0" />
+              <xs:element name="desig_id1" type="xs:string" minOccurs="0" />
+              <xs:element name="desig_name" type="xs:string" minOccurs="0" />
+              <xs:element name="active_desig" type="xs:string" minOccurs="0" />
+              <xs:element name="row_id2" type="xs:int" minOccurs="0" />
+              <xs:element name="comp_id1" type="xs:string" minOccurs="0" />
+              <xs:element name="comp_name" type="xs:string" minOccurs="0" />
+              <xs:element name="comp_address1" type="xs:string" minOccurs="0" />
+              <xs:element name="comp_address2" type="xs:string" minOccurs="0" />
+              <xs:element name="comp_address3" type="xs:string" minOccurs="0" />
+              <xs:element name="comp_address4" type="xs:string" minOccurs="0" />
+		  
+		<xs:element name="cat_name" type="xs:string" minOccurs="0" />
+              <xs:element name="cat_desc" type="xs:string" minOccurs="0" />
+              
+
+              <xs:element name="row_id3" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

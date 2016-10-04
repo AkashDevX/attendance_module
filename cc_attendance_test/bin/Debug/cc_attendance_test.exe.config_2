@@ -1,0 +1,65 @@
+<?xml version="1.0"?>
+<configuration>
+<appSettings>
+        <add key="HRcnxn" value="user id=sa;password=;server=LIYUM\SQLEXPRESS;Trusted_Connection=yes;database=TimeAttendance; connection timeout=5"/>
+        <add key="bultin_dbcnxn" value="user id=sa;password=;server=LIYUM\SQLEXPRESS;Trusted_Connection=yes;database=TimeAttendance; connection timeout=5"/>
+        <add key="reports_att" value="\attendance\att_rpts\"/>
+        <add key="ds_att" value="\attendance\att_datasets\"/>
+        <add key="reports_lve" value="\leave\lve_rpts\"/>
+        <add key="ds_lve" value="\leave\lve_datasets\"/>
+        <add key="reports_pyrl" value="\payroll\pyrl_rpts\"/>
+        <add key="ds_pyrl" value="\payroll\pyrl_datasets\"/>
+        <add key="help" value="\help\"/>
+
+
+        <!--give char list that you want to remove from master_string_line-->  
+        <add key ="replace_chars" value =":-/ "/>
+
+
+        <!-- If ID is not stable make idNotStable = true and give below values
+        correctly-->
+        <add key="idNot_stabele" value ="true"/>
+
+        <!--If id is not stable set idNot_stabele value as true and give below values 
+        correctly. if you cant find the positions correctly change write_postion_txt as true and
+        see the positions.txt file where your executable file exists-->
+        <add key ="id_pos" value ="2"/>
+        <add key ="date_pos" value ="6"/>
+        <add key ="time_pos" value ="6"/>  
+  
+        <!--If you cant determine the positions correctly change write_postion_txt as true and
+        see the text file where your executable file exists-->
+        <add key="write_position_txt" value ="true"/>
+        
+
+        <!-- If ID is stable make idNotStable = false and give below values
+        correctly-->
+        <add key="emp_id_start" value="6" />
+        <add key="emp_id_length" value="8" />
+
+        <add key="clock_date_start" value="17" />
+        <add key="clock_date_length" value="8" />
+
+        <add key="clock_time_start" value="25" />
+        <add key="clock_time_length" value="6" />
+
+
+  
+</appSettings>
+	<runtime>
+		<assemblyBinding xmlns="urn:schemas-microsoft-com:asm.v1">
+			<dependentAssembly>
+				<assemblyIdentity name="CrystalDecisions.CrystalReports.Engine" publicKeyToken="692FBEA5521E1304" culture="neutral"/>
+				<bindingRedirect oldVersion="0.0.0.0-10.2.3600.0" newVersion="10.2.3600.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="CrystalDecisions.Windows.Forms" publicKeyToken="692FBEA5521E1304" culture="neutral"/>
+				<bindingRedirect oldVersion="0.0.0.0-10.2.3600.0" newVersion="10.2.3600.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="CrystalDecisions.Shared" publicKeyToken="692FBEA5521E1304" culture="neutral"/>
+				<bindingRedirect oldVersion="0.0.0.0-10.2.3600.0" newVersion="10.2.3600.0"/>
+			</dependentAssembly>
+		</assemblyBinding>
+	</runtime>
+</configuration>

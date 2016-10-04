@@ -1,0 +1,16 @@
+bin\Debug\cc_attendance_test.exe.config
+bin\Debug\cc_attendance_test.exe
+bin\Debug\cc_attendance_test.pdb
+bin\Debug\cc_attendance.dll
+bin\Debug\ProgressBar.dll
+bin\Debug\Settings.dll
+bin\Debug\SSLib.dll
+bin\Debug\ProgressBar.pdb
+bin\Debug\cc_attendance.pdb
+obj\Debug\ResolveAssemblyReference.cache
+obj\Debug\cc_attendance_test.frmMain.resources
+obj\Debug\cc_attendance_test.Progress.resources
+obj\Debug\cc_attendance_test.Properties.Resources.resources
+obj\Debug\cc_attendance_test.csproj.GenerateResource.Cache
+obj\Debug\cc_attendance_test.exe
+obj\Debug\cc_attendance_test.pdb

@@ -1,0 +1,49 @@
+<?xml version="1.0" standalone="yes"?>
+<xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+  <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Table">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="yyyymm" type="xs:string" minOccurs="0" />
+              <xs:element name="emp_id" type="xs:string" minOccurs="0" />
+              <xs:element name="emp_name" type="xs:string" minOccurs="0" />
+              <xs:element name="dy1" type="xs:int" minOccurs="0" />
+              <xs:element name="dy2" type="xs:int" minOccurs="0" />
+              <xs:element name="dy3" type="xs:int" minOccurs="0" />
+              <xs:element name="dy4" type="xs:int" minOccurs="0" />
+              <xs:element name="dy5" type="xs:int" minOccurs="0" />
+              <xs:element name="dy6" type="xs:int" minOccurs="0" />
+              <xs:element name="dy7" type="xs:int" minOccurs="0" />
+              <xs:element name="dy8" type="xs:int" minOccurs="0" />
+              <xs:element name="dy9" type="xs:int" minOccurs="0" />
+              <xs:element name="dy10" type="xs:int" minOccurs="0" />
+              <xs:element name="dy11" type="xs:int" minOccurs="0" />
+              <xs:element name="dy12" type="xs:int" minOccurs="0" />
+              <xs:element name="dy13" type="xs:int" minOccurs="0" />
+              <xs:element name="dy14" type="xs:int" minOccurs="0" />
+              <xs:element name="dy15" type="xs:int" minOccurs="0" />
+              <xs:element name="dy16" type="xs:int" minOccurs="0" />
+              <xs:element name="dy17" type="xs:int" minOccurs="0" />
+              <xs:element name="dy18" type="xs:int" minOccurs="0" />
+              <xs:element name="dy19" type="xs:int" minOccurs="0" />
+              <xs:element name="dy20" type="xs:int" minOccurs="0" />
+              <xs:element name="dy21" type="xs:int" minOccurs="0" />
+              <xs:element name="dy22" type="xs:int" minOccurs="0" />
+              <xs:element name="dy23" type="xs:int" minOccurs="0" />
+              <xs:element name="dy24" type="xs:int" minOccurs="0" />
+              <xs:element name="dy25" type="xs:int" minOccurs="0" />
+              <xs:element name="dy26" type="xs:int" minOccurs="0" />
+              <xs:element name="dy27" type="xs:int" minOccurs="0" />
+              <xs:element name="dy28" type="xs:int" minOccurs="0" />
+              <xs:element name="dy29" type="xs:int" minOccurs="0" />
+              <xs:element name="dy30" type="xs:int" minOccurs="0" />
+              <xs:element name="dy31" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

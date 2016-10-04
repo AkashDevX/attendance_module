@@ -1,0 +1,797 @@
+11/5/2009  2:55 PM
+Error : Invalid column name 'emp_add1'.
+SQL Stmt : INSERT INTO m00_00comp(comp_id, comp_name, emp_add1, emp_add2, emp_add3, emp_add4)values('zsrgzs','rgs','srtg','szrtgz','tgzs','fgzsx')
+
+
+11/5/2009  2:57 PM
+Error : Invalid column name 'emp_add1'.
+SQL Stmt : INSERT INTO m00_00comp(comp_id, comp_name, emp_add1, emp_add2, emp_add3, emp_add4)values('AER','AEr','EW','WEa','re','rw')
+
+
+11/6/2009  1:35 PM
+Error : Cannot insert the value NULL into column 'location', table 'timeattendance.dbo.m03_00attendance_machine'; column does not allow nulls. INSERT fails.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m03_00attendance_machine(mac_id, mac_name)values('ADS','AE')
+
+
+11/6/2009  1:35 PM
+Error : Cannot insert the value NULL into column 'location', table 'timeattendance.dbo.m03_00attendance_machine'; column does not allow nulls. INSERT fails.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m03_00attendance_machine(mac_id, mac_name)values('a','a')
+
+
+11/8/2009  11:07 AM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_m02_00shift_for_job_cat_m00_03category'. The conflict occurred in database 'timeattendance', table 'm00_03category', column 'cat_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m02_00shift_for_job_cat(cat_id, shift_id)values('','2')
+
+
+11/8/2009  11:10 PM
+Error : Invalid column name 'desig_id'.
+SQL Stmt : UPDATE m00_00comp SET desig_id = 'S002', desig_name = 'labbada123', active_desig = '1' where comp_id='S002'
+
+
+11/8/2009  11:11 PM
+Error : Invalid column name 'desig_id'.
+SQL Stmt : UPDATE m00_00comp SET desig_id = 'S002', desig_name = 'labbada123', active_desig = '1' where comp_id='S002'
+
+
+11/8/2009  11:12 PM
+Error : Invalid column name 'desig_id'.
+Invalid column name 'desig_id'.
+SQL Stmt : UPDATE m00_00comp SET desig_id = 'S002', desig_name = 'labbada123', active_desig = '1' where desig_id='S002'
+
+
+11/8/2009  11:12 PM
+Error : Invalid column name 'desig_id'.
+Invalid column name 'desig_id'.
+SQL Stmt : UPDATE m00_00comp SET desig_id = 'S002', desig_name = 'labbada123', active_desig = '1' where desig_id='S002'
+
+
+11/9/2009  1:58 AM
+Error : Column name 'start_time' appears more than once in the result column list.
+Column name 'start_time' appears more than once in the result column list.
+Column name 'start_time' appears more than once in the result column list.
+SQL Stmt : INSERT INTO m01_01work_rule(rule_id, rule_name, start_time, start_time, start_time, start_time)values('002','early','11/9/2009 1:57:50 AM','11/9/2009 1:57:50 AM','2','1')
+
+
+11/9/2009  2:03 AM
+Error : Column name 'start_time' appears more than once in the result column list.
+Column name 'start_time' appears more than once in the result column list.
+Column name 'start_time' appears more than once in the result column list.
+SQL Stmt : INSERT INTO m01_01work_rule(rule_id, rule_name, start_time, start_time, start_time, start_time)values('004','zrg','11/9/2009 2:03:28 AM','11/9/2009 2:03:28 AM','5','5')
+
+
+11/9/2009  2:04 AM
+Error : Column name 'start_time' appears more than once in the result column list.
+Column name 'start_time' appears more than once in the result column list.
+Column name 'start_time' appears more than once in the result column list.
+SQL Stmt : INSERT INTO m01_01work_rule(rule_id, rule_name, start_time, start_time, start_time, start_time)values('004','zrg','11/9/2009 2:03:28 AM','11/9/2009 2:03:28 AM','5','5')
+
+
+11/9/2009  2:07 AM
+Error : Error converting data type varchar to float.
+SQL Stmt : INSERT INTO m01_01work_rule(rule_id, rule_name, start_time, end_time, duration, grace_period)values('2','sef','11/9/2009 2:07:31 AM','11/9/2009 2:07:31 AM','3','1')
+
+
+11/9/2009  2:14 AM
+Error : Error converting data type varchar to float.
+SQL Stmt : INSERT INTO m01_01work_rule(rule_id, rule_name, start_time, end_time, duration, grace_period)values('r66','5tfy','11/9/2009 2:12:51 AM','11/9/2009 2:12:51 AM',4,4)
+
+
+11/9/2009  2:59 AM
+Error : Error converting data type varchar to float.
+SQL Stmt : UPDATE m01_01work_rule SET rule_name = 'aaaaaaaa', start_time = '11/9/2009 2:16:44 AM', end_time = '11/9/2009 2:16:44 AM', duration = '11/9/2009 2:16:44 AM', grace_period = '11/9/2009 2:16:44 AM' where rule_id='34'
+
+
+11/9/2009  3:00 AM
+Error : Error converting data type varchar to float.
+SQL Stmt : UPDATE m01_01work_rule SET rule_name = 'aaaaaaaa', start_time = '11/9/2009 2:16:44 AM', end_time = '11/9/2009 2:16:44 AM', duration = '11/9/2009 2:16:44 AM', grace_period = '11/9/2009 2:16:44 AM' where rule_id='34'
+
+
+11/9/2009  3:00 AM
+Error : Error converting data type varchar to float.
+SQL Stmt : UPDATE m01_01work_rule SET rule_name = 'aaaaaaaa', start_time = '11/9/2009 2:16:44 AM', end_time = '11/9/2009 2:16:44 AM', duration = '11/9/2009 2:16:44 AM', grace_period = '11/9/2009 2:16:44 AM' where rule_id='34'
+
+
+11/10/2009  10:50 PM
+Error : Cannot insert the value NULL into column 'cat_desc', table 'timeattendance.dbo.m00_03category'; column does not allow nulls. INSERT fails.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m00_03category(cat_id, cat_name, active_cat)values('ert','ertr','0')
+
+
+11/10/2009  10:51 PM
+Error : Cannot insert the value NULL into column 'cat_desc', table 'timeattendance.dbo.m00_03category'; column does not allow nulls. INSERT fails.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m00_03category(cat_id, cat_name, active_cat)values('etrgedr','edrtgertgert','0')
+
+
+11/10/2009  10:53 PM
+Error : Cannot insert the value NULL into column 'cat_desc', table 'timeattendance.dbo.m00_03category'; column does not allow nulls. INSERT fails.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m00_03category(cat_id, cat_name, active_cat)values('gjgy','cgyujgty','0')
+
+
+11/10/2009  10:54 PM
+Error : Cannot insert the value NULL into column 'cat_desc', table 'timeattendance.dbo.m00_03category'; column does not allow nulls. INSERT fails.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m00_03category(cat_id, cat_name, active_cat)values('gjgy','cgyujgty','0')
+
+
+11/16/2009  8:07 AM
+Error : Cannot insert the value NULL into column 'rule_id', table 'TimeAttendance.dbo.m02_01workruleforshifts'; column does not allow nulls. INSERT fails.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m02_01workruleforshifts (shift_id, dayofwk)values('df','2')
+
+
+11/23/2009  4:26 PM
+Error : Cannot insert the value NULL into column 'rule_id', table 'TimeAttendance.dbo.m02_01workruleforshifts'; column does not allow nulls. INSERT fails.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m02_01workruleforshifts (shift_id, dayofwk)values('5','1')
+
+
+11/23/2009  4:28 PM
+Error : Cannot insert the value NULL into column 'rule_id', table 'TimeAttendance.dbo.m02_01workruleforshifts'; column does not allow nulls. INSERT fails.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m02_01workruleforshifts (shift_id, dayofwk)values('5','3')
+
+
+11/26/2009  3:47 PM
+Error : Invalid column name 'shiftid'.
+SQL Stmt :  Delete m01_03shift where shiftid = '45367'
+
+
+11/26/2009  3:47 PM
+Error : Invalid column name 'shiftid'.
+SQL Stmt :  Delete m01_03shift where shiftid = '45367'
+
+
+11/26/2009  3:49 PM
+Error : Invalid column name 'shiftid'.
+SQL Stmt :  Delete m01_03shift where shiftid = '45367'
+
+
+11/30/2009  9:53 AM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t00_01attendance_transit_m01_00employee'. The conflict occurred in database 'TimeAttendance', table 'm01_00employee', column 'emp_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_transit(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, work_rule, downl_id, record_seq)values('0000000033','09/19/2009 12:00:00 AM',803,'09/19/2009 12:00:00 AM',1336,'34','1_212009',2)
+
+
+11/30/2009  9:53 AM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t00_01attendance_transit_m01_00employee'. The conflict occurred in database 'TimeAttendance', table 'm01_00employee', column 'emp_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_transit(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, work_rule, downl_id, record_seq)values('0000000016','09/19/2009 12:00:00 AM',806,'09/19/2009 12:00:00 AM',1332,'34','1_212009',3)
+
+
+11/30/2009  9:54 AM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t00_01attendance_transit_m01_00employee'. The conflict occurred in database 'TimeAttendance', table 'm01_00employee', column 'emp_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_transit(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, work_rule, downl_id, record_seq)values('0000000022','09/19/2009 12:00:00 AM',812,'09/19/2009 12:00:00 AM',1159,'34','1_212009',4)
+
+
+11/30/2009  9:54 AM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t00_01attendance_transit_m01_00employee'. The conflict occurred in database 'TimeAttendance', table 'm01_00employee', column 'emp_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_transit(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, work_rule, downl_id, record_seq)values('0000000027','09/19/2009 12:00:00 AM',812,'09/19/2009 12:00:00 AM',1331,'34','1_212009',5)
+
+
+11/30/2009  9:54 AM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t00_01attendance_transit_m01_00employee'. The conflict occurred in database 'TimeAttendance', table 'm01_00employee', column 'emp_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_transit(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, work_rule, downl_id, record_seq)values('0000000023','09/19/2009 12:00:00 AM',818,'09/19/2009 12:00:00 AM',1331,'34','1_212009',6)
+
+
+11/30/2009  9:54 AM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t00_01attendance_transit_m01_00employee'. The conflict occurred in database 'TimeAttendance', table 'm01_00employee', column 'emp_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_transit(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, work_rule, downl_id, record_seq)values('0000000035','09/19/2009 12:00:00 AM',818,'09/19/2009 12:00:00 AM',1332,'34','1_212009',7)
+
+
+11/30/2009  9:54 AM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t00_01attendance_transit_m01_00employee'. The conflict occurred in database 'TimeAttendance', table 'm01_00employee', column 'emp_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_transit(emp_id, clock_in_date, clock_in_time, abnormality, work_rule, downl_id, record_seq)values('0000000001','09/19/2009 12:00:00 AM',828,'No Clock out Record','34','1_212009',9)
+
+
+11/30/2009  9:54 AM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t00_01attendance_transit_m01_00employee'. The conflict occurred in database 'TimeAttendance', table 'm01_00employee', column 'emp_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_transit(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, work_rule, downl_id, record_seq)values('0000000029','09/19/2009 12:00:00 AM',829,'09/19/2009 12:00:00 AM',1330,'34','1_212009',10)
+
+
+11/30/2009  9:54 AM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t00_01attendance_transit_m01_00employee'. The conflict occurred in database 'TimeAttendance', table 'm01_00employee', column 'emp_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_transit(emp_id, clock_in_date, clock_in_time, abnormality, work_rule, downl_id, record_seq)values('0000000030','09/21/2009 12:00:00 AM',732,'No Clock out Record','34','1_212009',12)
+
+
+11/30/2009  9:54 AM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t00_01attendance_transit_m01_00employee'. The conflict occurred in database 'TimeAttendance', table 'm01_00employee', column 'emp_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_transit(emp_id, clock_in_date, clock_in_time, abnormality, work_rule, downl_id, record_seq)values('0000000016','09/21/2009 12:00:00 AM',803,'No Clock out Record','002','1_212009',14)
+
+
+11/30/2009  9:54 AM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t00_01attendance_transit_m01_00employee'. The conflict occurred in database 'TimeAttendance', table 'm01_00employee', column 'emp_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_transit(emp_id, clock_in_date, clock_in_time, abnormality, work_rule, downl_id, record_seq)values('0000000023','09/21/2009 12:00:00 AM',804,'No Clock out Record','002','1_212009',15)
+
+
+11/30/2009  9:54 AM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t00_01attendance_transit_m01_00employee'. The conflict occurred in database 'TimeAttendance', table 'm01_00employee', column 'emp_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_transit(emp_id, clock_in_date, clock_in_time, abnormality, work_rule, downl_id, record_seq)values('0000000027','09/21/2009 12:00:00 AM',813,'No Clock out Record','002','1_212009',16)
+
+
+11/30/2009  9:54 AM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t00_01attendance_transit_m01_00employee'. The conflict occurred in database 'TimeAttendance', table 'm01_00employee', column 'emp_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_transit(emp_id, clock_in_date, clock_in_time, abnormality, work_rule, downl_id, record_seq)values('0000000035','09/21/2009 12:00:00 AM',818,'No Clock out Record','002','1_212009',17)
+
+
+11/30/2009  9:54 AM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t00_01attendance_transit_m01_00employee'. The conflict occurred in database 'TimeAttendance', table 'm01_00employee', column 'emp_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_transit(emp_id, clock_in_date, clock_in_time, abnormality, work_rule, downl_id, record_seq)values('0000000022','09/21/2009 12:00:00 AM',819,'No Clock out Record','002','1_212009',18)
+
+
+11/30/2009  9:54 AM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t00_01attendance_transit_m01_00employee'. The conflict occurred in database 'TimeAttendance', table 'm01_00employee', column 'emp_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_transit(emp_id, clock_in_date, clock_in_time, abnormality, work_rule, downl_id, record_seq)values('0000000029','09/21/2009 12:00:00 AM',825,'No Clock out Record','002','1_212009',19)
+
+
+11/30/2009  2:30 PM
+Error : Syntax error converting datetime from character string.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, dept_id, confirmed, downl_id, record_seq)values('0000000031',' 2009091',91.33,'D001','0','1_212009',53)
+
+
+11/30/2009  2:30 PM
+Error : Syntax error converting datetime from character string.
+SQL Stmt :  UPDATE t00_01attendance_raw_data SET  clock_out_time=91.73, clock_out_date=' 2009091' WHERE emp_id= '0000000031'
+
+
+11/30/2009  3:46 PM
+Error : Syntax error converting datetime from character string.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, dept_id, confirmed, downl_id, record_seq)values('0000000031',' 2009091',91.33,'D001','0','1_212009',53)
+
+
+11/30/2009  3:46 PM
+Error : Syntax error converting datetime from character string.
+SQL Stmt :  UPDATE t00_01attendance_raw_data SET  clock_out_time=91.73, clock_out_date=' 2009091' WHERE emp_id= '0000000031'
+
+
+12/03/2009  4:10 PM
+Error : Line 1: Incorrect syntax near '12'.
+SQL Stmt : UPDATE t00_01attendance_raw_data SET clock_out_time=09/25/2009 12:00:00 AM, clock_out_date='17.02' , clock_in_time=8.11 ,clock_in_date='09/25/2009 12:00:00 AM' WHERE record_seq=66
+
+
+12/03/2009  4:14 PM
+Error : Line 1: Incorrect syntax near '12'.
+SQL Stmt : UPDATE t00_01attendance_raw_data SET clock_out_date=09/25/2009 12:00:00 AM, clock_out_time='17.02' , clock_in_time=8.11 ,clock_in_date='09/25/2009 12:00:00 AM' WHERE record_seq=66
+
+
+12/03/2009  4:15 PM
+Error : Line 1: Incorrect syntax near '12'.
+SQL Stmt : UPDATE t00_01attendance_raw_data SET clock_out_date=09/25/2009 12:00:00 AM, clock_out_time='17.02' , clock_in_time=8.11 ,clock_in_date='09/25/2009 12:00:00 AM' WHERE record_seq=66
+
+
+12/03/2009  4:20 PM
+Error : Line 1: Incorrect syntax near '12'.
+SQL Stmt : UPDATE t00_01attendance_raw_data SET clock_out_date=09/26/2009 12:00:00 AM, clock_out_time='13.32' , clock_in_time=8.18 ,clock_in_date='09/26/2009 12:00:00 AM' WHERE record_seq=77
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000032','09/19/2009 12:00:00 AM',8.03,13.32 ,'1',5.29,'awdf_200921','34','D002',1054)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000033','09/19/2009 12:00:00 AM',8.03,13.36 ,'1',5.33,'awdf_200921','34','D002',1055)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000027','09/19/2009 12:00:00 AM',8.12,13.31 ,'1',5.190001,'awdf_200921','34','D002',1058)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000023','09/19/2009 12:00:00 AM',8.18,13.31 ,'1',5.13,'awdf_200921','34','D002',1059)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000035','09/19/2009 12:00:00 AM',8.18,13.32 ,'1',5.139999,'awdf_200921','34','D002',1060)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000020','09/19/2009 12:00:00 AM',8.25,13.3 ,'1',5.05,'awdf_200921','34','D001',1061)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000029','09/19/2009 12:00:00 AM',8.29,13.3 ,'1',5.01,'awdf_200921','34','D002',1063)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000032','09/21/2009 12:00:00 AM',7.49,17.01 ,'1',9.52,'awdf_200921','002','D002',1065)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000016','09/21/2009 12:00:00 AM',8.03,17.01 ,'1',8.98,'awdf_200921','002','D002',1066)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000027','09/21/2009 12:00:00 AM',8.13,17.01 ,'1',8.88,'awdf_200921','002','D002',1068)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000035','09/21/2009 12:00:00 AM',8.18,17.01 ,'1',8.83,'awdf_200921','002','D002',1069)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000022','09/21/2009 12:00:00 AM',8.19,17.03 ,'1',8.840001,'awdf_200921','002','D002',1070)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000031','09/21/2009 12:00:00 AM',8.22,17.01 ,'1',8.79,'awdf_200921','002','D001',1071)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000029','09/21/2009 12:00:00 AM',8.25,17.01 ,'1',8.76,'awdf_200921','002','D002',1072)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000022','09/22/2009 12:00:00 AM',7.53,17.04 ,'1',9.51,'awdf_200921','002','D002',1075)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000032','09/22/2009 12:00:00 AM',8.07,17.03 ,'1',8.960001,'awdf_200921','002','D002',1076)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000027','09/22/2009 12:00:00 AM',8.09,17.02 ,'1',8.93,'awdf_200921','002','D002',1077)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000023','09/22/2009 12:00:00 AM',8.1,17.06 ,'1',8.959999,'awdf_200921','002','D002',1078)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000016','09/22/2009 12:00:00 AM',8.1,17.17 ,'1',9.07,'awdf_200921','001','D002',1079)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000033','09/22/2009 12:00:00 AM',8.13,17.18 ,'1',9.05,'awdf_200921','002','D002',1080)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000035','09/22/2009 12:00:00 AM',8.13,17.18 ,'1',9.05,'awdf_200921','002','D002',1081)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000031','09/22/2009 12:00:00 AM',8.14,17.02 ,'1',8.88,'awdf_200921','002','D001',1082)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000029','09/22/2009 12:00:00 AM',8.26,17.03 ,'1',8.77,'awdf_200921','002','D002',1083)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000033','09/23/2009 12:00:00 AM',7.41,17.16 ,'1',9.75,'awdf_200921','002','D002',1087)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000022','09/23/2009 12:00:00 AM',8.03,17.05 ,'1',9.02,'awdf_200921','002','D002',1088)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000032','09/23/2009 12:00:00 AM',8.03,17.03 ,'1',9.000001,'awdf_200921','002','D002',1089)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000020','09/23/2009 12:00:00 AM',8.04,17.05 ,'1',9.009999,'awdf_200921','002','D001',1090)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000031','09/23/2009 12:00:00 AM',8.09,17.02 ,'1',8.93,'awdf_200921','002','D001',1091)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000023','09/23/2009 12:00:00 AM',8.13,17.02 ,'1',8.89,'awdf_200921','002','D002',1092)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000027','09/23/2009 12:00:00 AM',8.13,17.01 ,'1',8.88,'awdf_200921','002','D002',1093)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000016','09/23/2009 12:00:00 AM',8.17,17.03 ,'1',8.860001,'awdf_200921','002','D002',1094)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000029','09/23/2009 12:00:00 AM',8.25,17.02 ,'1',8.77,'awdf_200921','002','D002',1095)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000035','09/23/2009 12:00:00 AM',8.25,17.05 ,'1',8.799999,'awdf_200921','002','D002',1096)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000033','09/24/2009 12:00:00 AM',7.52,17.15 ,'1',9.629999,'awdf_200921','002','D002',1098)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000031','09/24/2009 12:00:00 AM',7.55,17.02 ,'1',9.47,'awdf_200921','002','D001',1099)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000032','09/24/2009 12:00:00 AM',7.59,17.03 ,'1',9.440001,'awdf_200921','002','D002',1100)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000023','09/24/2009 12:00:00 AM',8.01,17.03 ,'1',9.02,'awdf_200921','002','D002',1101)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000016','09/24/2009 12:00:00 AM',8.06,17.03 ,'1',8.97,'awdf_200921','002','D002',1102)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000029','09/24/2009 12:00:00 AM',8.17,17.02 ,'1',8.85,'awdf_200921','002','D002',1103)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000022','09/24/2009 12:00:00 AM',8.19,17.03 ,'1',8.840001,'awdf_200921','002','D002',1104)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000035','09/24/2009 12:00:00 AM',8.2,17.06 ,'1',8.86,'awdf_200921','002','D002',1105)
+
+
+12/05/2009  12:20 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000020','09/24/2009 12:00:00 AM',8.3,17.06 ,'1',8.759999,'awdf_200921','002','D001',1106)
+
+
+12/05/2009  12:22 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000032','09/19/2009 12:00:00 AM',8.03,13.32 ,'1',5.29,'awdf_200921','34','D002',1054)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000033','09/19/2009 12:00:00 AM',8.03,13.36 ,'1',5.33,'awdf_200921','34','D002',1055)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000027','09/19/2009 12:00:00 AM',8.12,13.31 ,'1',5.190001,'awdf_200921','34','D002',1058)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000023','09/19/2009 12:00:00 AM',8.18,13.31 ,'1',5.13,'awdf_200921','34','D002',1059)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000035','09/19/2009 12:00:00 AM',8.18,13.32 ,'1',5.139999,'awdf_200921','34','D002',1060)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000020','09/19/2009 12:00:00 AM',8.25,13.3 ,'1',5.05,'awdf_200921','34','D001',1061)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000029','09/19/2009 12:00:00 AM',8.29,13.3 ,'1',5.01,'awdf_200921','34','D002',1063)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000032','09/21/2009 12:00:00 AM',7.49,17.01 ,'1',9.52,'awdf_200921','002','D002',1065)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000016','09/21/2009 12:00:00 AM',8.03,17.01 ,'1',8.98,'awdf_200921','002','D002',1066)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000027','09/21/2009 12:00:00 AM',8.13,17.01 ,'1',8.88,'awdf_200921','002','D002',1068)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000035','09/21/2009 12:00:00 AM',8.18,17.01 ,'1',8.83,'awdf_200921','002','D002',1069)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000022','09/21/2009 12:00:00 AM',8.19,17.03 ,'1',8.840001,'awdf_200921','002','D002',1070)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000031','09/21/2009 12:00:00 AM',8.22,17.01 ,'1',8.79,'awdf_200921','002','D001',1071)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000029','09/21/2009 12:00:00 AM',8.25,17.01 ,'1',8.76,'awdf_200921','002','D002',1072)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000022','09/22/2009 12:00:00 AM',7.53,17.04 ,'1',9.51,'awdf_200921','002','D002',1075)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000032','09/22/2009 12:00:00 AM',8.07,17.03 ,'1',8.960001,'awdf_200921','002','D002',1076)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000027','09/22/2009 12:00:00 AM',8.09,17.02 ,'1',8.93,'awdf_200921','002','D002',1077)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000023','09/22/2009 12:00:00 AM',8.1,17.06 ,'1',8.959999,'awdf_200921','002','D002',1078)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000016','09/22/2009 12:00:00 AM',8.1,17.17 ,'1',9.07,'awdf_200921','001','D002',1079)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,‡Èv_id,record_seq ) VALUES('0000000033','09/22/2009 12:00:00 AM',8.13,17.18 ,'1',9.05,'awdf_200921','002','D002',1080)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000035','09/22/2009 12:00:00 AM',8.13,17.18 ,'1',9.05,'awdf_200921','002','D002',1081)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000031','09/22/2009 12:00:00 AM',8.14,17.02 ,'1',8.88,'awdf_200921','002','D001',1082)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000029','09/22/2009 12:00:00 AM',8.26,17.03 ,'1',8.77,'awdf_200921','002','D002',1083)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000033','09/23/2009 12:00:00 AM',7.41,17.16 ,'1',9.75,'awdf_200921','002','D002',1087)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000022','09/23/2009 12:00:00 AM',8.03,17.05 ,'1',9.02,'awdf_200921','002','D002',1088)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000032','09/23/2009 12:00:00 AM',8.03,17.03 ,'1',9.000001,'awdf_200921','002','D002',1089)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000020','09/23/2009 12:00:00 AM',8.04,17.05 ,'1',9.009999,'awdf_200921','002','D001',1090)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000031','09/23/2009 12:00:00 AM',8.09,17.02 ,'1',8.93,'awdf_200921','002','D001',1091)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000023','09/23/2009 12:00:00 AM',8.13,17.02 ,'1',8.89,'awdf_200921','002','D002',1092)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000027','09/23/2009 12:00:00 AM',8.13,17.01 ,'1',8.88,'awdf_200921','002','D002',1093)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000016','09/23/2009 12:00:00 AM',8.17,17.03 ,'1',8.860001,'awdf_200921','002','D002',1094)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000029','09/23/2009 12:00:00 AM',8.25,17.02 ,'1',8.77,'awdf_200921','002','D002',1095)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000035','09/23/2009 12:00:00 AM',8.25,17.05 ,'1',8.799999,'awdf_200921','002','D002',1096)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000033','09/24/2009 12:00:00 AM',7.52,17.15 ,'1',9.629999,'awdf_200921','002','D002',1098)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000031','09/24/2009 12:00:00 AM',7.55,17.02 ,'1',9.47,'awdf_200921','002','D001',1099)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000032','09/24/2009 12:00:00 AM',7.59,17.03 ,'1',9.440001,'awdf_200921','002','D002',1100)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000023','09/24/2009 12:00:00 AM',8.01,17.03 ,'1',9.02,'awdf_200921','002','D002',1101)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000016','09/24/2009 12:00:00 AM',8.06,17.03 ,'1',8.97,'awdf_200921','002','D002',1102)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000029','09/24/2009 12:00:00 AM',8.17,17.02 ,'1',8.85,'awdf_200921','002','D002',1103)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000022','09/24/2009 12:00:00 AM',8.19,17.03 ,'1',8.840001,'awdf_200921','002','D002',1104)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000035','09/24/2009 12:00:00 AM',8.2,17.06 ,'1',8.86,'awdf_200921','002','D002',1105)
+
+
+12/05/2009  12:24 PM
+Error : INSERT statement conflicted with COLUMN FOREIGN KEY constraint 'FK_t03_01_processed_clock_in_t00_00download_hdr'. The conflict occurred in database 'TimeAttendance', table 't00_00download_hdr', column 'downl_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t03_01_processed_clock_in (emp_id,att_date,in_time,out_time,present, hrs_worked, downl_id,workrule_applied,dept_id,record_seq ) VALUES('0000000020','09/24/2009 12:00:00 AM',8.3,17.06 ,'1',8.759999,'awdf_200921','002','D001',1106)
+
+
+12/11/2009  2:32 PM
+Error : Line 1: Incorrect syntax near ')'.
+SQL Stmt : INSERT INTO t03_02monthly_attendance_details(emp_id,yymm,hrs_worked_mon, no_of_days_worked,dept_id,basic_salary,paye)VALUES('0000000020','92009',62.319995,11, 'D001',54776.0000 ,)
+
+
+12/11/2009  2:33 PM
+Error : Line 1: Incorrect syntax near ')'.
+SQL Stmt : INSERT INTO t03_02monthly_attendance_details(emp_id,yymm,hrs_worked_mon, no_of_days_worked,dept_id,basic_salary,paye)VALUES('0000000020','92009',62.319995,11, 'D001',54776.0000 ,)
+
+

@@ -1,0 +1,7 @@
+bin\Debug\ProgressBar.dll
+bin\Debug\ProgressBar.pdb
+obj\Debug\ResolveAssemblyReference.cache
+obj\Debug\ProgressBar.ProgressControl.resources
+obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+obj\Debug\ProgressBar.dll
+obj\Debug\ProgressBar.pdb

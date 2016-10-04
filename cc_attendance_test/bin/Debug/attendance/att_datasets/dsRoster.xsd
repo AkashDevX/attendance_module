@@ -1,0 +1,11 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <Table>
+    <EmpId>0000002052</EmpId>
+    <EmpName>employee  name</EmpName>
+    <DepName>Default Department</DepName>
+    <RosDate>2011-11-08T00:00:00+06:00</RosDate>
+    <workRulName>Staff Working Day</workRulName>
+    <rulID>ST_NW</rulID>
+  </Table>
+</NewDataSet>

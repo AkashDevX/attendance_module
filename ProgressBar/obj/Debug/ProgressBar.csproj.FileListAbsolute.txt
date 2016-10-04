@@ -1,0 +1,7 @@
+F:\Krishan\Payroll Developing Project_Source Code\cc_attendance_test_8.3_dev\ProgressBar\bin\Debug\ProgressBar.dll
+F:\Krishan\Payroll Developing Project_Source Code\cc_attendance_test_8.3_dev\ProgressBar\bin\Debug\ProgressBar.pdb
+F:\Krishan\Payroll Developing Project_Source Code\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.csprojResolveAssemblyReference.cache
+F:\Krishan\Payroll Developing Project_Source Code\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+F:\Krishan\Payroll Developing Project_Source Code\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+F:\Krishan\Payroll Developing Project_Source Code\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.dll
+F:\Krishan\Payroll Developing Project_Source Code\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.pdb

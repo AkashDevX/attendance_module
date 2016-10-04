@@ -1,0 +1,703 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="12.0">
+  <PropertyGroup>
+    <ProjectType>Local</ProjectType>
+    <ProductVersion>8.0.50727</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{6CB486A3-F687-4717-A608-5BCA9AB58AF4}</ProjectGuid>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ApplicationIcon>
+    </ApplicationIcon>
+    <AssemblyKeyContainerName>
+    </AssemblyKeyContainerName>
+    <AssemblyName>cc_attendance</AssemblyName>
+    <AssemblyOriginatorKeyFile>
+    </AssemblyOriginatorKeyFile>
+    <DefaultClientScript>JScript</DefaultClientScript>
+    <DefaultHTMLPageLayout>Grid</DefaultHTMLPageLayout>
+    <DefaultTargetSchema>IE50</DefaultTargetSchema>
+    <DelaySign>false</DelaySign>
+    <OutputType>Library</OutputType>
+    <RootNamespace>cc_attendance</RootNamespace>
+    <RunPostBuildEvent>OnBuildSuccess</RunPostBuildEvent>
+    <StartupObject>
+    </StartupObject>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <OldToolsVersion>2.0</OldToolsVersion>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <BaseAddress>285212672</BaseAddress>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <ConfigurationOverrideFile>
+    </ConfigurationOverrideFile>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DocumentationFile>
+    </DocumentationFile>
+    <DebugSymbols>true</DebugSymbols>
+    <FileAlignment>4096</FileAlignment>
+    <NoStdLib>false</NoStdLib>
+    <NoWarn>
+    </NoWarn>
+    <Optimize>false</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>4</WarningLevel>
+    <DebugType>full</DebugType>
+    <ErrorReport>prompt</ErrorReport>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <BaseAddress>285212672</BaseAddress>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <ConfigurationOverrideFile>
+    </ConfigurationOverrideFile>
+    <DefineConstants>TRACE</DefineConstants>
+    <DocumentationFile>
+    </DocumentationFile>
+    <DebugSymbols>false</DebugSymbols>
+    <FileAlignment>4096</FileAlignment>
+    <NoStdLib>false</NoStdLib>
+    <NoWarn>
+    </NoWarn>
+    <Optimize>true</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>4</WarningLevel>
+    <DebugType>none</DebugType>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <BaseAddress>285212672</BaseAddress>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <BaseAddress>285212672</BaseAddress>
+    <Optimize>true</Optimize>
+    <DebugType>
+    </DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ADODB, Version=7.0.3300.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="cc_scheduled_payroll, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\CC Automated Attecdance System\CC Automated Attecdance System_1.2\cc_scheduled_payroll\bin\Debug\cc_scheduled_payroll.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=10.2.3600.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Enterprise.Framework, Version=10.2.3600.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Enterprise.InfoStore, Version=10.2.3600.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=10.2.3600.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\WINDOWS\assembly\GAC_MSIL\CrystalDecisions.ReportSource\10.2.3600.0__692fbea5521e1304\CrystalDecisions.ReportSource.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared, Version=10.2.3600.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=10.2.3600.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="LogData_Extractor, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <ExecutableExtension>.exe</ExecutableExtension>
+      <HintPath>..\..\TextLog_Extractor_v02_dev\TextLog_Extractor\bin\Debug\LogData_Extractor.exe</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="NIC_Infor, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL" />
+    <Reference Include="Settings, Version=1.0.3586.27909, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>.\Settings.dll</HintPath>
+    </Reference>
+    <Reference Include="SSLib, Version=1.0.4918.17219, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\cc_attendance_test\bin\SSLib.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <Name>System</Name>
+    </Reference>
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Configuration.Install" />
+    <Reference Include="System.Data">
+      <Name>System.Data</Name>
+    </Reference>
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Drawing">
+      <Name>System.Drawing</Name>
+    </Reference>
+    <Reference Include="System.Web.Services, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\WINDOWS\assembly\GAC_MSIL\System.Web.Services\2.0.0.0__b03f5f7f11d50a3a\System.Web.Services.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Forms">
+      <Name>System.Windows.Forms</Name>
+    </Reference>
+    <Reference Include="System.Xml">
+      <Name>System.XML</Name>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="att_cls_audit_trail\Cls_AuditAllowances.cs" />
+    <Compile Include="att_cls_audit_trail\Cls_AuditAttendance.cs" />
+    <Compile Include="att_cls_audit_trail\Cls_AuditEmpMstr.cs" />
+    <Compile Include="att_cls_db_initialize\Cls_AttendanceRaqData.cs" />
+    <Compile Include="att_cls_db_initialize\DataBaseInitializer.cs" />
+    <Compile Include="att_cls_master\cls_abnormalities.cs" />
+    <Compile Include="att_cls_master\Cls_AttendanceMachine.cs" />
+    <Compile Include="att_cls_master\Cls_att_download_hdr.cs" />
+    <Compile Include="att_cls_master\Cls_Company.cs" />
+    <Compile Include="att_cls_master\Cls_ConfMltDownData.cs" />
+    <Compile Include="att_cls_master\Cls_Department.cs" />
+    <Compile Include="att_cls_master\Cls_Designation.cs" />
+    <Compile Include="att_cls_master\cls_employee.cs" />
+    <Compile Include="att_cls_master\cls_holiday.cs" />
+    <Compile Include="att_cls_master\Cls_HolidayType.cs" />
+    <Compile Include="att_cls_master\Cls_JobCategory.cs" />
+    <Compile Include="att_cls_master\Cls_Roster.cs" />
+    <Compile Include="att_cls_master\Cls_sch_m00_01schedule .cs" />
+    <Compile Include="att_cls_master\Cls_settings.cs" />
+    <Compile Include="att_cls_master\Cls_Shift.cs" />
+    <Compile Include="att_cls_master\Cls_std_recipient.cs" />
+    <Compile Include="att_cls_trnxn\Cls_TempRoster.cs" />
+    <Compile Include="att_cls_master\Cls_TxtDwonSett.cs" />
+    <Compile Include="att_cls_master\Cls_WorkRule.cs" />
+    <Compile Include="att_cls_master\ifc_masterobject.cs" />
+    <Compile Include="att_cls_trnxn\Cls_Attendance_record.cs" />
+    <Compile Include="att_cls_trnxn\Cls_att_download_data.cs" />
+    <Compile Include="att_cls_trnxn\Cls_Att_Rec_Transit.cs" />
+    <Compile Include="att_cls_trnxn\Cls_Summerize_Data.cs" />
+    <Compile Include="att_frm_master\example1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_master\example1.Designer.cs">
+      <DependentUpon>example1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_master\FrmRosterProgress.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_master\FrmRosterProgress.Designer.cs">
+      <DependentUpon>FrmRosterProgress.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_master\FrmRosterViewer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_master\FrmRosterViewer.Designer.cs">
+      <DependentUpon>FrmRosterViewer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_master\Frm_EasyRosterSetup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_master\Frm_EasyRosterSetup.Designer.cs">
+      <DependentUpon>Frm_EasyRosterSetup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_master\Frm_Recipient.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_master\Frm_Recipient.designer.cs">
+      <DependentUpon>Frm_Recipient.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_master\Frm_Add_Activity.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_master\Frm_Add_Activity.designer.cs">
+      <DependentUpon>Frm_Add_Activity.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_trnxn\Frm_actvt_recipient.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_trnxn\Frm_actvt_recipient.Designer.cs">
+      <DependentUpon>Frm_actvt_recipient.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_db_initialize\Frm_Dependancies.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_db_initialize\Frm_Dependancies.designer.cs">
+      <DependentUpon>Frm_Dependancies.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_db_initialize\Frm_Initializer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_db_initialize\Frm_Initializer.designer.cs">
+      <DependentUpon>Frm_Initializer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_master\FrmMast_01Employee.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_master\FrmMast_01Employee.designer.cs">
+      <DependentUpon>FrmMast_01Employee.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_master\frmMast_02Company.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_master\frmMast_02Company.designer.cs">
+      <DependentUpon>frmMast_02Company.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_master\FrmMast_02Department.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_master\FrmMast_02Department.designer.cs">
+      <DependentUpon>FrmMast_02Department.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_master\frmMast_05Designation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_master\frmMast_05Designation.Designer.cs">
+      <DependentUpon>frmMast_05Designation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_master\frmMast_06WorkRule.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_master\frmMast_06WorkRule.Designer.cs">
+      <DependentUpon>frmMast_06WorkRule.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_master\frmMast_07Holiday.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_master\frmMast_07Holiday.designer.cs">
+      <DependentUpon>frmMast_07Holiday.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_master\frmNewRoster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_master\frmNewRoster.Designer.cs">
+      <DependentUpon>frmNewRoster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_master\Frm_holidayType.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_master\Frm_holidayType.Designer.cs">
+      <DependentUpon>Frm_holidayType.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_master\Frm_Shifts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_master\Frm_Shifts.designer.cs">
+      <DependentUpon>Frm_Shifts.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_master\frm_shiftsforjobs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_master\frm_shiftsforjobs.Designer.cs">
+      <DependentUpon>frm_shiftsforjobs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_master\frmMast_03Attendance Machine.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_master\frmMast_03Attendance Machine.Designer.cs">
+      <DependentUpon>frmMast_03Attendance Machine.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_master\FrmMast_04Job category.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_master\FrmMast_04Job category.Designer.cs">
+      <DependentUpon>FrmMast_04Job category.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_master\Frm_TxtDownSett.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_master\Frm_TxtDownSett.Designer.cs">
+      <DependentUpon>Frm_TxtDownSett.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_trnxn\Frm_ImportRosterCSV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_trnxn\Frm_ImportRosterCSV.Designer.cs">
+      <DependentUpon>Frm_ImportRosterCSV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_utility\Cls_att_Util_CheckInvalidchars.cs" />
+    <Compile Include="att_utility\CSVManager.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_report_master.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_report_master.Designer.cs">
+      <DependentUpon>frm_report_master.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_trnxn\frm_confm_att_bysel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_trnxn\frm_confm_att_bysel.Designer.cs">
+      <DependentUpon>frm_confm_att_bysel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_trnxn\frm_analyse_dnlds.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_trnxn\frm_analyse_dnlds.Designer.cs">
+      <DependentUpon>frm_analyse_dnlds.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_trnxn\frm_att_sync.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_trnxn\frm_att_sync.Designer.cs">
+      <DependentUpon>frm_att_sync.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_trnxn\frm_conferm_Att_data.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_trnxn\frm_conferm_Att_data.designer.cs">
+      <DependentUpon>frm_conferm_Att_data.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_trnxn\frm_ConfMltDownData.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_trnxn\frm_ConfMltDownData.Designer.cs">
+      <DependentUpon>frm_ConfMltDownData.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_trnxn\Frm_download_data.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_trnxn\Frm_download_data.designer.cs">
+      <DependentUpon>Frm_download_data.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_trnxn\frm_dwnld_textfile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_trnxn\frm_dwnld_textfile.Designer.cs">
+      <DependentUpon>frm_dwnld_textfile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_trnxn\Frm_epf.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_trnxn\Frm_epf.Designer.cs">
+      <DependentUpon>Frm_epf.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_trnxn\Frm_etf.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_trnxn\Frm_etf.Designer.cs">
+      <DependentUpon>Frm_etf.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_trnxn\Frm_gen_monthly_summary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_trnxn\Frm_gen_monthly_summary.Designer.cs">
+      <DependentUpon>Frm_gen_monthly_summary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_trnxn\frm_latest_ab_report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_trnxn\frm_latest_ab_report.Designer.cs">
+      <DependentUpon>frm_latest_ab_report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_trnxn\Frm_payslip_rem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_trnxn\Frm_payslip_rem.Designer.cs">
+      <DependentUpon>Frm_payslip_rem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_trnxn\Frm_process_attendance_records.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_trnxn\Frm_process_attendance_records.Designer.cs">
+      <DependentUpon>Frm_process_attendance_records.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_trnxn\frm_regroup_multi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_trnxn\frm_regroup_multi.Designer.cs">
+      <DependentUpon>frm_regroup_multi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_trnxn\Frm_resolve_abnms.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_trnxn\Frm_resolve_abnms.Designer.cs">
+      <DependentUpon>Frm_resolve_abnms.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_trnxn\frm_rpt_genMonthly_sum.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_trnxn\frm_rpt_genMonthly_sum.Designer.cs">
+      <DependentUpon>frm_rpt_genMonthly_sum.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_trnxn\frm_summerizeData.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_trnxn\frm_summerizeData.Designer.cs">
+      <DependentUpon>frm_summerizeData.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_trnxn\Fr_record_timecards.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_trnxn\Fr_record_timecards.Designer.cs">
+      <DependentUpon>Fr_record_timecards.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_utility\Cls_attn_utility_methods.cs" />
+    <Compile Include="att_utility\create_date.cs" />
+    <Compile Include="cls_atver.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="att_frm_master\example1.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>example1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_master\FrmRosterProgress.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>FrmRosterProgress.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_master\FrmRosterViewer.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>FrmRosterViewer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_master\Frm_EasyRosterSetup.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Frm_EasyRosterSetup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_master\Frm_Recipient.resx">
+      <DependentUpon>Frm_Recipient.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_master\Frm_Add_Activity.resx">
+      <DependentUpon>Frm_Add_Activity.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_trnxn\Frm_actvt_recipient.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Frm_actvt_recipient.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_db_initialize\Frm_Dependancies.resx">
+      <DependentUpon>Frm_Dependancies.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_db_initialize\Frm_Initializer.resx">
+      <DependentUpon>Frm_Initializer.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_master\FrmMast_01Employee.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>FrmMast_01Employee.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_master\frmMast_02Company.resx">
+      <DependentUpon>frmMast_02Company.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_master\FrmMast_02Department.resx">
+      <DependentUpon>FrmMast_02Department.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_master\frmMast_03Attendance Machine.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmMast_03Attendance Machine.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_master\FrmMast_04Job category.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>FrmMast_04Job category.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_master\frmMast_05Designation.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmMast_05Designation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_master\frmMast_06WorkRule.resx">
+      <DependentUpon>frmMast_06WorkRule.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_master\frmMast_07Holiday.resx">
+      <DependentUpon>frmMast_07Holiday.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_master\frmNewRoster.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmNewRoster.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_master\Frm_holidayType.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Frm_holidayType.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_master\Frm_Shifts.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Frm_Shifts.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_master\frm_shiftsforjobs.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frm_shiftsforjobs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_master\Frm_TxtDownSett.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Frm_TxtDownSett.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_trnxn\Frm_ImportRosterCSV.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Frm_ImportRosterCSV.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_report_master.resx">
+      <DependentUpon>frm_report_master.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_trnxn\frm_analyse_dnlds.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frm_analyse_dnlds.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_trnxn\frm_att_sync.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frm_att_sync.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_trnxn\frm_conferm_Att_data.resx">
+      <DependentUpon>frm_conferm_Att_data.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_trnxn\frm_ConfMltDownData.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frm_ConfMltDownData.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_trnxn\frm_confm_att_bysel.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frm_confm_att_bysel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_trnxn\Frm_download_data.resx">
+      <DependentUpon>Frm_download_data.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_trnxn\frm_dwnld_textfile.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frm_dwnld_textfile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_trnxn\Frm_epf.resx">
+      <DependentUpon>Frm_epf.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_trnxn\Frm_etf.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Frm_etf.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_trnxn\Frm_gen_monthly_summary.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Frm_gen_monthly_summary.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_trnxn\frm_latest_ab_report.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frm_latest_ab_report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_trnxn\Frm_payslip_rem.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Frm_payslip_rem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_trnxn\Frm_process_attendance_records.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Frm_process_attendance_records.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_trnxn\frm_regroup_multi.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frm_regroup_multi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_trnxn\Frm_resolve_abnms.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Frm_resolve_abnms.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_trnxn\frm_rpt_genMonthly_sum.resx">
+      <DependentUpon>frm_rpt_genMonthly_sum.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_trnxn\frm_summerizeData.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frm_summerizeData.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_trnxn\Fr_record_timecards.resx">
+      <DependentUpon>Fr_record_timecards.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <SubType>Designer</SubType>
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{967B4E0D-AD0C-4609-AB67-0FA40C0206D8}" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1385123560_Add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1385123548_Reset.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1385123474_Cancel.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1385123681_Cancel__Red.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1385123664_save.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1385123919_Save.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1385123967_Save.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1385124043_Cancel.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Image1.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\prograss_cyber.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\prograss_cyber1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\prograss_cyber2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PreBuildEvent>
+    </PreBuildEvent>
+    <PostBuildEvent>
+    </PostBuildEvent>
+  </PropertyGroup>
+</Project>

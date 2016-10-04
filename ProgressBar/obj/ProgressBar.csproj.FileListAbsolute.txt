@@ -1,0 +1,427 @@
+D:\Developing Codings\Emcee - P182\Payroll_development_versions\Attendance ver_5.0b (After QA )\cc_attendance\ProgressBar\bin\Debug\ProgressBar.dll
+D:\Developing Codings\Emcee - P182\Payroll_development_versions\Attendance ver_5.0b (After QA )\cc_attendance\ProgressBar\bin\Debug\ProgressBar.pdb
+D:\Developing Codings\Emcee - P182\Payroll_development_versions\Attendance ver_5.0b (After QA )\cc_attendance\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+D:\Developing Codings\Emcee - P182\Payroll_development_versions\Attendance ver_5.0b (After QA )\cc_attendance\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+D:\Developing Codings\Emcee - P182\Payroll_development_versions\Attendance ver_5.0b (After QA )\cc_attendance\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+D:\Developing Codings\Emcee - P182\Payroll_development_versions\Attendance ver_5.0b (After QA )\cc_attendance\ProgressBar\obj\Debug\ProgressBar.dll
+D:\Developing Codings\Emcee - P182\Payroll_development_versions\Attendance ver_5.0b (After QA )\cc_attendance\ProgressBar\obj\Debug\ProgressBar.pdb
+D:\Developing Codings\Emcee - P182\Payroll_development_versions\Attendance ver_5.0c\cc_attendance\ProgressBar\bin\Debug\ProgressBar.dll
+D:\Developing Codings\Emcee - P182\Payroll_development_versions\Attendance ver_5.0c\cc_attendance\ProgressBar\bin\Debug\ProgressBar.pdb
+D:\Developing Codings\Emcee - P182\Payroll_development_versions\Attendance ver_5.0c\cc_attendance\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+D:\Developing Codings\Emcee - P182\Payroll_development_versions\Attendance ver_5.0c\cc_attendance\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+D:\Developing Codings\Emcee - P182\Payroll_development_versions\Attendance ver_5.0c\cc_attendance\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+D:\Developing Codings\Emcee - P182\Payroll_development_versions\Attendance ver_5.0c\cc_attendance\ProgressBar\obj\Debug\ProgressBar.dll
+D:\Developing Codings\Emcee - P182\Payroll_development_versions\Attendance ver_5.0c\cc_attendance\ProgressBar\obj\Debug\ProgressBar.pdb
+E:\Attendance ver_5.0c\cc_attendance\ProgressBar\bin\Debug\ProgressBar.dll
+E:\Attendance ver_5.0c\cc_attendance\ProgressBar\bin\Debug\ProgressBar.pdb
+E:\Attendance ver_5.0c\cc_attendance\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+E:\Attendance ver_5.0c\cc_attendance\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+E:\Attendance ver_5.0c\cc_attendance\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+E:\Attendance ver_5.0c\cc_attendance\ProgressBar\obj\Debug\ProgressBar.dll
+E:\Attendance ver_5.0c\cc_attendance\ProgressBar\obj\Debug\ProgressBar.pdb
+D:\Payroll_App_20120215_on\Attendance ver_5.0c\cc_attendance\ProgressBar\bin\Debug\ProgressBar.dll
+D:\Payroll_App_20120215_on\Attendance ver_5.0c\cc_attendance\ProgressBar\bin\Debug\ProgressBar.pdb
+D:\Payroll_App_20120215_on\Attendance ver_5.0c\cc_attendance\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+D:\Payroll_App_20120215_on\Attendance ver_5.0c\cc_attendance\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+D:\Payroll_App_20120215_on\Attendance ver_5.0c\cc_attendance\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+D:\Payroll_App_20120215_on\Attendance ver_5.0c\cc_attendance\ProgressBar\obj\Debug\ProgressBar.dll
+D:\Payroll_App_20120215_on\Attendance ver_5.0c\cc_attendance\ProgressBar\obj\Debug\ProgressBar.pdb
+D:\A _Payroll_App_20120215_on\Attendance ver_5.0c\cc_attendance\ProgressBar\bin\Debug\ProgressBar.dll
+D:\A _Payroll_App_20120215_on\Attendance ver_5.0c\cc_attendance\ProgressBar\bin\Debug\ProgressBar.pdb
+D:\A _Payroll_App_20120215_on\Attendance ver_5.0c\cc_attendance\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+D:\A _Payroll_App_20120215_on\Attendance ver_5.0c\cc_attendance\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+D:\A _Payroll_App_20120215_on\Attendance ver_5.0c\cc_attendance\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+D:\A _Payroll_App_20120215_on\Attendance ver_5.0c\cc_attendance\ProgressBar\obj\Debug\ProgressBar.dll
+D:\A _Payroll_App_20120215_on\Attendance ver_5.0c\cc_attendance\ProgressBar\obj\Debug\ProgressBar.pdb
+E:\Attendance ver_5.0d\cc_attendance\ProgressBar\bin\Debug\ProgressBar.dll
+E:\Attendance ver_5.0d\cc_attendance\ProgressBar\bin\Debug\ProgressBar.pdb
+E:\Attendance ver_5.0d\cc_attendance\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+E:\Attendance ver_5.0d\cc_attendance\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+E:\Attendance ver_5.0d\cc_attendance\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+E:\Attendance ver_5.0d\cc_attendance\ProgressBar\obj\Debug\ProgressBar.dll
+E:\Attendance ver_5.0d\cc_attendance\ProgressBar\obj\Debug\ProgressBar.pdb
+E:\Attendance ver_5.0f\cc_attendance\ProgressBar\bin\Debug\ProgressBar.dll
+E:\Attendance ver_5.0f\cc_attendance\ProgressBar\bin\Debug\ProgressBar.pdb
+E:\Attendance ver_5.0f\cc_attendance\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+E:\Attendance ver_5.0f\cc_attendance\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+E:\Attendance ver_5.0f\cc_attendance\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+E:\Attendance ver_5.0f\cc_attendance\ProgressBar\obj\Debug\ProgressBar.dll
+E:\Attendance ver_5.0f\cc_attendance\ProgressBar\obj\Debug\ProgressBar.pdb
+E:\Attendance ver_5.0g\cc_attendance\ProgressBar\bin\Debug\ProgressBar.dll
+E:\Attendance ver_5.0g\cc_attendance\ProgressBar\bin\Debug\ProgressBar.pdb
+E:\Attendance ver_5.0g\cc_attendance\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+E:\Attendance ver_5.0g\cc_attendance\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+E:\Attendance ver_5.0g\cc_attendance\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+E:\Attendance ver_5.0g\cc_attendance\ProgressBar\obj\Debug\ProgressBar.dll
+E:\Attendance ver_5.0g\cc_attendance\ProgressBar\obj\Debug\ProgressBar.pdb
+E:\Attendance ver_5.0h\cc_attendance\ProgressBar\bin\Debug\ProgressBar.dll
+E:\Attendance ver_5.0h\cc_attendance\ProgressBar\bin\Debug\ProgressBar.pdb
+E:\Attendance ver_5.0h\cc_attendance\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+E:\Attendance ver_5.0h\cc_attendance\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+E:\Attendance ver_5.0h\cc_attendance\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+E:\Attendance ver_5.0h\cc_attendance\ProgressBar\obj\Debug\ProgressBar.dll
+E:\Attendance ver_5.0h\cc_attendance\ProgressBar\obj\Debug\ProgressBar.pdb
+E:\Attendance ver_5.1a\cc_attendance\ProgressBar\bin\Debug\ProgressBar.dll
+E:\Attendance ver_5.1a\cc_attendance\ProgressBar\bin\Debug\ProgressBar.pdb
+E:\Attendance ver_5.1a\cc_attendance\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+E:\Attendance ver_5.1a\cc_attendance\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+E:\Attendance ver_5.1a\cc_attendance\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+E:\Attendance ver_5.1a\cc_attendance\ProgressBar\obj\Debug\ProgressBar.dll
+E:\Attendance ver_5.1a\cc_attendance\ProgressBar\obj\Debug\ProgressBar.pdb
+E:\Attendance ver_5.1a_live\cc_attendance\ProgressBar\bin\Debug\ProgressBar.dll
+E:\Attendance ver_5.1a_live\cc_attendance\ProgressBar\bin\Debug\ProgressBar.pdb
+E:\Attendance ver_5.1a_live\cc_attendance\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+E:\Attendance ver_5.1a_live\cc_attendance\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+E:\Attendance ver_5.1a_live\cc_attendance\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+E:\Attendance ver_5.1a_live\cc_attendance\ProgressBar\obj\Debug\ProgressBar.dll
+E:\Attendance ver_5.1a_live\cc_attendance\ProgressBar\obj\Debug\ProgressBar.pdb
+E:\Attendance ver_5.1b\cc_attendance\ProgressBar\bin\Debug\ProgressBar.dll
+E:\Attendance ver_5.1b\cc_attendance\ProgressBar\bin\Debug\ProgressBar.pdb
+E:\Attendance ver_5.1b\cc_attendance\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+E:\Attendance ver_5.1b\cc_attendance\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+E:\Attendance ver_5.1b\cc_attendance\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+E:\Attendance ver_5.1b\cc_attendance\ProgressBar\obj\Debug\ProgressBar.dll
+E:\Attendance ver_5.1b\cc_attendance\ProgressBar\obj\Debug\ProgressBar.pdb
+E:\Attendance ver_5.1c\cc_attendance\ProgressBar\bin\Debug\ProgressBar.dll
+E:\Attendance ver_5.1c\cc_attendance\ProgressBar\bin\Debug\ProgressBar.pdb
+E:\Attendance ver_5.1c\cc_attendance\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+E:\Attendance ver_5.1c\cc_attendance\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+E:\Attendance ver_5.1c\cc_attendance\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+E:\Attendance ver_5.1c\cc_attendance\ProgressBar\obj\Debug\ProgressBar.dll
+E:\Attendance ver_5.1c\cc_attendance\ProgressBar\obj\Debug\ProgressBar.pdb
+E:\Attendance ver_5.1d\cc_attendance_5.1d\ProgressBar\bin\Debug\ProgressBar.dll
+E:\Attendance ver_5.1d\cc_attendance_5.1d\ProgressBar\bin\Debug\ProgressBar.pdb
+E:\Attendance ver_5.1d\cc_attendance_5.1d\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+E:\Attendance ver_5.1d\cc_attendance_5.1d\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+E:\Attendance ver_5.1d\cc_attendance_5.1d\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+E:\Attendance ver_5.1d\cc_attendance_5.1d\ProgressBar\obj\Debug\ProgressBar.dll
+E:\Attendance ver_5.1d\cc_attendance_5.1d\ProgressBar\obj\Debug\ProgressBar.pdb
+I:\cc_attendance_test_5.1d\ProgressBar\bin\Debug\ProgressBar.dll
+I:\cc_attendance_test_5.1d\ProgressBar\bin\Debug\ProgressBar.pdb
+I:\cc_attendance_test_5.1d\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+I:\cc_attendance_test_5.1d\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+I:\cc_attendance_test_5.1d\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+I:\cc_attendance_test_5.1d\ProgressBar\obj\Debug\ProgressBar.dll
+I:\cc_attendance_test_5.1d\ProgressBar\obj\Debug\ProgressBar.pdb
+D:\Tharinduuuu\cc_attendance_test_5.2d\ProgressBar\bin\Debug\ProgressBar.dll
+D:\Tharinduuuu\cc_attendance_test_5.2d\ProgressBar\bin\Debug\ProgressBar.pdb
+D:\Tharinduuuu\cc_attendance_test_5.2d\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+D:\Tharinduuuu\cc_attendance_test_5.2d\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+D:\Tharinduuuu\cc_attendance_test_5.2d\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+D:\Tharinduuuu\cc_attendance_test_5.2d\ProgressBar\obj\Debug\ProgressBar.dll
+D:\Tharinduuuu\cc_attendance_test_5.2d\ProgressBar\obj\Debug\ProgressBar.pdb
+D:\Tharinduuuu\some modification\cc_attendance_test_5.2d\ProgressBar\bin\Debug\ProgressBar.dll
+D:\Tharinduuuu\some modification\cc_attendance_test_5.2d\ProgressBar\bin\Debug\ProgressBar.pdb
+D:\Tharinduuuu\some modification\cc_attendance_test_5.2d\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+D:\Tharinduuuu\some modification\cc_attendance_test_5.2d\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+D:\Tharinduuuu\some modification\cc_attendance_test_5.2d\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+D:\Tharinduuuu\some modification\cc_attendance_test_5.2d\ProgressBar\obj\Debug\ProgressBar.dll
+D:\Tharinduuuu\some modification\cc_attendance_test_5.2d\ProgressBar\obj\Debug\ProgressBar.pdb
+D:\Tharinduuuu\some modification\cc_attendance_test_5.2d get settings from txtdwon_xettings table step 3\ProgressBar\bin\Debug\ProgressBar.dll
+D:\Tharinduuuu\some modification\cc_attendance_test_5.2d get settings from txtdwon_xettings table step 3\ProgressBar\bin\Debug\ProgressBar.pdb
+D:\Tharinduuuu\some modification\cc_attendance_test_5.2d get settings from txtdwon_xettings table step 3\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+D:\Tharinduuuu\some modification\cc_attendance_test_5.2d get settings from txtdwon_xettings table step 3\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+D:\Tharinduuuu\some modification\cc_attendance_test_5.2d get settings from txtdwon_xettings table step 3\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+D:\Tharinduuuu\some modification\cc_attendance_test_5.2d get settings from txtdwon_xettings table step 3\ProgressBar\obj\Debug\ProgressBar.dll
+D:\Tharinduuuu\some modification\cc_attendance_test_5.2d get settings from txtdwon_xettings table step 3\ProgressBar\obj\Debug\ProgressBar.pdb
+D:\Tharinduuuu\some modification\cc_attendance_test_5.3 get settings from txtdwon_xettings table step 3\ProgressBar\bin\Debug\ProgressBar.dll
+D:\Tharinduuuu\some modification\cc_attendance_test_5.3 get settings from txtdwon_xettings table step 3\ProgressBar\bin\Debug\ProgressBar.pdb
+D:\Tharinduuuu\some modification\cc_attendance_test_5.3 get settings from txtdwon_xettings table step 3\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+D:\Tharinduuuu\some modification\cc_attendance_test_5.3 get settings from txtdwon_xettings table step 3\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+D:\Tharinduuuu\some modification\cc_attendance_test_5.3 get settings from txtdwon_xettings table step 3\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+D:\Tharinduuuu\some modification\cc_attendance_test_5.3 get settings from txtdwon_xettings table step 3\ProgressBar\obj\Debug\ProgressBar.dll
+D:\Tharinduuuu\some modification\cc_attendance_test_5.3 get settings from txtdwon_xettings table step 3\ProgressBar\obj\Debug\ProgressBar.pdb
+D:\Tharinduuuu\cc_attendance_test_5.3 get settings from txtdwon_xettings table step 3\ProgressBar\bin\Debug\ProgressBar.dll
+D:\Tharinduuuu\cc_attendance_test_5.3 get settings from txtdwon_xettings table step 3\ProgressBar\bin\Debug\ProgressBar.pdb
+D:\Tharinduuuu\cc_attendance_test_5.3 get settings from txtdwon_xettings table step 3\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+D:\Tharinduuuu\cc_attendance_test_5.3 get settings from txtdwon_xettings table step 3\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+D:\Tharinduuuu\cc_attendance_test_5.3 get settings from txtdwon_xettings table step 3\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+D:\Tharinduuuu\cc_attendance_test_5.3 get settings from txtdwon_xettings table step 3\ProgressBar\obj\Debug\ProgressBar.dll
+D:\Tharinduuuu\cc_attendance_test_5.3 get settings from txtdwon_xettings table step 3\ProgressBar\obj\Debug\ProgressBar.pdb
+E:\Attendance ver_5.3_live\cc_attendance_test_5.3_live\ProgressBar\bin\Debug\ProgressBar.dll
+E:\Attendance ver_5.3_live\cc_attendance_test_5.3_live\ProgressBar\bin\Debug\ProgressBar.pdb
+E:\Attendance ver_5.3_live\cc_attendance_test_5.3_live\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+E:\Attendance ver_5.3_live\cc_attendance_test_5.3_live\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+E:\Attendance ver_5.3_live\cc_attendance_test_5.3_live\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+E:\Attendance ver_5.3_live\cc_attendance_test_5.3_live\ProgressBar\obj\Debug\ProgressBar.dll
+E:\Attendance ver_5.3_live\cc_attendance_test_5.3_live\ProgressBar\obj\Debug\ProgressBar.pdb
+E:\Attendance ver_5.3_live\cc_attendance_test_5.4\ProgressBar\bin\Debug\ProgressBar.dll
+E:\Attendance ver_5.3_live\cc_attendance_test_5.4\ProgressBar\bin\Debug\ProgressBar.pdb
+E:\Attendance ver_5.3_live\cc_attendance_test_5.4\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+E:\Attendance ver_5.3_live\cc_attendance_test_5.4\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+E:\Attendance ver_5.3_live\cc_attendance_test_5.4\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+E:\Attendance ver_5.3_live\cc_attendance_test_5.4\ProgressBar\obj\Debug\ProgressBar.dll
+E:\Attendance ver_5.3_live\cc_attendance_test_5.4\ProgressBar\obj\Debug\ProgressBar.pdb
+D:\Tharinduuuu\cc_attendance_test_5.4_live\ProgressBar\bin\Debug\ProgressBar.dll
+D:\Tharinduuuu\cc_attendance_test_5.4_live\ProgressBar\bin\Debug\ProgressBar.pdb
+D:\Tharinduuuu\cc_attendance_test_5.4_live\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+D:\Tharinduuuu\cc_attendance_test_5.4_live\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+D:\Tharinduuuu\cc_attendance_test_5.4_live\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+D:\Tharinduuuu\cc_attendance_test_5.4_live\ProgressBar\obj\Debug\ProgressBar.dll
+D:\Tharinduuuu\cc_attendance_test_5.4_live\ProgressBar\obj\Debug\ProgressBar.pdb
+D:\Tharinduuuu\cc_attendance_test_5.5\ProgressBar\bin\Debug\ProgressBar.dll
+D:\Tharinduuuu\cc_attendance_test_5.5\ProgressBar\bin\Debug\ProgressBar.pdb
+D:\Tharinduuuu\cc_attendance_test_5.5\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+D:\Tharinduuuu\cc_attendance_test_5.5\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+D:\Tharinduuuu\cc_attendance_test_5.5\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+D:\Tharinduuuu\cc_attendance_test_5.5\ProgressBar\obj\Debug\ProgressBar.dll
+D:\Tharinduuuu\cc_attendance_test_5.5\ProgressBar\obj\Debug\ProgressBar.pdb
+D:\Tharinduuuu\cc_attendance_test_5.6\ProgressBar\bin\Debug\ProgressBar.dll
+D:\Tharinduuuu\cc_attendance_test_5.6\ProgressBar\bin\Debug\ProgressBar.pdb
+D:\Tharinduuuu\cc_attendance_test_5.6\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+D:\Tharinduuuu\cc_attendance_test_5.6\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+D:\Tharinduuuu\cc_attendance_test_5.6\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+D:\Tharinduuuu\cc_attendance_test_5.6\ProgressBar\obj\Debug\ProgressBar.dll
+D:\Tharinduuuu\cc_attendance_test_5.6\ProgressBar\obj\Debug\ProgressBar.pdb
+D:\Tharinduuuu\cc_attendance_test_5.7\ProgressBar\bin\Debug\ProgressBar.dll
+D:\Tharinduuuu\cc_attendance_test_5.7\ProgressBar\bin\Debug\ProgressBar.pdb
+D:\Tharinduuuu\cc_attendance_test_5.7\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+D:\Tharinduuuu\cc_attendance_test_5.7\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+D:\Tharinduuuu\cc_attendance_test_5.7\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+D:\Tharinduuuu\cc_attendance_test_5.7\ProgressBar\obj\Debug\ProgressBar.dll
+D:\Tharinduuuu\cc_attendance_test_5.7\ProgressBar\obj\Debug\ProgressBar.pdb
+F:\Attendance ver_5.8 Live\cc_attendance_test_5.8_inQA\ProgressBar\bin\Debug\ProgressBar.dll
+F:\Attendance ver_5.8 Live\cc_attendance_test_5.8_inQA\ProgressBar\bin\Debug\ProgressBar.pdb
+F:\Attendance ver_5.8 Live\cc_attendance_test_5.8_inQA\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+F:\Attendance ver_5.8 Live\cc_attendance_test_5.8_inQA\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+F:\Attendance ver_5.8 Live\cc_attendance_test_5.8_inQA\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+F:\Attendance ver_5.8 Live\cc_attendance_test_5.8_inQA\ProgressBar\obj\Debug\ProgressBar.dll
+F:\Attendance ver_5.8 Live\cc_attendance_test_5.8_inQA\ProgressBar\obj\Debug\ProgressBar.pdb
+F:\Attendance ver_5.9 Live\cc_attendance_test_5.9_live\ProgressBar\bin\Debug\ProgressBar.dll
+F:\Attendance ver_5.9 Live\cc_attendance_test_5.9_live\ProgressBar\bin\Debug\ProgressBar.pdb
+F:\Attendance ver_5.9 Live\cc_attendance_test_5.9_live\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+F:\Attendance ver_5.9 Live\cc_attendance_test_5.9_live\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+F:\Attendance ver_5.9 Live\cc_attendance_test_5.9_live\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+F:\Attendance ver_5.9 Live\cc_attendance_test_5.9_live\ProgressBar\obj\Debug\ProgressBar.dll
+F:\Attendance ver_5.9 Live\cc_attendance_test_5.9_live\ProgressBar\obj\Debug\ProgressBar.pdb
+F:\Attendance ver_5.9 Live\cc_attendance_test_7.0a_live\ProgressBar\bin\Debug\ProgressBar.dll
+F:\Attendance ver_5.9 Live\cc_attendance_test_7.0a_live\ProgressBar\bin\Debug\ProgressBar.pdb
+F:\Attendance ver_5.9 Live\cc_attendance_test_7.0a_live\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+F:\Attendance ver_5.9 Live\cc_attendance_test_7.0a_live\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+F:\Attendance ver_5.9 Live\cc_attendance_test_7.0a_live\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+F:\Attendance ver_5.9 Live\cc_attendance_test_7.0a_live\ProgressBar\obj\Debug\ProgressBar.dll
+F:\Attendance ver_5.9 Live\cc_attendance_test_7.0a_live\ProgressBar\obj\Debug\ProgressBar.pdb
+D:\Tharinduuuu\todo\Be4 Changes in modules\cc_attendance_test_7.1_dev\ProgressBar\bin\Debug\ProgressBar.dll
+D:\Tharinduuuu\todo\Be4 Changes in modules\cc_attendance_test_7.1_dev\ProgressBar\bin\Debug\ProgressBar.pdb
+D:\Tharinduuuu\todo\Be4 Changes in modules\cc_attendance_test_7.1_dev\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+D:\Tharinduuuu\todo\Be4 Changes in modules\cc_attendance_test_7.1_dev\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+D:\Tharinduuuu\todo\Be4 Changes in modules\cc_attendance_test_7.1_dev\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+D:\Tharinduuuu\todo\Be4 Changes in modules\cc_attendance_test_7.1_dev\ProgressBar\obj\Debug\ProgressBar.dll
+D:\Tharinduuuu\todo\Be4 Changes in modules\cc_attendance_test_7.1_dev\ProgressBar\obj\Debug\ProgressBar.pdb
+D:\Tharinduuuu\cc_attendance_test_7.1_dev\ProgressBar\bin\Debug\ProgressBar.dll
+D:\Tharinduuuu\cc_attendance_test_7.1_dev\ProgressBar\bin\Debug\ProgressBar.pdb
+D:\Tharinduuuu\cc_attendance_test_7.1_dev\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+D:\Tharinduuuu\cc_attendance_test_7.1_dev\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+D:\Tharinduuuu\cc_attendance_test_7.1_dev\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+D:\Tharinduuuu\cc_attendance_test_7.1_dev\ProgressBar\obj\Debug\ProgressBar.dll
+D:\Tharinduuuu\cc_attendance_test_7.1_dev\ProgressBar\obj\Debug\ProgressBar.pdb
+F:\Attendance ver_7.1_live\cc_attendance_test_7.1_dev\ProgressBar\bin\Debug\ProgressBar.dll
+F:\Attendance ver_7.1_live\cc_attendance_test_7.1_dev\ProgressBar\bin\Debug\ProgressBar.pdb
+F:\Attendance ver_7.1_live\cc_attendance_test_7.1_dev\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+F:\Attendance ver_7.1_live\cc_attendance_test_7.1_dev\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+F:\Attendance ver_7.1_live\cc_attendance_test_7.1_dev\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+F:\Attendance ver_7.1_live\cc_attendance_test_7.1_dev\ProgressBar\obj\Debug\ProgressBar.dll
+F:\Attendance ver_7.1_live\cc_attendance_test_7.1_dev\ProgressBar\obj\Debug\ProgressBar.pdb
+F:\Attendance ver_7.1_live\cc_attendance_test_7.1_live\ProgressBar\bin\Debug\ProgressBar.dll
+F:\Attendance ver_7.1_live\cc_attendance_test_7.1_live\ProgressBar\bin\Debug\ProgressBar.pdb
+F:\Attendance ver_7.1_live\cc_attendance_test_7.1_live\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+F:\Attendance ver_7.1_live\cc_attendance_test_7.1_live\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+F:\Attendance ver_7.1_live\cc_attendance_test_7.1_live\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+F:\Attendance ver_7.1_live\cc_attendance_test_7.1_live\ProgressBar\obj\Debug\ProgressBar.dll
+F:\Attendance ver_7.1_live\cc_attendance_test_7.1_live\ProgressBar\obj\Debug\ProgressBar.pdb
+D:\Tharinduuuu\cc_attendance_test_7.1_live\ProgressBar\bin\Debug\ProgressBar.dll
+D:\Tharinduuuu\cc_attendance_test_7.1_live\ProgressBar\bin\Debug\ProgressBar.pdb
+D:\Tharinduuuu\cc_attendance_test_7.1_live\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+D:\Tharinduuuu\cc_attendance_test_7.1_live\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+D:\Tharinduuuu\cc_attendance_test_7.1_live\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+D:\Tharinduuuu\cc_attendance_test_7.1_live\ProgressBar\obj\Debug\ProgressBar.dll
+D:\Tharinduuuu\cc_attendance_test_7.1_live\ProgressBar\obj\Debug\ProgressBar.pdb
+D:\Tharinduuuu\cc_attendance_test_7.2_dev\ProgressBar\bin\Debug\ProgressBar.dll
+D:\Tharinduuuu\cc_attendance_test_7.2_dev\ProgressBar\bin\Debug\ProgressBar.pdb
+D:\Tharinduuuu\cc_attendance_test_7.2_dev\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+D:\Tharinduuuu\cc_attendance_test_7.2_dev\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+D:\Tharinduuuu\cc_attendance_test_7.2_dev\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+D:\Tharinduuuu\cc_attendance_test_7.2_dev\ProgressBar\obj\Debug\ProgressBar.dll
+D:\Tharinduuuu\cc_attendance_test_7.2_dev\ProgressBar\obj\Debug\ProgressBar.pdb
+E:\Tharinduuuu\cc_attendance_test_7.2_dev\ProgressBar\bin\Debug\ProgressBar.dll
+E:\Tharinduuuu\cc_attendance_test_7.2_dev\ProgressBar\bin\Debug\ProgressBar.pdb
+E:\Tharinduuuu\cc_attendance_test_7.2_dev\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+E:\Tharinduuuu\cc_attendance_test_7.2_dev\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+E:\Tharinduuuu\cc_attendance_test_7.2_dev\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+E:\Tharinduuuu\cc_attendance_test_7.2_dev\ProgressBar\obj\Debug\ProgressBar.dll
+E:\Tharinduuuu\cc_attendance_test_7.2_dev\ProgressBar\obj\Debug\ProgressBar.pdb
+F:\Attendance ver_7.2\from_local08_tharindu\cc_attendance_test_7.2_QA\ProgressBar\bin\Debug\ProgressBar.dll
+F:\Attendance ver_7.2\from_local08_tharindu\cc_attendance_test_7.2_QA\ProgressBar\bin\Debug\ProgressBar.pdb
+F:\Attendance ver_7.2\from_local08_tharindu\cc_attendance_test_7.2_QA\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+F:\Attendance ver_7.2\from_local08_tharindu\cc_attendance_test_7.2_QA\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+F:\Attendance ver_7.2\from_local08_tharindu\cc_attendance_test_7.2_QA\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+F:\Attendance ver_7.2\from_local08_tharindu\cc_attendance_test_7.2_QA\ProgressBar\obj\Debug\ProgressBar.dll
+F:\Attendance ver_7.2\from_local08_tharindu\cc_attendance_test_7.2_QA\ProgressBar\obj\Debug\ProgressBar.pdb
+E:\Tharinduuuu\CC_TimeAttendance_7.2\cc_attendance_test_7.3_dev\ProgressBar\bin\Debug\ProgressBar.dll
+E:\Tharinduuuu\CC_TimeAttendance_7.2\cc_attendance_test_7.3_dev\ProgressBar\bin\Debug\ProgressBar.pdb
+E:\Tharinduuuu\CC_TimeAttendance_7.2\cc_attendance_test_7.3_dev\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+E:\Tharinduuuu\CC_TimeAttendance_7.2\cc_attendance_test_7.3_dev\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+E:\Tharinduuuu\CC_TimeAttendance_7.2\cc_attendance_test_7.3_dev\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+E:\Tharinduuuu\CC_TimeAttendance_7.2\cc_attendance_test_7.3_dev\ProgressBar\obj\Debug\ProgressBar.dll
+E:\Tharinduuuu\CC_TimeAttendance_7.2\cc_attendance_test_7.3_dev\ProgressBar\obj\Debug\ProgressBar.pdb
+F:\Attendance ver_7.3\cc_attendance_test_7.3_dev\ProgressBar\bin\Debug\ProgressBar.dll
+F:\Attendance ver_7.3\cc_attendance_test_7.3_dev\ProgressBar\bin\Debug\ProgressBar.pdb
+F:\Attendance ver_7.3\cc_attendance_test_7.3_dev\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+F:\Attendance ver_7.3\cc_attendance_test_7.3_dev\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+F:\Attendance ver_7.3\cc_attendance_test_7.3_dev\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+F:\Attendance ver_7.3\cc_attendance_test_7.3_dev\ProgressBar\obj\Debug\ProgressBar.dll
+F:\Attendance ver_7.3\cc_attendance_test_7.3_dev\ProgressBar\obj\Debug\ProgressBar.pdb
+E:\Tharinduuuu\CC_TimeAttendance ver_7.3_live\cc_attendance_test_7.3_live\ProgressBar\bin\Debug\ProgressBar.dll
+E:\Tharinduuuu\CC_TimeAttendance ver_7.3_live\cc_attendance_test_7.3_live\ProgressBar\bin\Debug\ProgressBar.pdb
+E:\Tharinduuuu\CC_TimeAttendance ver_7.3_live\cc_attendance_test_7.3_live\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+E:\Tharinduuuu\CC_TimeAttendance ver_7.3_live\cc_attendance_test_7.3_live\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+E:\Tharinduuuu\CC_TimeAttendance ver_7.3_live\cc_attendance_test_7.3_live\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+E:\Tharinduuuu\CC_TimeAttendance ver_7.3_live\cc_attendance_test_7.3_live\ProgressBar\obj\Debug\ProgressBar.dll
+E:\Tharinduuuu\CC_TimeAttendance ver_7.3_live\cc_attendance_test_7.3_live\ProgressBar\obj\Debug\ProgressBar.pdb
+E:\Tharinduuuu\CC_TimeAttendance ver_7.3_live\cc_attendance_test_7.4_dev\ProgressBar\bin\Debug\ProgressBar.dll
+E:\Tharinduuuu\CC_TimeAttendance ver_7.3_live\cc_attendance_test_7.4_dev\ProgressBar\bin\Debug\ProgressBar.pdb
+E:\Tharinduuuu\CC_TimeAttendance ver_7.3_live\cc_attendance_test_7.4_dev\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+E:\Tharinduuuu\CC_TimeAttendance ver_7.3_live\cc_attendance_test_7.4_dev\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+E:\Tharinduuuu\CC_TimeAttendance ver_7.3_live\cc_attendance_test_7.4_dev\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+E:\Tharinduuuu\CC_TimeAttendance ver_7.3_live\cc_attendance_test_7.4_dev\ProgressBar\obj\Debug\ProgressBar.dll
+E:\Tharinduuuu\CC_TimeAttendance ver_7.3_live\cc_attendance_test_7.4_dev\ProgressBar\obj\Debug\ProgressBar.pdb
+E:\Tharinduuuu\CC TimeAttendance 7.5\cc_attendance_test_7.5_dev\ProgressBar\bin\Debug\ProgressBar.dll
+E:\Tharinduuuu\CC TimeAttendance 7.5\cc_attendance_test_7.5_dev\ProgressBar\bin\Debug\ProgressBar.pdb
+E:\Tharinduuuu\CC TimeAttendance 7.5\cc_attendance_test_7.5_dev\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+E:\Tharinduuuu\CC TimeAttendance 7.5\cc_attendance_test_7.5_dev\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+E:\Tharinduuuu\CC TimeAttendance 7.5\cc_attendance_test_7.5_dev\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+E:\Tharinduuuu\CC TimeAttendance 7.5\cc_attendance_test_7.5_dev\ProgressBar\obj\Debug\ProgressBar.dll
+E:\Tharinduuuu\CC TimeAttendance 7.5\cc_attendance_test_7.5_dev\ProgressBar\obj\Debug\ProgressBar.pdb
+E:\cc_attendance_test_7.5_dev\ProgressBar\bin\Debug\ProgressBar.dll
+E:\cc_attendance_test_7.5_dev\ProgressBar\bin\Debug\ProgressBar.pdb
+E:\cc_attendance_test_7.5_dev\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+E:\cc_attendance_test_7.5_dev\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+E:\cc_attendance_test_7.5_dev\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+E:\cc_attendance_test_7.5_dev\ProgressBar\obj\Debug\ProgressBar.dll
+E:\cc_attendance_test_7.5_dev\ProgressBar\obj\Debug\ProgressBar.pdb
+G:\cc_attendance_test_7.5_dev\ProgressBar\bin\Debug\ProgressBar.dll
+G:\cc_attendance_test_7.5_dev\ProgressBar\bin\Debug\ProgressBar.pdb
+G:\cc_attendance_test_7.5_dev\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+G:\cc_attendance_test_7.5_dev\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+G:\cc_attendance_test_7.5_dev\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+G:\cc_attendance_test_7.5_dev\ProgressBar\obj\Debug\ProgressBar.dll
+G:\cc_attendance_test_7.5_dev\ProgressBar\obj\Debug\ProgressBar.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_7.5_dev\ProgressBar\bin\Debug\ProgressBar.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_7.5_dev\ProgressBar\bin\Debug\ProgressBar.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_7.5_dev\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+F:\Attendance ver_7.3_live\cc_attendance_test_7.5_dev\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_7.5_dev\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+F:\Attendance ver_7.3_live\cc_attendance_test_7.5_dev\ProgressBar\obj\Debug\ProgressBar.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_7.5_dev\ProgressBar\obj\Debug\ProgressBar.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_7.5_live\ProgressBar\bin\Debug\ProgressBar.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_7.5_live\ProgressBar\bin\Debug\ProgressBar.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_7.5_live\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+F:\Attendance ver_7.3_live\cc_attendance_test_7.5_live\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_7.5_live\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+F:\Attendance ver_7.3_live\cc_attendance_test_7.5_live\ProgressBar\obj\Debug\ProgressBar.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_7.5_live\ProgressBar\obj\Debug\ProgressBar.pdb
+D:\CC_att_test\cc_attendance_test_7.6_dev\ProgressBar\bin\Debug\ProgressBar.dll
+D:\CC_att_test\cc_attendance_test_7.6_dev\ProgressBar\bin\Debug\ProgressBar.pdb
+D:\CC_att_test\cc_attendance_test_7.6_dev\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+D:\CC_att_test\cc_attendance_test_7.6_dev\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+D:\CC_att_test\cc_attendance_test_7.6_dev\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+D:\CC_att_test\cc_attendance_test_7.6_dev\ProgressBar\obj\Debug\ProgressBar.dll
+D:\CC_att_test\cc_attendance_test_7.6_dev\ProgressBar\obj\Debug\ProgressBar.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_7.7_dev\ProgressBar\bin\Debug\ProgressBar.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_7.7_dev\ProgressBar\bin\Debug\ProgressBar.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_7.7_dev\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+F:\Attendance ver_7.3_live\cc_attendance_test_7.7_dev\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_7.7_dev\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+F:\Attendance ver_7.3_live\cc_attendance_test_7.7_dev\ProgressBar\obj\Debug\ProgressBar.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_7.7_dev\ProgressBar\obj\Debug\ProgressBar.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_7.7_live\ProgressBar\bin\Debug\ProgressBar.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_7.7_live\ProgressBar\bin\Debug\ProgressBar.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_7.7_live\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+F:\Attendance ver_7.3_live\cc_attendance_test_7.7_live\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_7.7_live\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+F:\Attendance ver_7.3_live\cc_attendance_test_7.7_live\ProgressBar\obj\Debug\ProgressBar.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_7.7_live\ProgressBar\obj\Debug\ProgressBar.pdb
+D:\CC_att_test\cc_attendance_test_8.0_dev\ProgressBar\bin\Debug\ProgressBar.dll
+D:\CC_att_test\cc_attendance_test_8.0_dev\ProgressBar\bin\Debug\ProgressBar.pdb
+D:\CC_att_test\cc_attendance_test_8.0_dev\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+D:\CC_att_test\cc_attendance_test_8.0_dev\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+D:\CC_att_test\cc_attendance_test_8.0_dev\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+D:\CC_att_test\cc_attendance_test_8.0_dev\ProgressBar\obj\Debug\ProgressBar.dll
+D:\CC_att_test\cc_attendance_test_8.0_dev\ProgressBar\obj\Debug\ProgressBar.pdb
+C:\Users\Supun.Local15\Desktop\cc_attendance_test_8.0_dev\ProgressBar\bin\Debug\ProgressBar.dll
+C:\Users\Supun.Local15\Desktop\cc_attendance_test_8.0_dev\ProgressBar\bin\Debug\ProgressBar.pdb
+C:\Users\Supun.Local15\Desktop\cc_attendance_test_8.0_dev\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\Supun.Local15\Desktop\cc_attendance_test_8.0_dev\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+C:\Users\Supun.Local15\Desktop\cc_attendance_test_8.0_dev\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+C:\Users\Supun.Local15\Desktop\cc_attendance_test_8.0_dev\ProgressBar\obj\Debug\ProgressBar.dll
+C:\Users\Supun.Local15\Desktop\cc_attendance_test_8.0_dev\ProgressBar\obj\Debug\ProgressBar.pdb
+C:\Users\Supun.Local15\Desktop\All Developing Payroll Projects\cc_attendance_test_8.0_dev\ProgressBar\bin\Debug\ProgressBar.dll
+C:\Users\Supun.Local15\Desktop\All Developing Payroll Projects\cc_attendance_test_8.0_dev\ProgressBar\bin\Debug\ProgressBar.pdb
+C:\Users\Supun.Local15\Desktop\All Developing Payroll Projects\cc_attendance_test_8.0_dev\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\Supun.Local15\Desktop\All Developing Payroll Projects\cc_attendance_test_8.0_dev\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+C:\Users\Supun.Local15\Desktop\All Developing Payroll Projects\cc_attendance_test_8.0_dev\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+C:\Users\Supun.Local15\Desktop\All Developing Payroll Projects\cc_attendance_test_8.0_dev\ProgressBar\obj\Debug\ProgressBar.dll
+C:\Users\Supun.Local15\Desktop\All Developing Payroll Projects\cc_attendance_test_8.0_dev\ProgressBar\obj\Debug\ProgressBar.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_8.0_dev\ProgressBar\bin\Debug\ProgressBar.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.0_dev\ProgressBar\bin\Debug\ProgressBar.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_8.0_dev\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+F:\Attendance ver_7.3_live\cc_attendance_test_8.0_dev\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.0_dev\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+F:\Attendance ver_7.3_live\cc_attendance_test_8.0_dev\ProgressBar\obj\Debug\ProgressBar.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.0_dev\ProgressBar\obj\Debug\ProgressBar.pdb
+C:\Users\Supun.Local15\Desktop\All Developing Payroll Projects\cc_attendance_test_8.3_dev\ProgressBar\bin\Debug\ProgressBar.dll
+C:\Users\Supun.Local15\Desktop\All Developing Payroll Projects\cc_attendance_test_8.3_dev\ProgressBar\bin\Debug\ProgressBar.pdb
+C:\Users\Supun.Local15\Desktop\All Developing Payroll Projects\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\Supun.Local15\Desktop\All Developing Payroll Projects\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+C:\Users\Supun.Local15\Desktop\All Developing Payroll Projects\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+C:\Users\Supun.Local15\Desktop\All Developing Payroll Projects\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.dll
+C:\Users\Supun.Local15\Desktop\All Developing Payroll Projects\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_8.3_dev\ProgressBar\bin\Debug\ProgressBar.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.3_dev\ProgressBar\bin\Debug\ProgressBar.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+F:\Attendance ver_7.3_live\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+F:\Attendance ver_7.3_live\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.pdb
+D:\NEVIL\PayRol Project - CC\Payroll Developing Project\cc_attendance_test_8.3_dev\ProgressBar\bin\Debug\ProgressBar.dll
+D:\NEVIL\PayRol Project - CC\Payroll Developing Project\cc_attendance_test_8.3_dev\ProgressBar\bin\Debug\ProgressBar.pdb
+D:\NEVIL\PayRol Project - CC\Payroll Developing Project\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+D:\NEVIL\PayRol Project - CC\Payroll Developing Project\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+D:\NEVIL\PayRol Project - CC\Payroll Developing Project\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+D:\NEVIL\PayRol Project - CC\Payroll Developing Project\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.dll
+D:\NEVIL\PayRol Project - CC\Payroll Developing Project\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.pdb
+D:\Jayan_File\Nevil_Project_CC\Payroll Developing Project_Source Code\cc_attendance_test_8.3_dev\ProgressBar\bin\Debug\ProgressBar.dll
+D:\Jayan_File\Nevil_Project_CC\Payroll Developing Project_Source Code\cc_attendance_test_8.3_dev\ProgressBar\bin\Debug\ProgressBar.pdb
+D:\Jayan_File\Nevil_Project_CC\Payroll Developing Project_Source Code\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+D:\Jayan_File\Nevil_Project_CC\Payroll Developing Project_Source Code\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+D:\Jayan_File\Nevil_Project_CC\Payroll Developing Project_Source Code\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+D:\Jayan_File\Nevil_Project_CC\Payroll Developing Project_Source Code\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.dll
+D:\Jayan_File\Nevil_Project_CC\Payroll Developing Project_Source Code\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.pdb
+F:\Krishan\Payroll Developing Project_Source Code\cc_attendance_test_8.3_dev\ProgressBar\bin\Debug\ProgressBar.dll
+F:\Krishan\Payroll Developing Project_Source Code\cc_attendance_test_8.3_dev\ProgressBar\bin\Debug\ProgressBar.pdb
+F:\Krishan\Payroll Developing Project_Source Code\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+F:\Krishan\Payroll Developing Project_Source Code\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+F:\Krishan\Payroll Developing Project_Source Code\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+F:\Krishan\Payroll Developing Project_Source Code\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.dll
+F:\Krishan\Payroll Developing Project_Source Code\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.pdb
+D:\Jayan_File\Ruhunu_Cable_DB_DAT File\Requriment File\RuhunuCable_new_upgration_content\cc_attendance_test_8.3_dev\ProgressBar\bin\Debug\ProgressBar.dll
+D:\Jayan_File\Ruhunu_Cable_DB_DAT File\Requriment File\RuhunuCable_new_upgration_content\cc_attendance_test_8.3_dev\ProgressBar\bin\Debug\ProgressBar.pdb
+D:\Jayan_File\Ruhunu_Cable_DB_DAT File\Requriment File\RuhunuCable_new_upgration_content\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+D:\Jayan_File\Ruhunu_Cable_DB_DAT File\Requriment File\RuhunuCable_new_upgration_content\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+D:\Jayan_File\Ruhunu_Cable_DB_DAT File\Requriment File\RuhunuCable_new_upgration_content\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+D:\Jayan_File\Ruhunu_Cable_DB_DAT File\Requriment File\RuhunuCable_new_upgration_content\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.dll
+D:\Jayan_File\Ruhunu_Cable_DB_DAT File\Requriment File\RuhunuCable_new_upgration_content\cc_attendance_test_8.3_dev\ProgressBar\obj\Debug\ProgressBar.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_8.3_live\ProgressBar\bin\Debug\ProgressBar.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.3_live\ProgressBar\bin\Debug\ProgressBar.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_8.3_live\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+F:\Attendance ver_7.3_live\cc_attendance_test_8.3_live\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.3_live\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+F:\Attendance ver_7.3_live\cc_attendance_test_8.3_live\ProgressBar\obj\Debug\ProgressBar.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.3_live\ProgressBar\obj\Debug\ProgressBar.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_8.4_live\ProgressBar\bin\Debug\ProgressBar.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.4_live\ProgressBar\bin\Debug\ProgressBar.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_8.4_live\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+F:\Attendance ver_7.3_live\cc_attendance_test_8.4_live\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.4_live\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+F:\Attendance ver_7.3_live\cc_attendance_test_8.4_live\ProgressBar\obj\Debug\ProgressBar.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.4_live\ProgressBar\obj\Debug\ProgressBar.pdb

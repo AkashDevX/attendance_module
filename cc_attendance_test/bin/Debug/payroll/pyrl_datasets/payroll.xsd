@@ -1,0 +1,34 @@
+<?xml version="1.0" standalone="yes"?>
+<xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+  <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Table">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="cat_name" type="xs:string" minOccurs="0" />
+              <xs:element name="emp_name" type="xs:string" minOccurs="0" />
+              <xs:element name="basic_salary" type="xs:decimal" minOccurs="0" />
+              <xs:element name="emp_id" type="xs:string" minOccurs="0" />
+              <xs:element name="ot_amt" type="xs:decimal" minOccurs="0" />
+              <xs:element name="dot_amt" type="xs:decimal" minOccurs="0" />
+              <xs:element name="no_pay_amt" type="xs:decimal" minOccurs="0" />
+              <xs:element name="total_allow_add_gross" type="xs:decimal" minOccurs="0" />
+              <xs:element name="total_ded_add_gross" type="xs:decimal" minOccurs="0" />
+              <xs:element name="gross_salary" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ETF3P" type="xs:decimal" minOccurs="0" />
+              <xs:element name="EPF8P" type="xs:decimal" minOccurs="0" />
+              <xs:element name="EPF12P" type="xs:decimal" minOccurs="0" />
+              <xs:element name="PAYE" type="xs:decimal" minOccurs="0" />
+              <xs:element name="nett_salary" type="xs:decimal" minOccurs="0" />
+              <xs:element name="total_allow_exc_gross" type="xs:decimal" minOccurs="0" />
+              <xs:element name="total_ded_exc_gross" type="xs:decimal" minOccurs="0" />
+              <xs:element name="take_home_pay" type="xs:decimal" minOccurs="0" />
+              <xs:element name="prmState" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
