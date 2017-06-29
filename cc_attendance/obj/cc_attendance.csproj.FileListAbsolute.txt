@@ -3838,3 +3838,271 @@ F:\Attendance ver_7.3_live\cc_attendance_test_8.4_live\cc_attendance\obj\Debug\c
 F:\Attendance ver_7.3_live\cc_attendance_test_8.4_live\cc_attendance\obj\Debug\cc_attendance.csproj.GenerateResource.Cache
 F:\Attendance ver_7.3_live\cc_attendance_test_8.4_live\cc_attendance\obj\Debug\cc_attendance.dll
 F:\Attendance ver_7.3_live\cc_attendance_test_8.4_live\cc_attendance\obj\Debug\cc_attendance.pdb
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\bin\Debug\cc_attendance.dll
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\bin\Debug\cc_attendance.pdb
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\bin\Debug\Settings.dll
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\bin\Debug\SSLib.dll
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\ResolveAssemblyReference.cache
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.example1.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmRosterProgress.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmRosterViewer.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.Frm_EasyRosterSetup.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.Frm_Recipient.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.Frm_Add_Activity.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_actvt_recipient.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\DB_Initializer.Frm_Dependancies.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\DB_Initializer.Frm_Initializer.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmMast_01Employee.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmMast_02Company.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmMast_02Department.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmMast_03Attendance_Machine.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmMast_04Job_category.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmMast_05Designation.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmMast_06WorkRule.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmMast_07Holiday.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmNewRoster.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.Frm_holidayType.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.Frm_Shifts.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frm_shiftsforjobs.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_TxtDownSett.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_ImportRosterCSV.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.Form1.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.frm_report_master.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_analyse_dnlds.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_att_sync.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_conferm_Att_data.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_ConfMltDownData.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_confm_att_bysel.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_download_data.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_dwnld_textfile.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_epf.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_etf.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_gen_monthly_summary.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_latest_ab_report.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_payslip_rem.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_process_attendance_records.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_regroup_multi.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_resolve_abnms.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_rpt_genMonthly_sum.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_summerizeData.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Fr_record_timecards.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.Properties.Resources.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.csproj.GenerateResource.Cache
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.dll
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.pdb
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\bin\Debug\LogData_Extractor.exe
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance\bin\Debug\LogData_Extractor.pdb
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\bin\Debug\cc_attendance.dll
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\bin\Debug\cc_attendance.pdb
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\bin\Debug\LogData_Extractor.exe
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\bin\Debug\Settings.dll
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\bin\Debug\SSLib.dll
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\bin\Debug\LogData_Extractor.pdb
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\ResolveAssemblyReference.cache
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.example1.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmRosterProgress.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmRosterViewer.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.Frm_EasyRosterSetup.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.Frm_Recipient.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.Frm_Add_Activity.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_actvt_recipient.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\DB_Initializer.Frm_Dependancies.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\DB_Initializer.Frm_Initializer.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmMast_01Employee.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmMast_02Company.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmMast_02Department.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmMast_03Attendance_Machine.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmMast_04Job_category.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmMast_05Designation.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmMast_06WorkRule.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmMast_07Holiday.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmNewRoster.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.Frm_holidayType.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.Frm_Shifts.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frm_shiftsforjobs.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_TxtDownSett.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_ImportRosterCSV.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.Form1.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.frm_report_master.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_analyse_dnlds.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_att_sync.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_conferm_Att_data.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_ConfMltDownData.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_confm_att_bysel.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_download_data.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_dwnld_textfile.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_epf.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_etf.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_gen_monthly_summary.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_latest_ab_report.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_payslip_rem.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_process_attendance_records.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_regroup_multi.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_resolve_abnms.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_rpt_genMonthly_sum.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_summerizeData.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Fr_record_timecards.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.Properties.Resources.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.csproj.GenerateResource.Cache
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.dll
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.pdb
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\bin\Debug\cc_attendance.dll
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\bin\Debug\cc_attendance.pdb
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\bin\Debug\LogData_Extractor.exe
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\bin\Debug\Settings.dll
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\bin\Debug\SSLib.dll
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\bin\Debug\LogData_Extractor.pdb
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\ResolveAssemblyReference.cache
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_master.example1.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmRosterProgress.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmRosterViewer.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_master.Frm_EasyRosterSetup.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_master.Frm_Recipient.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_master.Frm_Add_Activity.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_actvt_recipient.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\DB_Initializer.Frm_Dependancies.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\DB_Initializer.Frm_Initializer.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmMast_01Employee.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmMast_02Company.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmMast_02Department.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmMast_03Attendance_Machine.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmMast_04Job_category.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmMast_05Designation.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmMast_06WorkRule.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmMast_07Holiday.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmNewRoster.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_master.Frm_holidayType.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_master.Frm_Shifts.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frm_shiftsforjobs.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_TxtDownSett.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_ImportRosterCSV.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.Form1.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.frm_report_master.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_analyse_dnlds.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_att_sync.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_conferm_Att_data.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_ConfMltDownData.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_confm_att_bysel.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_download_data.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_dwnld_textfile.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_epf.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_etf.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_gen_monthly_summary.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_latest_ab_report.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_payslip_rem.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_process_attendance_records.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_regroup_multi.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_resolve_abnms.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_rpt_genMonthly_sum.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_summerizeData.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Fr_record_timecards.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.Properties.Resources.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.csproj.GenerateResource.Cache
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.dll
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance\obj\Debug\cc_attendance.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\ResolveAssemblyReference.cache
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.example1.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmRosterProgress.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmRosterViewer.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.Frm_EasyRosterSetup.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.Frm_Recipient.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.Frm_Add_Activity.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_actvt_recipient.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\DB_Initializer.Frm_Dependancies.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\DB_Initializer.Frm_Initializer.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmMast_01Employee.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmMast_02Company.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmMast_02Department.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmMast_03Attendance_Machine.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmMast_04Job_category.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmMast_05Designation.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmMast_06WorkRule.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmMast_07Holiday.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmNewRoster.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.Frm_holidayType.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.Frm_Shifts.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frm_shiftsforjobs.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_TxtDownSett.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_ImportRosterCSV.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.Form1.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.frm_report_master.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_analyse_dnlds.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_att_sync.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_conferm_Att_data.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_ConfMltDownData.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_confm_att_bysel.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_download_data.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_dwnld_textfile.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_epf.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_etf.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_gen_monthly_summary.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_latest_ab_report.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_payslip_rem.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_process_attendance_records.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_regroup_multi.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_resolve_abnms.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_rpt_genMonthly_sum.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_summerizeData.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Fr_record_timecards.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.Properties.Resources.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.csproj.GenerateResource.Cache
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\bin\Debug\cc_attendance.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\bin\Debug\cc_attendance.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\bin\Debug\LogData_Extractor.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\bin\Debug\Settings.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\bin\Debug\SSLib.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\bin\Debug\LogData_Extractor.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance\obj\Debug\cc_attendance.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\bin\Debug\cc_attendance.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\bin\Debug\cc_attendance.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\bin\Debug\Settings.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\bin\Debug\SSLib.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\ResolveAssemblyReference.cache
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_master.example1.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmRosterProgress.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmRosterViewer.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_master.Frm_EasyRosterSetup.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_master.Frm_Recipient.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_master.Frm_Add_Activity.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_actvt_recipient.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\DB_Initializer.Frm_Dependancies.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\DB_Initializer.Frm_Initializer.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmMast_01Employee.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmMast_02Company.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmMast_02Department.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmMast_03Attendance_Machine.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmMast_04Job_category.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmMast_05Designation.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmMast_06WorkRule.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmMast_07Holiday.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frmNewRoster.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_master.Frm_holidayType.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_master.Frm_Shifts.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frm_shiftsforjobs.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_TxtDownSett.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_ImportRosterCSV.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.Form1.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.frm_report_master.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_analyse_dnlds.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_att_sync.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_conferm_Att_data.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_ConfMltDownData.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_confm_att_bysel.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_download_data.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_dwnld_textfile.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_epf.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_etf.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_gen_monthly_summary.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_latest_ab_report.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_payslip_rem.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_process_attendance_records.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_regroup_multi.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_resolve_abnms.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_rpt_genMonthly_sum.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_summerizeData.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Fr_record_timecards.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.Properties.Resources.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.csproj.GenerateResource.Cache
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance\obj\Debug\cc_attendance.pdb

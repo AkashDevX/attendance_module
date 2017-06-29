@@ -129,7 +129,7 @@
     <Reference Include="LogData_Extractor, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
       <ExecutableExtension>.exe</ExecutableExtension>
-      <HintPath>..\..\TextLog_Extractor_v02_dev\TextLog_Extractor\bin\Debug\LogData_Extractor.exe</HintPath>
+      <HintPath>..\..\TextLog_Extractor_v03_dev\TextLog_Extractor\bin\Debug\LogData_Extractor.dll</HintPath>
     </Reference>
     <Reference Include="Microsoft.VisualBasic" />
     <Reference Include="NIC_Infor, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL" />

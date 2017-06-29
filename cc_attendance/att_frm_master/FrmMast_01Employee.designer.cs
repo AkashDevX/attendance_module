@@ -170,7 +170,7 @@ namespace cc_attendance.att_frm_master
             this.panel1.Controls.Add(this.groupBox4);
             this.panel1.Controls.Add(this.groupBox5);
             this.panel1.Controls.Add(this.groupBox6);
-            this.panel1.Size = new System.Drawing.Size(819, 583);
+            this.panel1.Size = new System.Drawing.Size(819, 584);
             this.panel1.Controls.SetChildIndex(this.groupBox6, 0);
             this.panel1.Controls.SetChildIndex(this.btnCancel, 0);
             this.panel1.Controls.SetChildIndex(this.btnPrint, 0);
@@ -184,24 +184,24 @@ namespace cc_attendance.att_frm_master
             // 
             // btnExit
             // 
-            this.btnExit.Location = new System.Drawing.Point(726, 549);
+            this.btnExit.Location = new System.Drawing.Point(726, 550);
             this.btnExit.Size = new System.Drawing.Size(85, 24);
             // 
             // btnCancel
             // 
-            this.btnCancel.Location = new System.Drawing.Point(638, 549);
+            this.btnCancel.Location = new System.Drawing.Point(638, 550);
             this.btnCancel.Size = new System.Drawing.Size(78, 24);
             this.btnCancel.TabIndex = 19;
             // 
             // btnPrint
             // 
-            this.btnPrint.Location = new System.Drawing.Point(550, 549);
+            this.btnPrint.Location = new System.Drawing.Point(550, 550);
             this.btnPrint.Size = new System.Drawing.Size(78, 24);
             this.btnPrint.TabIndex = 18;
             // 
             // btnSave
             // 
-            this.btnSave.Location = new System.Drawing.Point(469, 549);
+            this.btnSave.Location = new System.Drawing.Point(469, 550);
             this.btnSave.Size = new System.Drawing.Size(71, 24);
             this.btnSave.TabIndex = 17;
             // 
@@ -245,7 +245,7 @@ namespace cc_attendance.att_frm_master
             // 
             this.txt_empid.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txt_empid.Location = new System.Drawing.Point(108, 15);
-            this.txt_empid.MaxLength = 10;
+            this.txt_empid.MaxLength = 12;
             this.txt_empid.Name = "txt_empid";
             this.txt_empid.Size = new System.Drawing.Size(128, 20);
             this.txt_empid.TabIndex = 1;
@@ -296,7 +296,7 @@ namespace cc_attendance.att_frm_master
             // 
             this.txt_nicno.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txt_nicno.Location = new System.Drawing.Point(108, 69);
-            this.txt_nicno.MaxLength = 10;
+            this.txt_nicno.MaxLength = 12;
             this.txt_nicno.Name = "txt_nicno";
             this.txt_nicno.Size = new System.Drawing.Size(128, 20);
             this.txt_nicno.TabIndex = 6;
@@ -455,7 +455,7 @@ namespace cc_attendance.att_frm_master
             // 
             this.txt_telno.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txt_telno.Location = new System.Drawing.Point(106, 286);
-            this.txt_telno.MaxLength = 13;
+            this.txt_telno.MaxLength = 10;
             this.txt_telno.Name = "txt_telno";
             this.txt_telno.Size = new System.Drawing.Size(129, 20);
             this.txt_telno.TabIndex = 16;

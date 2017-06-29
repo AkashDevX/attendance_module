@@ -241,7 +241,16 @@ namespace cc_attendance.att_frm_master
             #endregion
            
             obj_frm._NicNo = txt_nicno.Text;
-            obj_frm._TelephoneNo = int.Parse("0"+txt_telno.Text);
+            try
+            {
+                obj_frm._TelephoneNo = int.Parse("0"+txt_telno.Text);
+            }
+            catch (Exception ex)
+            {
+
+                MessageBox.Show(ex.Message);
+            }
+            
             obj_frm._Gender = mstr_gender;
             // add on 18-03-2011
             obj_frm._iamegPath = txtFilepath.Text.ToString();
@@ -351,6 +360,7 @@ namespace cc_attendance.att_frm_master
                         + obj_frm._ObEpf8 + "', obEPF12P ='" + obj_frm._ObEpf12 + "', obETF ='" + obj_frm._ObEtf + "', acc_code = '"
                         + obj_frm._Acc_Code + "', bank_code ='" + obj_frm._Bank_Code + "', branch_name ='" + obj_frm._Branch_Name + "', pymt_mode ='" + obj_frm._PaymentMode + "' "
                         + "WHERE emp_id='" + obj_frm._Code+"'";
+                    Console.WriteLine(sql);
                     obj_frm.Update(sql, Trnxn);
                 }
 
@@ -656,7 +666,7 @@ namespace cc_attendance.att_frm_master
         {
             if (txt_empid.Text.Trim().Length != 0 && FormMode == "NEW")
             {
-               txt_empid.Text= txt_empid.Text.Trim().PadLeft(10,'0');
+               txt_empid.Text= txt_empid.Text.Trim().PadLeft(12,'0');
             }
         }
 
@@ -807,28 +817,28 @@ namespace cc_attendance.att_frm_master
         {
             try
             {
-                if (txt_nicno.Text.Length == 10)
-                {
-                    String[] rs = NIC.Check_NIC(txt_nicno.Text);
-                    DateTime birth = DateTime.Parse(rs[0]);
-                    dt_birth.Value = birth;
+                //if (txt_nicno.Text.Length == 10)
+                //{
+                //    String[] rs = NIC.Check_NIC(txt_nicno.Text);
+                //    DateTime birth = DateTime.Parse(rs[0]);
+                //    dt_birth.Value = birth;
 
-                    if (rs[1].ToString() == "Male")
-                    {
-                        rdo_male.Checked = true;
-                    }
-                    else
-                    {
-                        rdo_female.Checked = true;
-                    }
-                }
-                else
-                {
-                    DateTime birth =DateTime.Parse( "1/1/1999");
-                    rdo_male.Checked = false;
-                    rdo_female.Checked = false;
-                    dt_birth.Value = birth;
-                }
+                //    if (rs[1].ToString() == "Male")
+                //    {
+                //        rdo_male.Checked = true;
+                //    }
+                //    else
+                //    {
+                //        rdo_female.Checked = true;
+                //    }
+                //}
+                //else
+                //{
+                //    DateTime birth =DateTime.Parse( "1/1/1999");
+                //    rdo_male.Checked = false;
+                //    rdo_female.Checked = false;
+                //    dt_birth.Value = birth;
+                //}
             }
             catch (Exception)
             {

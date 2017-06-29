@@ -124,18 +124,18 @@ namespace cc_attendance.att_cls_trnxn
                 {
                     if (mstr_current_line.Trim().Length > 0 && mstr_current_line.Trim().Length >=22)
                     {
-                        emp_id = mstr_current_line.Substring(0, 10);
-                        int tmp_yr = int.Parse("0"+mstr_current_line.Substring(10, 4));
-                        int tmp_mon = int.Parse("0"+mstr_current_line.Substring(14, 2));
-                        int tmp_day = int.Parse("0"+mstr_current_line.Substring(16, 2));
+                        emp_id = mstr_current_line.Substring(0, 12);
+                        int tmp_yr = int.Parse("0" + mstr_current_line.Substring(12, 4));
+                        int tmp_mon = int.Parse("0" + mstr_current_line.Substring(16, 2));
+                        int tmp_day = int.Parse("0" + mstr_current_line.Substring(18, 2));
                
                      
                         DateTime dt_dnld_date = new DateTime(tmp_yr, tmp_mon, tmp_day);
                         //clock_date = mstr_current_line.Substring(10, 8);
                         clock_date = dt_dnld_date.ToShortDateString();
 
-                        temp_clock_time1    = mstr_current_line.Substring(18, 2);// hr
-                        temp_clock_time2    = mstr_current_line.Substring(20, 2);// min
+                        temp_clock_time1 = mstr_current_line.Substring(20, 2);// hr
+                        temp_clock_time2 = mstr_current_line.Substring(22, 2);// min
                         clock_time = temp_clock_time1 + ":" + temp_clock_time2;
 
                         int readMark = GetReadMark(mstr_current_line);

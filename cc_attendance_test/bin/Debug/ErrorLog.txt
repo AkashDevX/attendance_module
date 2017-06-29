@@ -1336,3 +1336,789 @@ The statement has been terminated.
 SQL Stmt : UPDATE s02_00holiday_calendar SET hol_duration='1.00', hol_des='RCL 33', holiday_cat='Company Holiday' WHERE cal_yymm='2015-10' and cal_date='10/27/2015'
 
 
+12/8/2016  11:15 AM
+Error : Violation of UNIQUE KEY constraint 'FK_m04_01allowance_emp_m01_00employee'. Cannot insert duplicate key in object 'dbo.m04_01allowance_emp'. The duplicate key value is (000000000000001).
+The statement has been terminated.
+SQL Stmt : INSERT INTO m04_01allowance_emp(emp_id,allownace_code,amount_applied,start_from,endby)VALUES('000000000000001','BGTAL2016','1500.0000','201612','209912')
+
+
+12/8/2016  11:15 AM
+Error : Violation of UNIQUE KEY constraint 'FK_m04_01allowance_emp_m01_00employee'. Cannot insert duplicate key in object 'dbo.m04_01allowance_emp'. The duplicate key value is (000000000658768).
+The statement has been terminated.
+SQL Stmt : INSERT INTO m04_01allowance_emp(emp_id,allownace_code,amount_applied,start_from,endby)VALUES('000000000658768','BGTAL2016','1500.0000','201612','209912')
+
+
+12/8/2016  11:18 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m01_00employee(emp_id, dept_id, desig_id, cat_id, emp_name, emp_nic_no, epf_no, emp_add1, emp_add2, emp_add3, emp_add4, hire_date, current_salary, daily_rate, active, telephone, email, default_shift, gender, obEPF8P, obEPF12P, obETF, acc_code, bank_code, branch_name, pymt_mode, prmState, dateof_birth)values('000000044444234','DEP06','CS','CS','sdfsd','2342342342','14214','asda','asdf','asd','a','9/23/2014 12:00:00 AM',425,47.50,'1',0,'asd','INMG','M','0','0','0','0','0','0','BNK','1','1/1/1999 12:00:00 AM')
+
+
+12/8/2016  11:19 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m01_00employee(emp_id, dept_id, desig_id, cat_id, emp_name, emp_nic_no, epf_no, emp_add1, emp_add2, emp_add3, emp_add4, hire_date, current_salary, daily_rate, active, telephone, email, default_shift, gender, obEPF8P, obEPF12P, obETF, acc_code, bank_code, branch_name, pymt_mode, prmState, dateof_birth)values('000000044444234','DEP06','CS','CS','sdfsd','2342342342','14214','asda','asdf','asd','a','9/23/2014 12:00:00 AM',425,47.50,'1',0,'asd','INMG','M','0','0','0','0','0','0','BNK','1','1/1/1999 12:00:00 AM')
+
+
+12/8/2016  11:32 AM
+Error : Violation of UNIQUE KEY constraint 'FK_m04_01allowance_emp_m01_00employee'. Cannot insert duplicate key in object 'dbo.m04_01allowance_emp'. The duplicate key value is (000000000000005).
+The statement has been terminated.
+SQL Stmt : INSERT INTO m04_01allowance_emp(emp_id,allownace_code,amount_applied,start_from,endby)VALUES('000000000000005','BGTAL2016','1500.0000','201612','209912')
+
+
+12/8/2016  11:36 AM
+Error : Violation of UNIQUE KEY constraint 'FK_m04_01allowance_emp_m01_00employee'. Cannot insert duplicate key in object 'dbo.m04_01allowance_emp'. The duplicate key value is (000000000000005).
+The statement has been terminated.
+SQL Stmt : INSERT INTO m04_01allowance_emp(emp_id,allownace_code,amount_applied,start_from,endby)VALUES('000000000000005','BGTAL2016','1500.0000','201612','209912')
+
+
+12/8/2016  11:36 AM
+Error : Violation of UNIQUE KEY constraint 'FK_m04_01allowance_emp_m01_00employee'. Cannot insert duplicate key in object 'dbo.m04_01allowance_emp'. The duplicate key value is (000000000000005).
+The statement has been terminated.
+SQL Stmt : INSERT INTO m04_01allowance_emp(emp_id,allownace_code,amount_applied,start_from,endby)VALUES('000000000000005','BGTAL2016','1500.0000','201612','209912')
+
+
+12/8/2016  11:36 AM
+Error : Violation of UNIQUE KEY constraint 'FK_m04_01allowance_emp_m01_00employee'. Cannot insert duplicate key in object 'dbo.m04_01allowance_emp'. The duplicate key value is (000000000000005).
+The statement has been terminated.
+SQL Stmt : INSERT INTO m04_01allowance_emp(emp_id,allownace_code,amount_applied,start_from,endby)VALUES('000000000000005','BGTAL2016','1500.0000','201612','209912')
+
+
+12/8/2016  11:37 AM
+Error : Violation of UNIQUE KEY constraint 'FK_m04_01allowance_emp_m01_00employee'. Cannot insert duplicate key in object 'dbo.m04_01allowance_emp'. The duplicate key value is (000000000000005).
+The statement has been terminated.
+SQL Stmt : INSERT INTO m04_01allowance_emp(emp_id,allownace_code,amount_applied,start_from,endby)VALUES('000000000000005','BGTAL2016','1500.0000','201612','209912')
+
+
+12/8/2016  11:37 AM
+Error : Violation of UNIQUE KEY constraint 'FK_m04_01allowance_emp_m01_00employee'. Cannot insert duplicate key in object 'dbo.m04_01allowance_emp'. The duplicate key value is (000000000000005).
+The statement has been terminated.
+SQL Stmt : INSERT INTO m04_01allowance_emp(emp_id,allownace_code,amount_applied,start_from,endby)VALUES('000000000000005','BGTAL2016','1500.0000','201612','209912')
+
+
+12/8/2016  11:39 AM
+Error : Violation of UNIQUE KEY constraint 'FK_m04_01allowance_emp_m01_00employee'. Cannot insert duplicate key in object 'dbo.m04_01allowance_emp'. The duplicate key value is (000000000000005).
+The statement has been terminated.
+SQL Stmt : INSERT INTO m04_01allowance_emp(emp_id,allownace_code,amount_applied,start_from,endby)VALUES('000000000000005','BGTAL2016','1500.0000','201612','209912')
+
+
+12/8/2016  11:39 AM
+Error : Violation of UNIQUE KEY constraint 'FK_m04_01allowance_emp_m01_00employee'. Cannot insert duplicate key in object 'dbo.m04_01allowance_emp'. The duplicate key value is (000000000000005).
+The statement has been terminated.
+SQL Stmt : INSERT INTO m04_01allowance_emp(emp_id,allownace_code,amount_applied,start_from,endby)VALUES('000000000000005','BGTAL2016','1500.0000','201612','209912')
+
+
+12/8/2016  11:40 AM
+Error : Violation of UNIQUE KEY constraint 'FK_m04_01allowance_emp_m01_00employee'. Cannot insert duplicate key in object 'dbo.m04_01allowance_emp'. The duplicate key value is (000000000000005).
+The statement has been terminated.
+SQL Stmt : INSERT INTO m04_01allowance_emp(emp_id,allownace_code,amount_applied,start_from,endby)VALUES('000000000000005','BGTAL2016','1500.0000','201612','209912')
+
+
+12/8/2016  11:46 AM
+Error : Error converting data type varchar to numeric.
+SQL Stmt : INSERT INTO m01_00employee(emp_id, dept_id, desig_id, cat_id, emp_name, emp_nic_no, epf_no, emp_add1, emp_add2, emp_add3, emp_add4, hire_date, current_salary, daily_rate, active, telephone, email, default_shift, gender, obEPF8P, obEPF12P, obETF, acc_code, bank_code, branch_name, pymt_mode, prmState, dateof_birth)values('000000000000005','DEFDEP','staff','FACW','sdfasdfa','910260669V','fg','asd','adsf','dgsgs','gsdgfsd','12/8/2016 12:00:00 AM',123,87.43,'1',234,'ew','DIR_NMS','M','dfgd','dfsdgh','fgd','dfg','dfg','dfg','CSH','1','1/26/1991 12:00:00 AM')
+
+
+12/8/2016  11:47 AM
+Error : Violation of UNIQUE KEY constraint 'FK_m04_01allowance_emp_m01_00employee'. Cannot insert duplicate key in object 'dbo.m04_01allowance_emp'. The duplicate key value is (000000000000005).
+The statement has been terminated.
+SQL Stmt : INSERT INTO m04_01allowance_emp(emp_id,allownace_code,amount_applied,start_from,endby)VALUES('000000000000005','BGTAL2016','1500.0000','201612','209912')
+
+
+12/8/2016  12:13 PM
+Error : Violation of UNIQUE KEY constraint 'FK_m04_01allowance_emp_m01_00employee'. Cannot insert duplicate key in object 'dbo.m04_01allowance_emp'. The duplicate key value is (000000000000009).
+The statement has been terminated.
+SQL Stmt : INSERT INTO m04_01allowance_emp(emp_id,allownace_code,amount_applied,start_from,endby)VALUES('000000000000009','BGTAL2016','1500.0000','201612','209912')
+
+
+12/8/2016  1:55 PM
+Error : Violation of PRIMARY KEY constraint 'employee_pk'. Cannot insert duplicate key in object 'dbo.m01_00employee'. The duplicate key value is (000000000000033).
+The statement has been terminated.
+SQL Stmt : INSERT INTO m01_00employee(emp_id, dept_id, desig_id, cat_id, emp_name, emp_nic_no, epf_no, emp_add1, emp_add2, emp_add3, emp_add4, hire_date, current_salary, daily_rate, active, telephone, email, default_shift, gender, obEPF8P, obEPF12P, obETF, acc_code, bank_code, branch_name, pymt_mode, prmState, dateof_birth)values('000000000000033','DEFDEP','staff','FACW','fgghjfhfssg','987487855V','234234563','dfgshd','rthrtw','qrqr','wrtwejrj','12/8/2016 12:00:00 AM',3453,198.43,'1',6846,'yyetyue','DIR_NMS','F','3522','345','3453','345','3453','345','CSH','1','9/4/1998 12:00:00 AM')
+
+
+12/9/2016  8:19 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000012','9/7/2015 12:00:00 AM','12:51','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',270)
+
+
+12/9/2016  8:19 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000099','9/7/2015 12:00:00 AM','13:01','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',270)
+
+
+12/9/2016  8:19 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000099','9/7/2015 12:00:00 AM','13:01','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',270)
+
+
+12/9/2016  8:19 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000318','9/7/2015 12:00:00 AM','13:48','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',270)
+
+
+12/9/2016  8:19 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000318','9/7/2015 12:00:00 AM','13:48','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',270)
+
+
+12/9/2016  8:19 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000318','9/7/2015 12:00:00 AM','13:48','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',270)
+
+
+12/9/2016  8:19 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000524','9/7/2015 12:00:00 AM','13:49','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',270)
+
+
+12/9/2016  8:19 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000001101','9/7/2015 12:00:00 AM','13:44','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',270)
+
+
+12/9/2016  8:19 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000001101','9/7/2015 12:00:00 AM','13:44','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',270)
+
+
+12/9/2016  8:19 AM
+Error : The conversion of a varchar data type to a datetime data type resulted in an out-of-range value.
+The statement has been terminated.
+SQL Stmt : UPDATE t00_00download_hdr SET downl_date ='1/1/0001 12:00:00 AM' WHERE downl_id ='DCJL20161209'
+
+
+12/9/2016  8:23 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000012','9/7/2015 12:00:00 AM','12:51','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',1)
+
+
+12/9/2016  8:23 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000099','9/7/2015 12:00:00 AM','13:01','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',1)
+
+
+12/9/2016  8:23 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000099','9/7/2015 12:00:00 AM','13:01','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',1)
+
+
+12/9/2016  8:23 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000318','9/7/2015 12:00:00 AM','13:48','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',1)
+
+
+12/9/2016  8:23 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000318','9/7/2015 12:00:00 AM','13:48','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',1)
+
+
+12/9/2016  8:23 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000318','9/7/2015 12:00:00 AM','13:48','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',1)
+
+
+12/9/2016  8:23 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000524','9/7/2015 12:00:00 AM','13:49','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',1)
+
+
+12/9/2016  8:23 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000001101','9/7/2015 12:00:00 AM','13:44','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',1)
+
+
+12/9/2016  8:23 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000001101','9/7/2015 12:00:00 AM','13:44','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',1)
+
+
+12/9/2016  8:23 AM
+Error : The conversion of a varchar data type to a datetime data type resulted in an out-of-range value.
+The statement has been terminated.
+SQL Stmt : UPDATE t00_00download_hdr SET downl_date ='1/1/0001 12:00:00 AM' WHERE downl_id ='DCJL20161209'
+
+
+12/9/2016  8:25 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000012','9/7/2015 12:00:00 AM','12:51','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209__',1)
+
+
+12/9/2016  8:25 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000099','9/7/2015 12:00:00 AM','13:01','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209__',1)
+
+
+12/9/2016  8:25 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000099','9/7/2015 12:00:00 AM','13:01','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209__',1)
+
+
+12/9/2016  8:25 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000318','9/7/2015 12:00:00 AM','13:48','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209__',1)
+
+
+12/9/2016  8:25 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000318','9/7/2015 12:00:00 AM','13:48','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209__',1)
+
+
+12/9/2016  8:25 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000318','9/7/2015 12:00:00 AM','13:48','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209__',1)
+
+
+12/9/2016  8:25 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000524','9/7/2015 12:00:00 AM','13:49','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209__',1)
+
+
+12/9/2016  8:25 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000001101','9/7/2015 12:00:00 AM','13:44','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209__',1)
+
+
+12/9/2016  8:25 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000001101','9/7/2015 12:00:00 AM','13:44','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209__',1)
+
+
+12/9/2016  8:25 AM
+Error : The conversion of a varchar data type to a datetime data type resulted in an out-of-range value.
+The statement has been terminated.
+SQL Stmt : UPDATE t00_00download_hdr SET downl_date ='1/1/0001 12:00:00 AM' WHERE downl_id ='DCJL20161209__'
+
+
+12/9/2016  8:33 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, dept_id, confirmed, downl_id, record_seq)values('000000000012','9/7/2015 12:00:00 AM','12:51','9/7/2015 12:00:00 AM','00:00','DEFDEP','0','DCJL20161209',1)
+
+
+12/9/2016  8:33 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000099','9/7/2015 12:00:00 AM','13:01','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',1)
+
+
+12/9/2016  8:33 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000099','9/7/2015 12:00:00 AM','13:01','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',1)
+
+
+12/9/2016  8:33 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000001101','9/7/2015 12:00:00 AM','13:44','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',1)
+
+
+12/9/2016  8:33 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000001101','9/7/2015 12:00:00 AM','13:44','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',1)
+
+
+12/9/2016  8:33 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000318','9/7/2015 12:00:00 AM','13:48','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',1)
+
+
+12/9/2016  8:33 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000318','9/7/2015 12:00:00 AM','13:48','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',1)
+
+
+12/9/2016  8:33 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000318','9/7/2015 12:00:00 AM','13:48','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',1)
+
+
+12/9/2016  8:33 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000524','9/7/2015 12:00:00 AM','13:49','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',1)
+
+
+12/9/2016  8:33 AM
+Error : The conversion of a varchar data type to a datetime data type resulted in an out-of-range value.
+The statement has been terminated.
+SQL Stmt : UPDATE t00_00download_hdr SET downl_date ='1/1/0001 12:00:00 AM' WHERE downl_id ='DCJL20161209'
+
+
+12/9/2016  8:45 AM
+Error : Violation of PRIMARY KEY constraint 'PK_t00_01attendance_raw_data'. Cannot insert duplicate key in object 'dbo.t00_01attendance_raw_data'. The duplicate key value is (1).
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, dept_id, confirmed, downl_id, record_seq)values('000000000012','9/7/2015 12:00:00 AM','12:51','9/7/2015 12:00:00 AM','00:00','DEFDEP','0','DCJL20161209',1)
+
+
+12/9/2016  9:34 AM
+Error : Error converting data type varchar to numeric.
+SQL Stmt : INSERT INTO m01_00employee(emp_id, dept_id, desig_id, cat_id, emp_name, emp_nic_no, epf_no, emp_add1, emp_add2, emp_add3, emp_add4, hire_date, current_salary, daily_rate, active, telephone, email, default_shift, gender, obEPF8P, obEPF12P, obETF, acc_code, bank_code, pymt_mode, prmState, dateof_birth)values('000002323232','DEFDEP','staff','FACW','sdfsadfa','swdsfdfs','adsfa','adaf','adfaadfa','d','adfadfa','12/9/2016 12:00:00 AM',0,0,'0',232,'adfa','ST_NM','M','adfad','adf','adfad','adfa','adfa','CSH','0','1/1/1999 12:00:00 AM')
+
+
+12/9/2016  12:27 PM
+Error : Violation of UNIQUE KEY constraint 'FK_m04_01allowance_emp_m01_00employee'. Cannot insert duplicate key in object 'dbo.m04_01allowance_emp'. The duplicate key value is (000000000123).
+The statement has been terminated.
+SQL Stmt : INSERT INTO m04_01allowance_emp(emp_id,allownace_code,amount_applied,start_from,endby)VALUES('000000000123','BGTAL2016','1500.0000','201612','209912')
+
+
+12/9/2016  12:30 PM
+Error : Violation of UNIQUE KEY constraint 'FK_m04_01allowance_emp_m01_00employee'. Cannot insert duplicate key in object 'dbo.m04_01allowance_emp'. The duplicate key value is (000000000123).
+The statement has been terminated.
+SQL Stmt : INSERT INTO m04_01allowance_emp(emp_id,allownace_code,amount_applied,start_from,endby)VALUES('000000000123','BGTAL2016','1500.0000','201612','209912')
+
+
+12/9/2016  1:41 PM
+Error : Error converting data type varchar to numeric.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='DEFDEP', desig_id='staff', cat_id='FACW', emp_name='sadfasdfsafdgterturhrtrt563454t', emp_nic_no='654654654654', epf_no='34534', emp_add1='sadfadsf',emp_add2='dsfa', emp_add3='gsdgffdgs',emp_add4='fghsfhg', hire_date='12/9/2016 12:00:00 AM',current_salary=34534.00, daily_rate=1234.47,active='1', telephone=772242919, email='sdfgsdfga' ,default_shift='DIR_NMS' , gender='M', imagePath='',prmState='1', obEPF8P ='3453.00', obEPF12P ='3453.00', obETF ='', acc_code = '453', bank_code ='345', branch_name ='', pymt_mode ='CSH' WHERE emp_id='000000000318'
+
+
+12/9/2016  1:41 PM
+Error : Error converting data type varchar to numeric.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='DEFDEP', desig_id='staff', cat_id='FACW', emp_name='sadfasdfsafdgterturhrtrt563454t', emp_nic_no='654654654654', epf_no='34534', emp_add1='sadfadsf',emp_add2='dsfa', emp_add3='gsdgffdgs',emp_add4='fghsfhg', hire_date='12/9/2016 12:00:00 AM',current_salary=34534.00, daily_rate=1234.47,active='1', telephone=772242919, email='sdfgsdfga' ,default_shift='DIR_NMS' , gender='M', imagePath='',prmState='1', obEPF8P ='3453.00', obEPF12P ='3453.00', obETF ='', acc_code = '453', bank_code ='345', branch_name ='', pymt_mode ='CSH' WHERE emp_id='000000000318'
+
+
+12/9/2016  1:42 PM
+Error : Error converting data type varchar to numeric.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='DEFDEP', desig_id='staff', cat_id='FACW', emp_name='sadfasdfsafdgterturhrtrt563454t', emp_nic_no='654654654654', epf_no='34534', emp_add1='sadfadsf',emp_add2='dsfa', emp_add3='gsdgffdgs',emp_add4='fghsfhg', hire_date='12/9/2016 12:00:00 AM',current_salary=34534.00, daily_rate=1234.47,active='1', telephone=1234567895, email='sdfgsdfga' ,default_shift='DIR_NMS' , gender='M', imagePath='',prmState='1', obEPF8P ='3453.00', obEPF12P ='3453.00', obETF ='', acc_code = '453', bank_code ='345', branch_name ='', pymt_mode ='CSH' WHERE emp_id='000000000318'
+
+
+12/9/2016  1:44 PM
+Error : Error converting data type varchar to numeric.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='DEFDEP', desig_id='staff', cat_id='FACW', emp_name='sadfasdfsafdgterturhrtrt563454t', emp_nic_no='654654654654', epf_no='34534', emp_add1='sadfadsf',emp_add2='dsfa', emp_add3='gsdgffdgs',emp_add4='fghsfhg', hire_date='12/9/2016 12:00:00 AM',current_salary=34534.00, daily_rate=1234.47,active='1', telephone=1234567895, email='sdfgsdfga' ,default_shift='DIR_NMS' , gender='M', imagePath='',prmState='1', obEPF8P ='3453.00', obEPF12P ='3453.00', obETF ='', acc_code = '453', bank_code ='345', branch_name ='', pymt_mode ='CSH' WHERE emp_id='000000000318'
+
+
+12/9/2016  1:47 PM
+Error : Error converting data type varchar to numeric.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='DEFDEP', desig_id='staff', cat_id='FACW', emp_name='jhgjgfhjgfu', emp_nic_no='654654654654', epf_no='34534', emp_add1='sadfadsf',emp_add2='dsfa', emp_add3='gsdgffdgs',emp_add4='fghsfhg', hire_date='12/9/2016 12:00:00 AM',current_salary=34534.00, daily_rate=1234.47,active='1', telephone=1234567895, email='sdfgsdfga' ,default_shift='DIR_NMS' , gender='M', imagePath='',prmState='1', obEPF8P ='3453.00', obEPF12P ='3453.00', obETF ='', acc_code = '453', bank_code ='345', branch_name ='', pymt_mode ='CSH' WHERE emp_id='000000000318'
+
+
+12/9/2016  1:47 PM
+Error : Error converting data type varchar to numeric.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='DEFDEP', desig_id='staff', cat_id='FACW', emp_name='jhgjgfhjgfu', emp_nic_no='654654654654', epf_no='dfdfd', emp_add1='sadfadsf',emp_add2='dsfa', emp_add3='gsdgffdgs',emp_add4='fghsfhg', hire_date='12/9/2016 12:00:00 AM',current_salary=34534.00, daily_rate=1234.47,active='1', telephone=1234567895, email='sdfgsdfga' ,default_shift='DIR_NMS' , gender='M', imagePath='',prmState='1', obEPF8P ='3453.00', obEPF12P ='3453.00', obETF ='', acc_code = '453', bank_code ='345', branch_name ='', pymt_mode ='CSH' WHERE emp_id='000000000318'
+
+
+12/9/2016  1:47 PM
+Error : Error converting data type varchar to numeric.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='DEFDEP', desig_id='staff', cat_id='FACW', emp_name='jhgjgfhjgfu', emp_nic_no='654654654654', epf_no='dfdfd', emp_add1='sadfadsf',emp_add2='dsfa', emp_add3='gsdgffdgs',emp_add4='fghsfhg', hire_date='12/9/2016 12:00:00 AM',current_salary=34534.00, daily_rate=1234.47,active='1', telephone=1234567895, email='sdfgsdfga' ,default_shift='DIR_NMS' , gender='M', imagePath='',prmState='1', obEPF8P ='3453', obEPF12P ='3453', obETF ='', acc_code = '453', bank_code ='345', branch_name ='', pymt_mode ='CSH' WHERE emp_id='000000000318'
+
+
+12/9/2016  2:09 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000012','9/7/2015 12:00:00 AM','12:51','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',1)
+
+
+12/9/2016  2:09 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000099','9/7/2015 12:00:00 AM','13:01','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',1)
+
+
+12/9/2016  2:09 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000099','9/7/2015 12:00:00 AM','13:01','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',1)
+
+
+12/9/2016  2:09 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000318','9/7/2015 12:00:00 AM','13:48','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',1)
+
+
+12/9/2016  2:09 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000318','9/7/2015 12:00:00 AM','13:48','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',1)
+
+
+12/9/2016  2:09 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000318','9/7/2015 12:00:00 AM','13:48','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',1)
+
+
+12/9/2016  2:09 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000524','9/7/2015 12:00:00 AM','13:49','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',1)
+
+
+12/9/2016  2:09 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000001101','9/7/2015 12:00:00 AM','13:44','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',1)
+
+
+12/9/2016  2:09 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000001101','9/7/2015 12:00:00 AM','13:44','9/7/2015 12:00:00 AM','00:00','0','DCJL20161209',1)
+
+
+12/9/2016  2:09 PM
+Error : The conversion of a varchar data type to a datetime data type resulted in an out-of-range value.
+The statement has been terminated.
+SQL Stmt : UPDATE t00_00download_hdr SET downl_date ='1/1/0001 12:00:00 AM' WHERE downl_id ='DCJL20161209'
+
+
+12/9/2016  2:11 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000012','9/7/2015 12:00:00 AM','12:51','9/7/2015 12:00:00 AM','00:00','0','DCJL20161221',1)
+
+
+12/9/2016  2:11 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000099','9/7/2015 12:00:00 AM','13:01','9/7/2015 12:00:00 AM','00:00','0','DCJL20161221',1)
+
+
+12/9/2016  2:11 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000099','9/7/2015 12:00:00 AM','13:01','9/7/2015 12:00:00 AM','00:00','0','DCJL20161221',1)
+
+
+12/9/2016  2:11 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000318','9/7/2015 12:00:00 AM','13:48','9/7/2015 12:00:00 AM','00:00','0','DCJL20161221',1)
+
+
+12/9/2016  2:11 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000318','9/7/2015 12:00:00 AM','13:48','9/7/2015 12:00:00 AM','00:00','0','DCJL20161221',1)
+
+
+12/9/2016  2:11 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000318','9/7/2015 12:00:00 AM','13:48','9/7/2015 12:00:00 AM','00:00','0','DCJL20161221',1)
+
+
+12/9/2016  2:11 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000524','9/7/2015 12:00:00 AM','13:49','9/7/2015 12:00:00 AM','00:00','0','DCJL20161221',1)
+
+
+12/9/2016  2:11 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000001101','9/7/2015 12:00:00 AM','13:44','9/7/2015 12:00:00 AM','00:00','0','DCJL20161221',1)
+
+
+12/9/2016  2:11 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000001101','9/7/2015 12:00:00 AM','13:44','9/7/2015 12:00:00 AM','00:00','0','DCJL20161221',1)
+
+
+12/9/2016  2:11 PM
+Error : The conversion of a varchar data type to a datetime data type resulted in an out-of-range value.
+The statement has been terminated.
+SQL Stmt : UPDATE t00_00download_hdr SET downl_date ='1/1/0001 12:00:00 AM' WHERE downl_id ='DCJL20161221'
+
+
+12/9/2016  2:12 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000012','9/7/2015 12:00:00 AM','12:51','9/7/2015 12:00:00 AM','00:00','0','DCJL20161013w',1)
+
+
+12/9/2016  2:12 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000099','9/7/2015 12:00:00 AM','13:01','9/7/2015 12:00:00 AM','00:00','0','DCJL20161013w',1)
+
+
+12/9/2016  2:12 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000099','9/7/2015 12:00:00 AM','13:01','9/7/2015 12:00:00 AM','00:00','0','DCJL20161013w',1)
+
+
+12/9/2016  2:12 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000318','9/7/2015 12:00:00 AM','13:48','9/7/2015 12:00:00 AM','00:00','0','DCJL20161013w',1)
+
+
+12/9/2016  2:12 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000318','9/7/2015 12:00:00 AM','13:48','9/7/2015 12:00:00 AM','00:00','0','DCJL20161013w',1)
+
+
+12/9/2016  2:12 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000318','9/7/2015 12:00:00 AM','13:48','9/7/2015 12:00:00 AM','00:00','0','DCJL20161013w',1)
+
+
+12/9/2016  2:12 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000524','9/7/2015 12:00:00 AM','13:49','9/7/2015 12:00:00 AM','00:00','0','DCJL20161013w',1)
+
+
+12/9/2016  2:12 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000001101','9/7/2015 12:00:00 AM','13:44','9/7/2015 12:00:00 AM','00:00','0','DCJL20161013w',1)
+
+
+12/9/2016  2:12 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000001101','9/7/2015 12:00:00 AM','13:44','9/7/2015 12:00:00 AM','00:00','0','DCJL20161013w',1)
+
+
+12/9/2016  2:12 PM
+Error : The conversion of a varchar data type to a datetime data type resulted in an out-of-range value.
+The statement has been terminated.
+SQL Stmt : UPDATE t00_00download_hdr SET downl_date ='1/1/0001 12:00:00 AM' WHERE downl_id ='DCJL20161013w'
+
+
+12/9/2016  2:13 PM
+Error : The conversion of a varchar data type to a datetime data type resulted in an out-of-range value.
+The statement has been terminated.
+SQL Stmt : UPDATE t00_00download_hdr SET downl_date ='1/1/0001 12:00:00 AM' WHERE downl_id ='DCJL20161013w'
+
+
+12/9/2016  2:50 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m01_00employee(emp_id, dept_id, desig_id, cat_id, emp_name, emp_nic_no, epf_no, emp_add1, emp_add2, emp_add3, emp_add4, hire_date, current_salary, daily_rate, active, telephone, email, default_shift, gender, obEPF8P, obEPF12P, obETF, acc_code, bank_code, pymt_mode, prmState, dateof_birth)values('000000652478','Clin','Desig_ID','FACW','TTTTTTTTTTTTTTTTTTT','654365465465','232','sadfadfdfa','asdfa','asdfa','asdf','12/30/2015 12:00:00 AM',2323,110.77,'1',35465,'adf','Shift_DR','M','2323','23','23','23','23','CSH','1','1/1/1999 12:00:00 AM')
+
+
+12/9/2016  2:50 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m01_00employee(emp_id, dept_id, desig_id, cat_id, emp_name, emp_nic_no, epf_no, emp_add1, emp_add2, emp_add3, emp_add4, hire_date, current_salary, daily_rate, active, telephone, email, default_shift, gender, obEPF8P, obEPF12P, obETF, acc_code, bank_code, pymt_mode, prmState, dateof_birth)values('000000652478','Clin','Desig_ID','FACW','TTTTTTTTTTTTTTTTTTT','147','232','sadfadfdfa','asdfa','asdfa','asdf','12/30/2015 12:00:00 AM',2323,110.77,'1',35465,'adf','Shift_DR','M','2323','23','23','23','23','CSH','1','1/1/1999 12:00:00 AM')
+
+
+12/9/2016  2:52 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m01_00employee(emp_id, dept_id, desig_id, cat_id, emp_name, emp_nic_no, epf_no, emp_add1, emp_add2, emp_add3, emp_add4, hire_date, current_salary, daily_rate, active, telephone, email, default_shift, gender, obEPF8P, obEPF12P, obETF, acc_code, bank_code, pymt_mode, prmState, dateof_birth)values('000000652478','Clin','Desig_ID','FACW','TTTTTTTTTTTTTTTTTTT','147','232','sadfadfdfa','asdfa','asdfa','asdf','12/30/2015 12:00:00 AM',2323,110.77,'1',35465,'adf','Shift_DR','M','2323','23','23','23','23','CSH','1','1/1/1999 12:00:00 AM')
+
+
+12/9/2016  2:52 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m01_00employee(emp_id, dept_id, desig_id, cat_id, emp_name, emp_nic_no, epf_no, emp_add1, emp_add2, emp_add3, emp_add4, hire_date, current_salary, daily_rate, active, telephone, email, default_shift, gender, obEPF8P, obEPF12P, obETF, acc_code, bank_code, pymt_mode, prmState, dateof_birth)values('000000652478','Clin','Desig_ID','FACW','TTTTTTTTTTTTTTTTTTT','147','2325465','sadfadfdfa','asdfa','asdfa','asdf','12/30/2015 12:00:00 AM',2323,110.77,'1',35465,'adf','Shift_DR','M','2323','23','23','23','23','CSH','1','1/1/1999 12:00:00 AM')
+
+
+12/9/2016  2:52 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m01_00employee(emp_id, dept_id, desig_id, cat_id, emp_name, emp_nic_no, epf_no, emp_add1, emp_add2, emp_add3, emp_add4, hire_date, current_salary, daily_rate, active, telephone, email, default_shift, gender, obEPF8P, obEPF12P, obETF, acc_code, bank_code, pymt_mode, prmState, dateof_birth)values('000000652478','Clin','Desig_ID','FACW','TTTTTTTTTTTTTTTTTTT','147','2325465','sadfadfdfasd','asdfasdsdsdwe','asdfaewwer','asdfwerw34','12/30/2015 12:00:00 AM',2323,110.77,'1',3546523,'adfew4w3rw','Shift_DR','M','2323','23','23','23','23','CSH','1','1/22/1999 12:00:00 AM')
+
+
+12/9/2016  3:01 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m01_00employee(emp_id, dept_id, desig_id, cat_id, emp_name, emp_nic_no, epf_no, emp_add1, emp_add2, emp_add3, emp_add4, hire_date, current_salary, daily_rate, active, telephone, email, default_shift, gender, obEPF8P, obEPF12P, obETF, acc_code, bank_code, pymt_mode, prmState, dateof_birth)values('000000652478','Clin','Desig_ID','FACW','TTTTTTTTTTTTTTTTTTT','147','2325465','sadfadfdfasd','asdfasdsdsdwe','asdfaewwer','asdfwerw34','12/30/2015 12:00:00 AM',2323,110.77,'1',3546523,'adfew4w3rw','Shift_DR','M','2323','23','23','23','23','CSH','1','1/22/1999 12:00:00 AM')
+
+
+2016-12-14  11:38 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='DEFDEP', desig_id='01', cat_id='SNRMG', emp_name='Mittha Gunsekara', emp_nic_no='19872262343V', epf_no='4566', emp_add1='198/1A Kesbewa Road, Boralesgamuwa',emp_add2='', emp_add3='',emp_add4='', hire_date='2011-03-12 00:00:00',current_salary=1100.00, daily_rate=36.67,active='1', telephone=777664655, email='emcee@sltnet.lk' ,default_shift='DIR_NMS' , gender='M', imagePath='C:\Documents and Settings\Cyber Concepts\My Documents\dayjump.JPG',prmState='0', obEPF8P ='0.00', obEPF12P ='0.00', obETF ='0.00', acc_code = '12345678901234567890', bank_code ='SMP', branch_name ='Wellw', pymt_mode ='BNK' WHERE emp_id='0000000001'
+
+
+2016-12-14  11:38 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='DEFDEP', desig_id='01', cat_id='SNRMG', emp_name='Mittha Gunsekara', emp_nic_no='19872262343V', epf_no='4566', emp_add1='198/1A Kesbewa Road, Boralesgamuwa',emp_add2='', emp_add3='',emp_add4='', hire_date='2011-03-12 00:00:00',current_salary=1100.00, daily_rate=36.67,active='1', telephone=777664655, email='emcee@sltnet.lk' ,default_shift='DIR_NMS' , gender='M', imagePath='C:\Documents and Settings\Cyber Concepts\My Documents\dayjump.JPG',prmState='0', obEPF8P ='0.00', obEPF12P ='0.00', obETF ='0.00', acc_code = '12345678901234567890', bank_code ='SMP', branch_name ='Wellw', pymt_mode ='BNK' WHERE emp_id='0000000001'
+
+
+2016-12-14  11:44 AM
+Error : String or binary data would be truncated.
+gg
+The statement has been terminated.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='DEFDEP', desig_id='01', cat_id='SNRMG', emp_name='Mittha Gunsekara', emp_nic_no='19872262343V', epf_no='4566', emp_add1='198/1A Kesbewa Road, Boralesgamuwa',emp_add2='', emp_add3='',emp_add4='', hire_date='2011-03-12 00:00:00',current_salary=1100.00, daily_rate=36.67,active='1', telephone=777664655, email='emcee@sltnet.lk' ,default_shift='DIR_NMS' , gender='M', imagePath='C:\Documents and Settings\Cyber Concepts\My Documents\dayjump.JPG',prmState='0', obEPF8P ='0.00', obEPF12P ='0.00', obETF ='0.00', acc_code = '12345678901234567890', bank_code ='SMP', branch_name ='Wellw', pymt_mode ='BNK' WHERE emp_id='0000000001'
+
+
+2016-12-14  11:50 AM
+Error : String or binary data would be truncated.
+gg
+The statement has been terminated.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='DEFDEP', desig_id='01', cat_id='SNRMG', emp_name='Mittha Gunsekara', emp_nic_no='19872262343V', epf_no='4566', emp_add1='198/1A Kesbewa Road, Boralesgamuwa',emp_add2='', emp_add3='',emp_add4='', hire_date='2011-03-12 00:00:00',current_salary=1100.00, daily_rate=36.67,active='1', telephone=0, email='emcee@sltnet.lk' ,default_shift='DIR_NMS' , gender='M', imagePath='C:\Documents and Settings\Cyber Concepts\My Documents\dayjump.JPG',prmState='0', obEPF8P ='0.00', obEPF12P ='0.00', obETF ='0.00', acc_code = '12345678901234567890', bank_code ='SMP', branch_name ='Wellw', pymt_mode ='BNK' WHERE emp_id='0000000001'
+
+
+2016-12-14  11:51 AM
+Error : String or binary data would be truncated.
+gg
+The statement has been terminated.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='DEFDEP', desig_id='01', cat_id='SNRMG', emp_name='Mittha Gunsekara', emp_nic_no='19872262343V', epf_no='4566', emp_add1='198/1A Kesbewa Road, Boralesgamuwa',emp_add2='', emp_add3='',emp_add4='', hire_date='2011-03-12 00:00:00',current_salary=1100.00, daily_rate=36.67,active='1', telephone=0, email='emcee@sltnet.lk' ,default_shift='DIR_NMS' , gender='M', imagePath='C:\Documents and Settings\Cyber Concepts\My Documents\dayjump.JPG',prmState='0', obEPF8P ='0.00', obEPF12P ='0.00', obETF ='0.00', acc_code = '12345678901234567890', bank_code ='SMP', branch_name ='Wellw', pymt_mode ='BNK' WHERE emp_id='0000000001'
+
+
+2016-12-14  11:52 AM
+Error : String or binary data would be truncated.
+gg
+The statement has been terminated.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='DEFDEP', desig_id='01', cat_id='SNRMG', emp_name='Mittha Gunsekara', emp_nic_no='19872262343V', epf_no='4566', emp_add1='198/1A Kesbewa Road, Boralesgamuwa',emp_add2='', emp_add3='',emp_add4='', hire_date='2011-03-12 00:00:00',current_salary=1100.00, daily_rate=36.67,active='1', telephone=0, email='emcee@sltnet.lk' ,default_shift='DIR_NMS' , gender='M', imagePath='C:\Documents and Settings\Cyber Concepts\My Documents\dayjump.JPG',prmState='0', obEPF8P ='0.00', obEPF12P ='0.00', obETF ='0.00', acc_code = '12345678901234567890', bank_code ='SMP', branch_name ='Wellw', pymt_mode ='BNK' WHERE emp_id='0000000001'
+
+
+2016-12-14  11:54 AM
+Error : String or binary data would be truncated.
+gg
+The statement has been terminated.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='DEFDEP', desig_id='01', cat_id='SNRMG', emp_name='Mittha Gunsekara', emp_nic_no='19872262343V', epf_no='4566', emp_add1='198/1A Kesbewa Road, Boralesgamuwa',emp_add2='', emp_add3='',emp_add4='', hire_date='2011-03-12 00:00:00',current_salary=1100.00, daily_rate=36.67,active='1', telephone=0, email='emcee@sltnet.lk' ,default_shift='DIR_NMS' , gender='M', imagePath='C:\Documents and Settings\Cyber Concepts\My Documents\dayjump.JPG',prmState='0', obEPF8P ='0.00', obEPF12P ='0.00', obETF ='0.00', acc_code = '12345678901234567890', bank_code ='SMP', branch_name ='Wellw', pymt_mode ='BNK' WHERE emp_id='0000000001'
+
+
+2016-12-14  11:55 AM
+Error : String or binary data would be truncated.
+gg
+The statement has been terminated.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='DEFDEP', desig_id='01', cat_id='SNRMG', emp_name='Mittha Gunsekara', emp_nic_no='19872262343V', epf_no='4566', emp_add1='198/1A Kesbewa Road, Boralesgamuwa',emp_add2='', emp_add3='',emp_add4='', hire_date='2011-03-12 00:00:00',current_salary=1100.00, daily_rate=36.67,active='1', telephone=0, email='emcee@sltnet.lk' ,default_shift='DIR_NMS' , gender='M', imagePath='C:\Documents and Settings\Cyber Concepts\My Documents\dayjump.JPG',prmState='0', obEPF8P ='0.00', obEPF12P ='0.00', obETF ='0.00', acc_code = '12345678901234567890', bank_code ='SMP', branch_name ='Wellw', pymt_mode ='BNK' WHERE emp_id='0000000001'
+
+
+2016-12-14  11:55 AM
+Error : String or binary data would be truncated.
+gg
+The statement has been terminated.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='DEFDEP', desig_id='01', cat_id='SNRMG', emp_name='Mittha Gunsekara', emp_nic_no='19872262343V', epf_no='4566', emp_add1='198/1A Kesbewa Road, Boralesgamuwa',emp_add2='', emp_add3='',emp_add4='', hire_date='2011-03-12 00:00:00',current_salary=1100.00, daily_rate=36.67,active='1', telephone=0, email='emcee@sltnet.lk' ,default_shift='DIR_NMS' , gender='M', imagePath='C:\Documents and Settings\Cyber Concepts\My Documents\dayjump.JPG',prmState='0', obEPF8P ='0.00', obEPF12P ='0.00', obETF ='0.00', acc_code = '12345678901234567890', bank_code ='SMP', branch_name ='Wellw', pymt_mode ='BNK' WHERE emp_id='0000000001'
+
+
+2016-12-14  11:57 AM
+Error : String or binary data would be truncated.
+gg
+The statement has been terminated.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='DEFDEP', desig_id='01', cat_id='SNRMG', emp_name='Mittha Gunsekara', emp_nic_no='19872262343V', epf_no='4566', emp_add1='198/1A Kesbewa Road, Boralesgamuwa',emp_add2='', emp_add3='',emp_add4='', hire_date='2011-03-12 00:00:00',current_salary=1100.00, daily_rate=36.67,active='1', telephone=0, email='emcee@sltnet.lk' ,default_shift='DIR_NMS' , gender='M', imagePath='C:\Documents and Settings\Cyber Concepts\My Documents\dayjump.JPG',prmState='0', obEPF8P ='0.00', obEPF12P ='0.00', obETF ='0.00', acc_code = '12345678901234567890', bank_code ='SMP', branch_name ='Wellw', pymt_mode ='BNK' WHERE emp_id='0000000001'
+
+
+2016-12-14  11:59 AM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m01_00employee(emp_id, dept_id, desig_id, cat_id, emp_name, emp_nic_no, epf_no, emp_add1, emp_add2, hire_date, current_salary, daily_rate, active, telephone, default_shift, gender, obEPF8P, obEPF12P, obETF, pymt_mode, prmState, dateof_birth)values('000000000789','Stores_emF','02','GR3','test','19656281156V','ec','ssss','sss','2016-12-14 00:00:00',1000,66.67,'1',5,'SNRMG','F','0','0','0','BNK','0','1965-01-01 00:00:00')
+
+
+2016-12-14  12:00 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m01_00employee(emp_id, dept_id, desig_id, cat_id, emp_name, emp_nic_no, epf_no, emp_add1, emp_add2, hire_date, current_salary, daily_rate, active, telephone, default_shift, gender, obEPF8P, obEPF12P, obETF, pymt_mode, prmState, dateof_birth)values('000000000789','Stores_emF','02','GR3','test','19656281156V','ec','ssss','sss','2016-12-14 00:00:00',1000,66.67,'1',5,'SNRMG','F','0','0','0','BNK','0','1965-01-01 00:00:00')
+
+
+2016-12-14  12:04 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m01_00employee(emp_id, dept_id, desig_id, cat_id, emp_name, emp_nic_no, emp_add1, hire_date, current_salary, daily_rate, active, telephone, default_shift, gender, obEPF8P, obEPF12P, obETF, pymt_mode, prmState, dateof_birth)values('000000000890','DEFDEP','02','FACW','eee','19805562166V','ddd','2016-12-14 00:00:00',1000,66.67,'1',0,'TSTSHFT','F','0','0','0','BNK','0','1971-01-01 00:00:00')
+
+
+2016-12-14  12:07 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m01_00employee(emp_id, dept_id, desig_id, cat_id, emp_name, emp_nic_no, hire_date, current_salary, daily_rate, active, telephone, default_shift, gender, obEPF8P, obEPF12P, obETF, pymt_mode, prmState, dateof_birth)values('000000000890','Stores_emF','03','SNRMG','33','19806568923V','2016-12-14 00:00:00',1000,66.67,'1',0,'ST_NMS','M','0','0','0','BNK','0','1980-01-01 00:00:00')
+
+
+2016-12-14  12:09 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m01_00employee(emp_id, dept_id, desig_id, cat_id, emp_name, emp_nic_no, emp_add1, hire_date, current_salary, daily_rate, active, telephone, default_shift, gender, obEPF8P, obEPF12P, obETF, pymt_mode, prmState, dateof_birth)values('000000000890','Stores_emF','05','FACW','ddd','19872262343V','dd','2016-12-14 00:00:00',1000,66.67,'1',0,'TSTSHFT','F','0','0','0','BNK','0','2007-01-01 00:00:00')
+
+
+2016-12-14  12:11 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m01_00employee(emp_id, dept_id, desig_id, cat_id, emp_name, emp_nic_no, emp_add1, hire_date, current_salary, daily_rate, active, telephone, default_shift, gender, obEPF8P, obEPF12P, obETF, pymt_mode, prmState, dateof_birth)values('000000000890','Stores_emF','05','FACW','ddd','872262355V','dd','2016-12-14 00:00:00',1000,66.67,'1',0,'TSTSHFT','F','0','0','0','BNK','0','2007-01-01 00:00:00')
+
+
+2016-12-14  12:11 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m01_00employee(emp_id, dept_id, desig_id, cat_id, emp_name, emp_nic_no, epf_no, emp_add1, hire_date, current_salary, daily_rate, active, telephone, default_shift, gender, obEPF8P, obEPF12P, obETF, pymt_mode, prmState, dateof_birth)values('000000000890','Stores_emF','05','FACW','ddd','872262355V','e22','dd','2016-12-14 00:00:00',1000,66.67,'1',0,'TSTSHFT','F','0','0','0','BNK','0','2007-01-01 00:00:00')
+
+
+2016-12-14  12:12 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m01_00employee(emp_id, dept_id, desig_id, cat_id, emp_name, emp_nic_no, epf_no, emp_add1, hire_date, current_salary, daily_rate, active, telephone, default_shift, gender, obEPF8P, obEPF12P, obETF, pymt_mode, prmState, dateof_birth)values('000000000890','Stores_emF','05','FACW','ddd','872262355V','e22','dd','2016-12-14 00:00:00',1000,66.67,'1',0,'TSTSHFT','F','0','0','0','BNK','0','2007-01-01 00:00:00')
+
+
+2016-12-14  12:13 PM
+Error : String or binary data would be truncated.
+gg
+The statement has been terminated.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='DEFDEP', desig_id='01', cat_id='SNRMG', emp_name='Mittha Gunsekara', emp_nic_no='19872262345V', epf_no='4566', emp_add1='198/1A Kesbewa Road, Boralesgamuwa',emp_add2='', emp_add3='',emp_add4='', hire_date='2011-03-12 00:00:00',current_salary=1100.00, daily_rate=36.67,active='1', telephone=0, email='emcee@sltnet.lk' ,default_shift='DIR_NMS' , gender='M', imagePath='C:\Documents and Settings\Cyber Concepts\My Documents\dayjump.JPG',prmState='0', obEPF8P ='0.00', obEPF12P ='0.00', obETF ='0.00', acc_code = '12345678901234567890', bank_code ='SMP', branch_name ='Wellw', pymt_mode ='BNK' WHERE emp_id='0000000001'
+
+
+2016-12-14  12:31 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='DEFDEP', desig_id='01', cat_id='SNRMG', emp_name='Mittha Gunsekara', emp_nic_no='19872262345V', epf_no='4566', emp_add1='198/1A Kesbewa Road, Boralesgamuwa',emp_add2='', emp_add3='',emp_add4='', hire_date='2011-03-12 00:00:00',current_salary=1100.00, daily_rate=36.67,active='1', telephone=0, email='emcee@sltnet.lk' ,default_shift='DIR_NMS' , gender='M', imagePath='C:\Documents and Settings\Cyber Concepts\My Documents\dayjump.JPG',prmState='0', obEPF8P ='0.00', obEPF12P ='0.00', obETF ='0.00', acc_code = '12345678901234567890', bank_code ='SMP', branch_name ='Wellw', pymt_mode ='BNK' WHERE emp_id='0000000001'
+
+
+2016-12-14  12:31 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='DEFDEP', desig_id='01', cat_id='SNRMG', emp_name='Mittha Gunsekara', emp_nic_no='19872262345V', epf_no='4566', emp_add1='198/1A Kesbewa Road, Boralesgamuwa',emp_add2='', emp_add3='',emp_add4='', hire_date='2011-03-12 00:00:00',current_salary=1100.00, daily_rate=36.67,active='1', telephone=0, email='emcee@sltnet.lk' ,default_shift='DIR_NMS' , gender='M', imagePath='C:\Documents and Settings\Cyber Concepts\My Documents\dayjump.JPG',prmState='0', obEPF8P ='0.00', obEPF12P ='0.00', obETF ='0.00', acc_code = '12345678901234567890', bank_code ='SMP', branch_name ='Wellw', pymt_mode ='BNK' WHERE emp_id='0000000001'
+
+
+2016-12-14  12:35 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='DEFDEP', desig_id='01', cat_id='SNRMG', emp_name='Mittha Gunsekara', emp_nic_no='19872262345V', epf_no='4566', emp_add1='198/1A Kesbewa Road, Boralesgamuwa',emp_add2='', emp_add3='',emp_add4='', hire_date='2011-03-12 00:00:00',current_salary=1100.00, daily_rate=36.67,active='1', telephone=0, email='emcee@sltnet.lk' ,default_shift='DIR_NMS' , gender='M', imagePath='C:\Documents and Settings\Cyber Concepts\My Documents\dayjump.JPG',prmState='0', obEPF8P ='0.00', obEPF12P ='0.00', obETF ='0.00', acc_code = '12345678901234567890', bank_code ='SMP', branch_name ='Wellw', pymt_mode ='BNK' WHERE emp_id='0000000001'
+
+
+2016-12-14  12:38 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='DEFDEP', desig_id='01', cat_id='SNRMG', emp_name='Mittha Gunsekara', emp_nic_no='19872262345V', epf_no='4566', emp_add1='198/1A Kesbewa Road, Boralesgamuwa',emp_add2='', emp_add3='',emp_add4='', hire_date='2011-03-12 00:00:00',current_salary=1100.00, daily_rate=36.67,active='1', telephone=0, email='emcee@sltnet.lk' ,default_shift='DIR_NMS' , gender='M', imagePath='C:\Documents and Settings\Cyber Concepts\My Documents\dayjump.JPG',prmState='0', obEPF8P ='0.00', obEPF12P ='0.00', obETF ='0.00', acc_code = '12345678901234567890', bank_code ='SMP', branch_name ='Wellw', pymt_mode ='BNK' WHERE emp_id='0000000001'
+
+
+2016-12-14  12:38 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='DEFDEP', desig_id='01', cat_id='SNRMG', emp_name='Mittha Gunsekara', emp_nic_no='19872262345V', epf_no='4566', emp_add1='198/1A Kesbewa Road, Boralesgamuwa',emp_add2='', emp_add3='',emp_add4='', hire_date='2011-03-12 00:00:00',current_salary=1100.00, daily_rate=36.67,active='1', telephone=0, email='emcee@sltnet.lk' ,default_shift='DIR_NMS' , gender='M', imagePath='C:\Documents and Settings\Cyber Concepts\My Documents\dayjump.JPG',prmState='0', obEPF8P ='0.00', obEPF12P ='0.00', obETF ='0.00', acc_code = '12345678901234567890', bank_code ='SMP', branch_name ='Wellw', pymt_mode ='BNK' WHERE emp_id='0000000001'
+
+
+2016-12-14  12:49 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='DEFDEP', desig_id='01', cat_id='SNRMG', emp_name='Mittha Gunsekara', emp_nic_no='19872262345V', epf_no='4566', emp_add1='198/1A Kesbewa Road, Boralesgamuwa',emp_add2='', emp_add3='',emp_add4='', hire_date='2011-03-12 00:00:00',current_salary=1100.00, daily_rate=36.67,active='1', telephone=0, email='emcee@sltnet.lk' ,default_shift='DIR_NMS' , gender='M', imagePath='C:\Documents and Settings\Cyber Concepts\My Documents\dayjump.JPG',prmState='0', obEPF8P ='0.00', obEPF12P ='0.00', obETF ='0.00', acc_code = '12345678901234567890', bank_code ='SMP', branch_name ='Wellw', pymt_mode ='BNK' WHERE emp_id='0000000001'
+
+
+2016-12-14  12:49 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='DEFDEP', desig_id='01', cat_id='SNRMG', emp_name='Mittha Gunsekara', emp_nic_no='19872262345V', epf_no='4566', emp_add1='198/1A Kesbewa Road, Boralesgamuwa',emp_add2='', emp_add3='',emp_add4='', hire_date='2011-03-12 00:00:00',current_salary=1100.00, daily_rate=36.67,active='1', telephone=0, email='emcee@sltnet.lk' ,default_shift='DIR_NMS' , gender='M', imagePath='C:\Documents and Settings\Cyber Concepts\My Documents\dayjump.JPG',prmState='0', obEPF8P ='0.00', obEPF12P ='0.00', obETF ='0.00', acc_code = '12345678901234567890', bank_code ='SMP', branch_name ='Wellw', pymt_mode ='BNK' WHERE emp_id='0000000001'
+
+

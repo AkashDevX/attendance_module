@@ -14,3 +14,7 @@ G:\cc_attendance_test_7.5_dev\WindowsApplication1\obj\Debug\WindowsApplication1.
 G:\cc_attendance_test_7.5_dev\WindowsApplication1\obj\Debug\WindowsApplication1.csproj.GenerateResource.Cache
 G:\cc_attendance_test_7.5_dev\WindowsApplication1\obj\Debug\WindowsApplication1.exe
 G:\cc_attendance_test_7.5_dev\WindowsApplication1\obj\Debug\WindowsApplication1.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\WindowsApplication1\obj\Debug\WindowsApplication1.exe
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\WindowsApplication1\obj\Debug\WindowsApplication1.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\WindowsApplication1\obj\Debug\WindowsApplication1.exe
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\WindowsApplication1\obj\Debug\WindowsApplication1.pdb

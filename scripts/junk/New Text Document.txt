@@ -1,0 +1,53 @@
+--ALTER TABLE dbo.m01_00employee DROP CONSTRAINT FK_m04_01allowance_emp_m01_00employee--no need
+ALTER TABLE dbo.m04_01allowance_emp DROP CONSTRAINT FK_m04_01allowance_emp_m01_00employee -- ok
+ALTER TABLE dbo.t03_01_processed_clock_in DROP CONSTRAINT FK_t03_01_processed_clock_in_m01_00employee --ok
+ALTER TABLE dbo.t03_02monthly_attendance_details DROP CONSTRAINT FK_t03_02monthly_attendance_details_m01_00employee--ok
+ALTER TABLE dbo.t04_00monthly_emp_allow DROP CONSTRAINT FK_t04_00monthly_emp_allow_m01_00employee --ok
+ALTER TABLE dbo.t04_01monthly_pyrl DROP CONSTRAINT FK_t04_01monthly_pyrl_m01_00employee--ok
+
+ALTER TABLE dbo.m01_00employee DROP CONSTRAINT m00_00comp_dept--ok
+ALTER TABLE dbo.m01_00employee DROP CONSTRAINT m00_02designation_employee--ok
+ALTER TABLE dbo.m01_00employee DROP CONSTRAINT m00_03category_employee--ok
+ALTER TABLE dbo.m01_00employee DROP CONSTRAINT PK__m01_00employee__300424B4--ok
+
+ALTER TABLE dbo.m01_00employee ALTER COLUMN emp_id VARCHAR(15) NOT NULL--ok
+
+ALTER TABLE dbo.m04_01allowance_emp DROP CONSTRAINT PK_m04_01allowance_emp--ok
+ALTER TABLE dbo.m04_01allowance_emp ALTER COLUMN emp_id VARCHAR(15) NOT NULL--ok
+
+ALTER TABLE dbo.m01_00employee ADD CONSTRAINT employee_pk PRIMARY KEY (emp_id)--ok
+ALTER TABLE dbo.m04_01allowance_emp ADD CONSTRAINT FK_m04_01allowance_emp_m01_00employee UNIQUE (emp_id)--ok
+ALTER TABLE dbo.m04_01allowance_emp DROP	 CONSTRAINT FK_m04_01allowance_emp_m01_00employee
+
+
+
+ALTER TABLE dbo.m04_01allowance_emp ADD	CONSTRAINT emp_id_allownace_applied_pk PRIMARY KEY (emp_id, allownace_code) --ok
+ALTER TABLE dbo.t03_01_processed_clock_in ALTER COLUMN emp_id VARCHAR(15) NOT NULL--ok
+ALTER TABLE dbo.t03_01_processed_clock_in ADD CONSTRAINT FK_t03_01_processed_clock_in_m01_00employee FOREIGN KEY (emp_id) REFERENCES dbo.m01_00employee(emp_id)--ok
+
+ALTER TABLE dbo.t03_02monthly_attendance_details DROP CONSTRAINT PK_t03_02monthly_attendance_details--ok
+ALTER TABLE dbo.t03_02monthly_attendance_details ALTER COLUMN emp_id VARCHAR(15) NOT NULL--ok
+ALTER TABLE dbo.t03_02monthly_attendance_details ADD CONSTRAINT PK_t03_02monthly_attendance_details PRIMARY KEY(emp_id, yymm)--ok
+ALTER TABLE dbo.t03_02monthly_attendance_details ADD CONSTRAINT FK_t03_02monthly_attendance_details_m01_00employee FOREIGN KEY (emp_id) REFERENCES dbo.m01_00employee(emp_id)--ok
+
+ALTER TABLE dbo.t04_00monthly_emp_allow DROP CONSTRAINT PK_t04_00monthly_emp_allow--ok
+ALTER TABLE dbo.t04_00monthly_emp_allow ALTER COLUMN emp_id VARCHAR(15) NOT NULL--ok
+ALTER TABLE dbo.t04_00monthly_emp_allow ADD CONSTRAINT PK_t04_00monthly_emp_allow PRIMARY KEY (yymm, emp_id, allownace_code)--ok
+ALTER TABLE dbo.t04_00monthly_emp_allow ADD CONSTRAINT FK_t04_00monthly_emp_allow_m01_00employee FOREIGN KEY (emp_id) REFERENCES dbo.m01_00employee(emp_id)--ok
+
+ALTER TABLE dbo.t04_01monthly_pyrl DROP CONSTRAINT PK_t04_01monthly_pyrl--ok
+ALTER TABLE dbo.t04_01monthly_pyrl ALTER COLUMN emp_id VARCHAR(15) NOT NULL--ok
+ALTER TABLE dbo.t04_01monthly_pyrl ADD CONSTRAINT PK_t04_01monthly_pyrl PRIMARY KEY (yymm, emp_id)--ok
+ALTER TABLE dbo.t04_01monthly_pyrl ADD CONSTRAINT FK_t04_01monthly_pyrl_m01_00employee FOREIGN KEY (emp_id) REFERENCES dbo.m01_00employee(emp_id)--ok
+
+ALTER TABLE dbo.m01_00employee ADD CONSTRAINT m00_00comp_dept_FK FOREIGN KEY (dept_id) REFERENCES dbo.m00_01dept(dept_id)--ok
+ALTER TABLE dbo.m01_00employee ADD CONSTRAINT dept_id FOREIGN KEY (desig_id) REFERENCES dbo.m00_02designation(desig_id)--ok
+ALTER TABLE dbo.m01_00employee ADD CONSTRAINT cat_id FOREIGN KEY (cat_id) REFERENCES dbo.m00_03category(cat_id)--ok
+
+--ALTER TABLE dbo.m04_01allowance_emp ADD CONSTRAINT FK_m04_01allowance_emp_s00_00stdallowances FOREIGN KEY (allownace_code) REFERENCES dbo.s00_00stdallowances (allownace_code)--no need
+ALTER TABLE dbo.m04_01allowance_emp ADD FOREIGN KEY (emp_id) REFERENCES dbo.m01_00employee(emp_id)--ok
+ALTER TABLE dbo.t00_01attendance_raw_data ALTER COLUMN emp_id VARCHAR(15) NOT NULL--ok
+ALTER TABLE dbo.t00_01attendance_raw_data_History ALTER COLUMN emp_id VARCHAR(15) --ok
+ALTER TABLE dbo.t00_01attendance_transit ALTER COLUMN emp_id VARCHAR(15)
+ALTER TABLE dbo.m01_00employee ALTER COLUMN emp_nic_no VARCHAR(12) NULL--ok
+ALTER TABLE dbo.m01_00employee ALTER COLUMN emp_nic_no VARCHAR(12) NULL--ok

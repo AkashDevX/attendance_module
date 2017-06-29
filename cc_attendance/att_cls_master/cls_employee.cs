@@ -557,6 +557,7 @@ namespace cc_attendance.att_cls_master
 		public void Update(string sqlstmt, SSLib.DBTransaction TrnxnName)
 		{
             TrnxnName.addSqlstmt(sqlstmt);
+
 		}
 
 		public void Delete( SSLib.DBTransaction TrnxnName)

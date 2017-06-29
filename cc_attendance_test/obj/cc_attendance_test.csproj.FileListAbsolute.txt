@@ -1486,3 +1486,98 @@ F:\Attendance ver_7.3_live\cc_attendance_test_8.4_live\cc_attendance_test\obj\De
 F:\Attendance ver_7.3_live\cc_attendance_test_8.4_live\cc_attendance_test\obj\Debug\cc_attendance_test.Progress.resources
 F:\Attendance ver_7.3_live\cc_attendance_test_8.4_live\cc_attendance_test\obj\Debug\cc_attendance_test.Properties.Resources.resources
 F:\Attendance ver_7.3_live\cc_attendance_test_8.4_live\cc_attendance_test\obj\Debug\cc_attendance_test.csproj.GenerateResource.Cache
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\cc_attendance_test.exe.config
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance_test\obj\Debug\cc_attendance_test.exe
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance_test\obj\Debug\cc_attendance_test.pdb
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\cc_attendance_test.exe
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\cc_attendance_test.pdb
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\cc_attendance.dll
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\ProgressBar.dll
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\Settings.dll
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\SSLib.dll
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\LogData_Extractor.exe
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\NIC_Infor.dll
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\cc_scheduled_payroll.dll
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\ProgressBar.pdb
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\cc_attendance.pdb
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance_test\obj\Debug\ResolveAssemblyReference.cache
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance_test\obj\Debug\cc_attendance_test.frmMain.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance_test\obj\Debug\cc_attendance_test.Progress.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance_test\obj\Debug\cc_attendance_test.Properties.Resources.resources
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance_test\obj\Debug\cc_attendance_test.csproj.GenerateResource.Cache
+E:\Desitha_\Projects\C#\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\LogData_Extractor.pdb
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\cc_attendance_test.exe.config
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance_test\obj\Debug\cc_attendance_test.exe
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance_test\obj\Debug\cc_attendance_test.pdb
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\cc_attendance_test.exe
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\cc_attendance_test.pdb
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\cc_attendance.dll
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\ProgressBar.dll
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\Settings.dll
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\SSLib.dll
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\LogData_Extractor.exe
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\cc_scheduled_payroll.dll
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\LogData_Extractor.pdb
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\ProgressBar.pdb
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\cc_attendance.pdb
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance_test\obj\Debug\ResolveAssemblyReference.cache
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance_test\obj\Debug\cc_attendance_test.frmMain.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance_test\obj\Debug\cc_attendance_test.Progress.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance_test\obj\Debug\cc_attendance_test.Properties.Resources.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test_8.5_dev\cc_attendance_test\obj\Debug\cc_attendance_test.csproj.GenerateResource.Cache
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test\bin\Debug\cc_attendance_test.exe.config
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test\bin\Debug\cc_attendance_test.exe
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test\bin\Debug\cc_attendance_test.pdb
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test\bin\Debug\cc_attendance.dll
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test\bin\Debug\ProgressBar.dll
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test\bin\Debug\Settings.dll
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test\bin\Debug\SSLib.dll
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test\bin\Debug\LogData_Extractor.exe
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test\bin\Debug\cc_scheduled_payroll.dll
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test\bin\Debug\LogData_Extractor.pdb
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test\bin\Debug\ProgressBar.pdb
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test\bin\Debug\cc_attendance.pdb
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test\obj\Debug\ResolveAssemblyReference.cache
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test\obj\Debug\cc_attendance_test.frmMain.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test\obj\Debug\cc_attendance_test.Progress.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test\obj\Debug\cc_attendance_test.Properties.Resources.resources
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test\obj\Debug\cc_attendance_test.csproj.GenerateResource.Cache
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test\obj\Debug\cc_attendance_test.exe
+E:\Desitha_\Projects\C#\cc_attendance\cc_attendance_test\obj\Debug\cc_attendance_test.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\cc_attendance_test.exe.config
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance_test\obj\Debug\cc_attendance_test.exe
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance_test\obj\Debug\cc_attendance_test.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\cc_attendance_test.exe
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\cc_attendance_test.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\cc_attendance.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\ProgressBar.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\Settings.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\SSLib.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\cc_scheduled_payroll.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\LogData_Extractor.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\ProgressBar.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\cc_attendance.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance_test\obj\Debug\ResolveAssemblyReference.cache
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance_test\obj\Debug\cc_attendance_test.frmMain.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance_test\obj\Debug\cc_attendance_test.Progress.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance_test\obj\Debug\cc_attendance_test.Properties.Resources.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance_test\obj\Debug\cc_attendance_test.csproj.GenerateResource.Cache
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_dev\cc_attendance_test\bin\Debug\LogData_Extractor.exe
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance_test\bin\Debug\cc_attendance_test.exe.config
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance_test\obj\Debug\cc_attendance_test.exe
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance_test\obj\Debug\cc_attendance_test.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance_test\bin\Debug\cc_attendance_test.exe
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance_test\bin\Debug\cc_attendance_test.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance_test\bin\Debug\cc_attendance.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance_test\bin\Debug\ProgressBar.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance_test\bin\Debug\Settings.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance_test\bin\Debug\SSLib.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance_test\bin\Debug\LogData_Extractor.exe
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance_test\bin\Debug\cc_scheduled_payroll.dll
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance_test\bin\Debug\ProgressBar.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance_test\bin\Debug\cc_attendance.pdb
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance_test\obj\Debug\ResolveAssemblyReference.cache
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance_test\obj\Debug\cc_attendance_test.frmMain.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance_test\obj\Debug\cc_attendance_test.Progress.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance_test\obj\Debug\cc_attendance_test.Properties.Resources.resources
+F:\Attendance ver_7.3_live\cc_attendance_test_8.5_live\cc_attendance_test\obj\Debug\cc_attendance_test.csproj.GenerateResource.Cache

@@ -9,11 +9,11 @@ namespace cc_attendance
         public cls_atver()
         {
         }
-        public string ver = "8.4";
+        public string ver = "8.5";
         public string get_ver_des()
         {
-            string ver_des = ver + "Released on 2016-09-30 -Improvement to holiday types and selection of cover days \n" +
-                                    "";
+            string ver_des = ver + "Released on 2016-12-14 -Extended the emp id length to have 15 characters \n" +
+                                    "Modifications to log data extractor, Ip address conversion";
             return ver_des;
         }
         public string att_ver_history()
@@ -86,7 +86,8 @@ namespace cc_attendance
                                 "7.5 - Roster - to allow delete employees from a particular roster date, and re-set the confirmation status in rawdata"+
                                 "7.7 - Released on 1st Aug 2014 - Improvement to employee master form - contact & email swapping\n"+
                                 "8.3 - Released on 2016-08-01 -Improvements to downloads to select the settings file\n"+
-                                "8.4 - Released on 2016-09-30 -Improvement to holiday types and selection of cover days \n"; 
+                                "8.4 - Released on 2016-09-30 -Improvement to holiday types and selection of cover days \n"+
+                                "8.5 - Released on 2016-12-14 -Extended the emp id length to have 15 characters \n" + "Modifications to log data extractor Version 3"; 
                                      /*
                                      * "in version 4.5 Modify Payroll working details and keep state\n"+ 
                                      * "of payroll process.view emp image on Employee report and modify EPF report\n";

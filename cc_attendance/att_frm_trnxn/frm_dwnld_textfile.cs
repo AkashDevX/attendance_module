@@ -144,7 +144,7 @@ namespace cc_attendance.att_frm_trnxn
                 if (MessageBox.Show("Downloading completed successfully, Do you want to edit the downloaded file?", "Success", MessageBoxButtons.YesNo, MessageBoxIcon.Information) == DialogResult.Yes)
                 {
                     Hide();
-                    LogData_Extractor.FrmMain logExtractor = new LogData_Extractor.FrmMain();
+                    LogData_Extractor.FrmMain logExtractor = new LogData_Extractor.FrmMain();//wehen \\
                     logExtractor.MdiParent = this.MdiParent;
                     logExtractor.Show();
                 }
@@ -325,7 +325,7 @@ namespace cc_attendance.att_frm_trnxn
                                         emp_id = mstr_current_line.Substring(tmp_start, tmp_length);
                                         if (emp_id.Length < 10)
                                         {
-                                            emp_id = emp_id.PadLeft(10, '0');
+                                            emp_id = emp_id.PadLeft(10, '0');//des
                                         }
 
                                         tmp_start = ((Cls_TxtDwonSett)cmb_settings.SelectedItem)._Date_StartPos;
@@ -525,12 +525,12 @@ namespace cc_attendance.att_frm_trnxn
                   
 
                     if (date_pos == time_pos)
-                    {
-                        rtn_val = string.Join("", new string[] { sp_empdata[id_pos].PadLeft(10, '0') + string.Join("", sp_empdata[date_pos].Split(str_split))});
+                    {//des
+                        rtn_val = string.Join("", new string[] { sp_empdata[id_pos].PadLeft(12, '0') + string.Join("", sp_empdata[date_pos].Split(str_split))});
                         Console.WriteLine(rtn_val);
                         return string.Join("", rtn_val.Split(split_chars));
                     }
-                    rtn_val = string.Join("", new string[] { sp_empdata[id_pos].PadLeft(10, '0') + string.Join("", sp_empdata[date_pos].Split(str_split)) + string.Join("", sp_empdata[time_pos].Split(str_split)) });
+                    rtn_val = string.Join("", new string[] { sp_empdata[id_pos].PadLeft(12, '0') + string.Join("", sp_empdata[date_pos].Split(str_split)) + string.Join("", sp_empdata[time_pos].Split(str_split)) });
                     Console.WriteLine(rtn_val);
                     return rtn_val;
                 }

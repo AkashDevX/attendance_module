@@ -1310,13 +1310,13 @@ namespace cc_attendance_test
 
         private void readDataFromTextFileToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            //frm_dwnld_textfile f_txtdown = new frm_dwnld_textfile();
-            //f_txtdown.MdiParent = this;
-            //f_txtdown.Show();
-            ProcessStartInfo psi = new ProcessStartInfo();
-            psi.FileName = "CC_Downloader.exe";
-            psi.WorkingDirectory = Environment.CurrentDirectory;
-            Process proc = Process.Start(psi);
+            frm_dwnld_textfile f_txtdown = new frm_dwnld_textfile();
+            f_txtdown.MdiParent = this;
+            f_txtdown.Show();
+            //ProcessStartInfo psi = new ProcessStartInfo();
+            //psi.FileName = "CC_Downloader.exe";
+            //psi.WorkingDirectory = Environment.CurrentDirectory;
+            //Process proc = Process.Start(psi);
         }
 
         private void readDataFromHWToolStripMenuItem_Click(object sender, EventArgs e)
