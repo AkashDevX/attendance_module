@@ -85,7 +85,7 @@ namespace cc_attendance.att_frm_master
             txt_address2.Enabled = unLock;
             txt_address3.Enabled = unLock;
             txt_address4.Enabled = unLock;
-            txt_cursal.Enabled = unLock;
+            txt_cursal.Enabled = unLock && LogIn.mssuser_thisUser.AuthType=="ADM";
             txt_email.Enabled = unLock;            
             txt_empname.Enabled = unLock;
             txt_epfno.Enabled = unLock;
@@ -186,6 +186,7 @@ namespace cc_attendance.att_frm_master
                 + "emp_name LIKE '%" + this.txtSrchDesc.Text + "%' ORDER BY emp_id";
             return sqlstmt;
         }
+        
         
         protected virtual void Passvariables()
         {

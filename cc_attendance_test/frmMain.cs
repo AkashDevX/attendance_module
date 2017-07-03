@@ -119,6 +119,7 @@ namespace cc_attendance_test
             // user
             // this has to be set to suit the actual scenario based on the login
             SSLib.Classes.LogIn.mssuser_thisUser = new SSUser("aa", "admin", "tobefound", "aacode");
+            //Console.WriteLine(SSLib.Classes.LogIn.mssuser_thisUser.AuthType);
 
         }
 
