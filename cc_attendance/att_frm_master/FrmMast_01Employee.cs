@@ -17,6 +17,8 @@ using System.Configuration;
 using CrystalDecisions.CrystalReports;
 using CrystalDecisions.CrystalReports.Engine;
 using System.Data.SqlClient;
+using cc_attendance.att_cls_trnxn;
+using System.Text.RegularExpressions;
 using NIC_Infor;
 
 namespace cc_attendance.att_frm_master
@@ -27,6 +29,8 @@ namespace cc_attendance.att_frm_master
         DataSet _dsEmp = new DataSet();
         DataSet _dsImage = new DataSet();
         ReportDocument _rptDoc = new ReportDocument();
+        Cls_Salary s;
+        bool allow_sal_edit = false;
         //DataSet DsImages;
 
         #region Assign Dataset path and Report Path
@@ -37,12 +41,16 @@ namespace cc_attendance.att_frm_master
         private string mstr_gender = "";
         public DBTransaction bltinTrnxn { get { return m_bltin; } set { m_bltin = value; } }
 
+        private string currentAuthType;
+
         public FrmMast_01Employee():base(LogIn.HR_Connection)
         {
             InitializeComponent();
             base.lst_masterlist.Hide();
             SetformObject();
             Trnxn = new DBTransaction(LogIn.HR_Connection);
+            s = new Cls_Salary();
+            allow_sal_edit = s.allow_sal_edit();
             init();
         }
        
@@ -70,13 +78,20 @@ namespace cc_attendance.att_frm_master
             obj_ref = new cls_employee();
         }
 
+        protected override void EnabletoCreateNew()
+        {
+            base.EnabletoCreateNew();
+            ClearForm();
+            UnlockFields(true);
+        }
+
         protected override void EnableToEdit()
         {
             base.EnableToEdit();
-            UnlockFields(true);
-            txt_empid.Enabled = false;                    
+            txt_empid.Enabled = false;
+            UnlockFields(true);      
         }
-        
+
         protected override void UnlockFields(bool unLock)
         {
             base.UnlockFields(unLock);
@@ -85,7 +100,7 @@ namespace cc_attendance.att_frm_master
             txt_address2.Enabled = unLock;
             txt_address3.Enabled = unLock;
             txt_address4.Enabled = unLock;
-            txt_cursal.Enabled = unLock && LogIn.mssuser_thisUser.AuthType=="ADM";
+            txt_cursal.Enabled = unLock && allow_sal_edit;
             txt_email.Enabled = unLock;            
             txt_empname.Enabled = unLock;
             txt_epfno.Enabled = unLock;
@@ -116,13 +131,6 @@ namespace cc_attendance.att_frm_master
             dt_birth.Enabled = unLock;
         }
        
-        protected override void EnabletoCreateNew()
-        {
-            base.EnabletoCreateNew();
-            ClearForm();
-            UnlockFields(true);
-        }
-
         protected override void ClearForm()
         {
             base.ClearForm();
@@ -169,7 +177,7 @@ namespace cc_attendance.att_frm_master
             txt_acc_code.Clear();
             txt_bank_code.Clear();
             txt_branchName.Clear();
-            dt_birth.Value = DateTime.Parse("1999/1/1");
+            dt_birth.Value = DateTime.Parse(DateTime.Now.ToShortDateString());
         }
        
         protected override string GetListsqlstmt()
@@ -816,33 +824,71 @@ namespace cc_attendance.att_frm_master
 
         private void txt_nicno_TextChanged(object sender, EventArgs e)
         {
-            try
-            {
-                //if (txt_nicno.Text.Length == 10)
-                //{
-                //    String[] rs = NIC.Check_NIC(txt_nicno.Text);
-                //    DateTime birth = DateTime.Parse(rs[0]);
-                //    dt_birth.Value = birth;
+            #region Old
+            //try
+            //{
+            //    if (txt_nicno.Text.Length == 10)
+            //    {
+            //        String[] rs = NIC.Check_NIC(txt_nicno.Text);
+            //        DateTime birth = DateTime.Parse(rs[0]);
+            //        dt_birth.Value = birth;
 
-                //    if (rs[1].ToString() == "Male")
-                //    {
-                //        rdo_male.Checked = true;
-                //    }
-                //    else
-                //    {
-                //        rdo_female.Checked = true;
-                //    }
-                //}
-                //else
-                //{
-                //    DateTime birth =DateTime.Parse( "1/1/1999");
-                //    rdo_male.Checked = false;
-                //    rdo_female.Checked = false;
-                //    dt_birth.Value = birth;
-                //}
-            }
-            catch (Exception)
+            //        if (rs[1].ToString() == "Male")
+            //        {
+            //            rdo_male.Checked = true;
+            //        }
+            //        else
+            //        {
+            //            rdo_female.Checked = true;
+            //        }
+            //    }
+            //    else
+            //    {
+            //        DateTime birth = DateTime.Parse("1/1/1999");
+            //        rdo_male.Checked = false;
+            //        rdo_female.Checked = false;
+            //        dt_birth.Value = birth;
+            //    }
+            //}
+            //catch (Exception)
+            //{
+            //}
+            #endregion
+            
+            if (txt_nicno.Text.Length == 10 && Char.IsLetter(txt_nicno.Text[9]))
             {
+                string[] nicInfo = NIC_Infor.NIC_Infor.Check_NIC_10(txt_nicno.Text);
+                if (nicInfo != null)
+                {
+                    dt_birth.Value = DateTime.Parse(nicInfo[0].ToString());
+                    if (nicInfo[1].ToString().Equals("Male"))
+                        rdo_male.Checked = true;
+                    else
+                        rdo_female.Checked = true;
+                }
+                else
+                    MessageBox.Show("Invalid NIC number.", "NIC Number", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+
+            else if (txt_nicno.Text.Length == 12 && Char.IsLetter(txt_nicno.Text[11]))
+            {
+                string[] nicInfo = NIC_Infor.NIC_Infor.Check_NIC_12(txt_nicno.Text);
+                if (nicInfo != null)
+                {
+                    dt_birth.Value = DateTime.Parse(nicInfo[0].ToString());
+                    if (nicInfo[1].ToString().Equals("Male"))
+                        rdo_male.Checked = true;
+                    else
+                        rdo_female.Checked = true;
+                }
+                else
+                    MessageBox.Show("Invalid NIC number.", "NIC Number", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+
+            else
+            {
+                dt_birth.Value = DateTime.Now;
+                rdo_female.Checked = false; rdo_male.Checked = false;
             }
         }
     
