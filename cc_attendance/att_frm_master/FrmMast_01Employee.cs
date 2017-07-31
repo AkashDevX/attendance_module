@@ -43,7 +43,8 @@ namespace cc_attendance.att_frm_master
 
         private string currentAuthType;
 
-        public FrmMast_01Employee():base(LogIn.HR_Connection)
+        public FrmMast_01Employee()
+            : base(LogIn.HR_Connection)
         {
             InitializeComponent();
             base.lst_masterlist.Hide();
@@ -53,15 +54,15 @@ namespace cc_attendance.att_frm_master
             allow_sal_edit = s.allow_sal_edit();
             init();
         }
-       
-        #region private variables 
-        cls_employee obj_frm=null, obj_ref=null;
+
+        #region private variables
+        cls_employee obj_frm = null, obj_ref = null;
         DBTransaction Trnxn;
-      
+
         #endregion
 
         #region protected virtual/override methods
-        
+
         protected override void init()
         {
             Loadcombo();
@@ -89,19 +90,19 @@ namespace cc_attendance.att_frm_master
         {
             base.EnableToEdit();
             txt_empid.Enabled = false;
-            UnlockFields(true);      
+            UnlockFields(true);
         }
 
         protected override void UnlockFields(bool unLock)
         {
             base.UnlockFields(unLock);
-            txt_empid.Enabled = unLock; 
+            txt_empid.Enabled = unLock;
             txt_address1.Enabled = unLock;
             txt_address2.Enabled = unLock;
             txt_address3.Enabled = unLock;
             txt_address4.Enabled = unLock;
             txt_cursal.Enabled = unLock && allow_sal_edit;
-            txt_email.Enabled = unLock;            
+            txt_email.Enabled = unLock;
             txt_empname.Enabled = unLock;
             txt_epfno.Enabled = unLock;
             txt_nicno.Enabled = unLock;
@@ -130,7 +131,7 @@ namespace cc_attendance.att_frm_master
             cmb_pymtmode.Enabled = unLock;
             dt_birth.Enabled = unLock;
         }
-       
+
         protected override void ClearForm()
         {
             base.ClearForm();
@@ -148,15 +149,15 @@ namespace cc_attendance.att_frm_master
 
             txt_address1.Clear();
             txt_address2.Clear();
-            txt_address3.Clear();  
-            txt_address4.Clear();  
-            txt_cursal.Clear();  
-            txt_dailyrate.Clear();  
-            txt_email.Clear();  
-            txt_empid.Clear();  
-            txt_empname.Clear();  
-            txt_epfno.Clear();  
-            txt_nicno.Clear();  
+            txt_address3.Clear();
+            txt_address4.Clear();
+            txt_cursal.Clear();
+            txt_dailyrate.Clear();
+            txt_email.Clear();
+            txt_empid.Clear();
+            txt_empname.Clear();
+            txt_epfno.Clear();
+            txt_nicno.Clear();
             txt_telno.Clear();
             txtSrchCode.Clear();
             txtSrchDesc.Clear();
@@ -179,23 +180,23 @@ namespace cc_attendance.att_frm_master
             txt_branchName.Clear();
             dt_birth.Value = DateTime.Parse(DateTime.Now.ToShortDateString());
         }
-       
+
         protected override string GetListsqlstmt()
         {
             string sqlstmt = "SELECT emp_id AS Code, emp_name AS Description "
                                 + "FROM m01_00employee ORDER BY active DESC, emp_id";
             return sqlstmt;
         }
-        
+
         protected override string SearchString()
         {
             string sqlstmt = "SELECT emp_id AS Code, emp_name AS Description "
-                + "FROM m01_00employee WHERE emp_id LIKE '%"+this.txtSrchCode.Text+"%' AND "
+                + "FROM m01_00employee WHERE emp_id LIKE '%" + this.txtSrchCode.Text + "%' AND "
                 + "emp_name LIKE '%" + this.txtSrchDesc.Text + "%' ORDER BY emp_id";
             return sqlstmt;
         }
-        
-        
+
+
         protected virtual void Passvariables()
         {
             if (chk_active.Checked)
@@ -211,8 +212,8 @@ namespace cc_attendance.att_frm_master
             { obj_frm._Category = ((Cls_JobCategory)cmb_category.SelectedItem)._Code.Trim(); }
             obj_frm._Code = txt_empid.Text.Trim();
             obj_frm._Company = txt_empname.Text.Trim();
-            obj_frm._CurrentSalary = decimal.Parse("0"+txt_cursal.Text);
-            obj_frm._DailyRate = decimal.Parse("0"+txt_dailyrate.Text);
+            obj_frm._CurrentSalary = decimal.Parse("0" + txt_cursal.Text);
+            obj_frm._DailyRate = decimal.Parse("0" + txt_dailyrate.Text);
             obj_frm._DateRecruited = dtp_daterecruited.Value;
             if (cmb_department.SelectedIndex != -1)
             { obj_frm._Department = ((Cls_Department)cmb_department.SelectedItem)._Code.Trim(); }
@@ -237,29 +238,33 @@ namespace cc_attendance.att_frm_master
             if (txt_obetf8.Text.Trim().Length == 0)
             {
                 obj_frm._ObEpf8 = "0";
-            }else{
+            }
+            else
+            {
                 obj_frm._ObEpf8 = txt_obetf8.Text;
             }
-            
-              if (txt_obetf8.Text.Trim().Length == 0)
+
+            if (txt_obetf8.Text.Trim().Length == 0)
             {
                 obj_frm._ObEtf = "0";
-            }else{
-                 obj_frm._ObEtf = txt_obetp.Text;
+            }
+            else
+            {
+                obj_frm._ObEtf = txt_obetp.Text;
             }
             #endregion
-           
+
             obj_frm._NicNo = txt_nicno.Text;
             try
             {
-                obj_frm._TelephoneNo = int.Parse("0"+txt_telno.Text);
+                obj_frm._TelephoneNo = int.Parse("0" + txt_telno.Text);
             }
             catch (Exception ex)
             {
 
                 MessageBox.Show(ex.Message);
             }
-            
+
             obj_frm._Gender = mstr_gender;
             // add on 18-03-2011
             obj_frm._iamegPath = txtFilepath.Text.ToString();
@@ -304,10 +309,10 @@ namespace cc_attendance.att_frm_master
             obj_frm._DateOfBirth = DateTime.Parse(dt_birth.Value.ToString("yyyy/MM/dd"));
 
         }
-       
+
         protected virtual bool IsBlank()
         {
-            return 
+            return
              txt_address1.Text.Trim().Length == 0 &&
              txt_address2.Text.Trim().Length == 0 &&
              txt_address3.Text.Trim().Length == 0 &&
@@ -326,7 +331,7 @@ namespace cc_attendance.att_frm_master
              txt_telno.Text.Trim().Length == 0 &&
              txt_obetf8.Text.Trim().Length == 0 &&
              txt_obepf12.Text.Trim().Length == 0 &&
-             txt_obetp.Text.Trim().Length == 0  &&
+             txt_obetp.Text.Trim().Length == 0 &&
             cmb_pymtmode.SelectedText.Trim().Length == 0;
         }
 
@@ -335,8 +340,8 @@ namespace cc_attendance.att_frm_master
             bool equal = false;
             if (!IsBlank())
             {
-               Passvariables();
-               equal= !obj_frm.Equals(obj_ref);
+                Passvariables();
+                equal = !obj_frm.Equals(obj_ref);
             }
             return equal;
         }
@@ -364,16 +369,16 @@ namespace cc_attendance.att_frm_master
                         + "current_salary=" + obj_frm._CurrentSalary + ", daily_rate=" + obj_frm._DailyRate + ","
                         + "active='" + obj_frm._Active + "', telephone=" + obj_frm._TelephoneNo
                         + ", email='" + obj_frm._Email + "' ,default_shift='" + obj_frm._DefaultShift + "' "
-                        + ", gender='"+obj_frm._Gender +"'"
+                        + ", gender='" + obj_frm._Gender + "'"
                         + ", imagePath='" + obj_frm._iamegPath + "',prmState='" + obj_frm.EmpState + "', obEPF8P ='"
                         + obj_frm._ObEpf8 + "', obEPF12P ='" + obj_frm._ObEpf12 + "', obETF ='" + obj_frm._ObEtf + "', acc_code = '"
                         + obj_frm._Acc_Code + "', bank_code ='" + obj_frm._Bank_Code + "', branch_name ='" + obj_frm._Branch_Name + "', pymt_mode ='" + obj_frm._PaymentMode + "' "
-                        + "WHERE emp_id='" + obj_frm._Code+"'";
+                        + "WHERE emp_id='" + obj_frm._Code + "'";
                     Console.WriteLine(sql);
                     obj_frm.Update(sql, Trnxn);
                 }
 
-              
+
                 ExecuteTrnxn("TRTSS", "TRSU");
 
                 #region Save Image Modification.(update image field for empId)
@@ -382,11 +387,11 @@ namespace cc_attendance.att_frm_master
 
             }
             else
-            { 
-                cls_Error.ErrorMrssageBox(obj_frm._Errorcode,"Error",MessageBoxButtons.OK,MessageBoxIcon.Error, LogIn.HR_Connection,obj_frm._ErrorString); 
+            {
+                cls_Error.ErrorMrssageBox(obj_frm._Errorcode, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error, LogIn.HR_Connection, obj_frm._ErrorString);
             }
-       }
-     
+        }
+
         protected override void FillData()
         {
             #region Originals
@@ -395,12 +400,12 @@ namespace cc_attendance.att_frm_master
             {
                 this.obj_frm = cls_employee.Get_EmployeeByID(((MasterList)lst_masterlist.SelectedItem).ListCode);
                 this.obj_ref = cls_employee.Get_EmployeeByID(((MasterList)lst_masterlist.SelectedItem).ListCode);
-                
+
                 chk_active.Checked = obj_frm._Active == '1' ? true : false;
-                txt_address1.Text=obj_frm._Address1;
+                txt_address1.Text = obj_frm._Address1;
                 txt_address2.Text = obj_frm._Address2;
-                txt_address3.Text= obj_frm._Address3;
-                txt_address4.Text=obj_frm._Address4 ;
+                txt_address3.Text = obj_frm._Address3;
+                txt_address4.Text = obj_frm._Address4;
                 foreach (Cls_JobCategory j in cmb_category.Items)
                 {
                     if (j._Code == obj_frm._Category)
@@ -409,22 +414,22 @@ namespace cc_attendance.att_frm_master
                         cmb_category.SelectedValue = obj_frm._Category;
                     }
                 }
-                txt_empid.Text=obj_frm._Code;
-                txt_empname.Text=obj_frm._Company;
-                txt_cursal.Text=obj_frm._CurrentSalary.ToString();
-                txt_dailyrate.Text=obj_frm._DailyRate.ToString() ;
+                txt_empid.Text = obj_frm._Code;
+                txt_empname.Text = obj_frm._Company;
+                txt_cursal.Text = obj_frm._CurrentSalary.ToString();
+                txt_dailyrate.Text = obj_frm._DailyRate.ToString();
                 dtp_daterecruited.Text = obj_frm._DateRecruited.ToString();
                 txtFilepath.Text = obj_frm._iamegPath.ToString();
 
                 foreach (Cls_Department d in cmb_department.Items)
                 {
-                    if(d._Code==obj_frm._Department)
+                    if (d._Code == obj_frm._Department)
                     {
-                    cmb_department.SelectedText = d._Description;
-                    cmb_department.SelectedValue = obj_frm._Department;
+                        cmb_department.SelectedText = d._Description;
+                        cmb_department.SelectedValue = obj_frm._Department;
                     }
                 }
-                txt_empname.Text=obj_frm._Description  ;
+                txt_empname.Text = obj_frm._Description;
                 foreach (Cls_Designation de in cmb_designation.Items)
                 {
                     if (de._Code == obj_frm._Designation)
@@ -441,10 +446,10 @@ namespace cc_attendance.att_frm_master
                         cmb_default_shift.SelectedValue = obj_frm._DefaultShift;
                     }
                 }
-                txt_email.Text=obj_frm._Email  ;
-                txt_epfno.Text=obj_frm._EpfNo  ;
-                txt_nicno.Text=obj_frm._NicNo  ;
-                txt_telno.Text=obj_frm._TelephoneNo.ToString() ;
+                txt_email.Text = obj_frm._Email;
+                txt_epfno.Text = obj_frm._EpfNo;
+                txt_nicno.Text = obj_frm._NicNo;
+                txt_telno.Text = obj_frm._TelephoneNo.ToString();
                 btnDelete.Enabled = !obj_frm.Has_Trnxn();
                 rdo_female.Checked = obj_frm._Gender == "F";
                 rdo_male.Checked = obj_frm._Gender == "M";
@@ -469,7 +474,7 @@ namespace cc_attendance.att_frm_master
 
             #endregion
 
-            #region Modified on 2011-02-21 - for bersion 4.1
+                #region Modified on 2011-02-21 - for bersion 4.1
 
                 #region set image from path/folder
                 /*
@@ -487,19 +492,19 @@ namespace cc_attendance.att_frm_master
                 #region read Image from DataBase
                 if (obj_frm._EmpImage != null)
                 {
-                  pictureBox1.Image = Image.FromStream(obj_frm._EmpImage);
+                    pictureBox1.Image = Image.FromStream(obj_frm._EmpImage);
                 }
                 #endregion
 
-            #endregion
+                #endregion
 
                 dt_birth.Value = obj_frm._DateOfBirth;
 
             }
         }
-        
+
         #region  new Method added on 2011-02-25 image read,store n convert them to byte array and retiriew image
-      
+
         byte[] ReadImageToBytes(string sPath)
         {
             byte[] _imgData = null;
@@ -524,7 +529,7 @@ namespace cc_attendance.att_frm_master
                     SqlConnection con = new SqlConnection(LogIn.Suite_Connection.MyConnection.ConnectionString);
                     string query = " UPDATE m01_00employee SET empImage=@imageEmp WHERE emp_id=@empId";
                     SqlCommand cmd = new SqlCommand(query, con);
-                    cmd.Parameters.Add(new SqlParameter("@empId",obj_frm._Code));
+                    cmd.Parameters.Add(new SqlParameter("@empId", obj_frm._Code));
                     cmd.Parameters.Add(new SqlParameter("@imageEmp", _img));
                     con.Open();
                     cmd.ExecuteNonQuery();
@@ -557,8 +562,8 @@ namespace cc_attendance.att_frm_master
             br.Close();
             DataSet _dd = new DataSet();
             _dd.Tables.Add(dt);
-           _dd.WriteXml(_dsPath + "dsg.xsd");
-           _rptDoc.Load(_rptPath + "CrystalReport1.rpt");
+            _dd.WriteXml(_dsPath + "dsg.xsd");
+            _rptDoc.Load(_rptPath + "CrystalReport1.rpt");
             _rptDoc.Database.Tables[0].SetDataSource(dt);
             DirLocation.ViewREPORT(_rptDoc, "Employee Details");
 
@@ -566,7 +571,7 @@ namespace cc_attendance.att_frm_master
 
             #endregion
         }
-    
+
         #endregion
 
         protected override void Delete()
@@ -577,7 +582,7 @@ namespace cc_attendance.att_frm_master
             ExecuteTrnxn("TRTDS", "TRDU");
         }
 
-        private bool createDataSet(string _path,string _DataSetname)
+        private bool createDataSet(string _path, string _DataSetname)
         {
             bool _dataSetExt = false;
             string _dsName = _path + _DataSetname;
@@ -587,7 +592,7 @@ namespace cc_attendance.att_frm_master
             }
             return _dataSetExt;
         }
-      
+
         private bool findReportPath(string _path, string _rptName)
         {
             bool _reportExist = false;
@@ -599,12 +604,12 @@ namespace cc_attendance.att_frm_master
             return _reportExist;
         }
 
-           
-    #endregion
-       
+
+        #endregion
+
         #region Private Methods
-      
-        private void ExecuteTrnxn(string Sucess,string Failuer)
+
+        private void ExecuteTrnxn(string Sucess, string Failuer)
         {
             bool sucess = false;
             sucess = this.Trnxn.executeTrnxn();
@@ -615,12 +620,12 @@ namespace cc_attendance.att_frm_master
                 this.Saved = true;
                 this.ClearForm();
             }
-            else 
-            { 
-                cls_Error.ErrorMrssageBox(Failuer, "Execution Failed", MessageBoxButtons.OK, MessageBoxIcon.Warning, LogIn.HR_Connection,Trnxn.TrnxnError);
+            else
+            {
+                cls_Error.ErrorMrssageBox(Failuer, "Execution Failed", MessageBoxButtons.OK, MessageBoxIcon.Warning, LogIn.HR_Connection, Trnxn.TrnxnError);
             }
         }
-       
+
         void Loadcombo()
         {
             cmb_category.Items.Clear();
@@ -641,19 +646,19 @@ namespace cc_attendance.att_frm_master
             cmb_default_shift.ValueMember = "_Code";
             this.dtp_daterecruited.Value = DateTime.Today;
         }
-      
+
         #endregion
 
         void txt_cursal_KeyPress(object sender, System.Windows.Forms.KeyPressEventArgs e)
         {
-            if(e.KeyChar.ToString()!="."){cls_Events.AllowNumbers(e);}
+            if (e.KeyChar.ToString() != ".") { cls_Events.AllowNumbers(e); }
         }
 
         void txt_telno_KeyPress(object sender, System.Windows.Forms.KeyPressEventArgs e)
         {
             if (e.KeyChar.ToString() != ".") { cls_Events.AllowNumbers(e); }
         }
-       
+
         void txt_dailyrate_KeyPress(object sender, System.Windows.Forms.KeyPressEventArgs e)
         {
             if (e.KeyChar.ToString() != ".") { cls_Events.AllowNumbers(e); }
@@ -662,8 +667,8 @@ namespace cc_attendance.att_frm_master
         private void txt_cursal_TextChanged(object sender, EventArgs e)
         {
             decimal bgtalw = decimal.Parse(LogIn.Suite_Connection.GetSingleRow("EXEC sp_bgtalw")["std_amount"].ToString());
-            int dlyfct =  int.Parse("0"+att_utility.Cls_attn_utility_methods.get_setting_value("DLYFCTR", LogIn.HR_Connection));
-            txt_dailyrate.Text = decimal.Round((decimal.Parse("0" + txt_cursal.Text) + bgtalw)/ dlyfct, 2).ToString();
+            int dlyfct = int.Parse("0" + att_utility.Cls_attn_utility_methods.get_setting_value("DLYFCTR", LogIn.HR_Connection));
+            txt_dailyrate.Text = decimal.Round((decimal.Parse("0" + txt_cursal.Text) + bgtalw) / dlyfct, 2).ToString();
         }
 
         private void txt_empid_KeyPress(object sender, KeyPressEventArgs e)
@@ -675,7 +680,7 @@ namespace cc_attendance.att_frm_master
         {
             if (txt_empid.Text.Trim().Length != 0 && FormMode == "NEW")
             {
-               txt_empid.Text= txt_empid.Text.Trim().PadLeft(12,'0');
+                txt_empid.Text = txt_empid.Text.Trim().PadLeft(12, '0');
             }
         }
 
@@ -688,7 +693,7 @@ namespace cc_attendance.att_frm_master
         {
             if (rdo_female.Checked) { mstr_gender = "F"; init_others(sender); }
         }
-        
+
         private void init_others(object sender)
         {
             rdo_female.Checked = rdo_female == (RadioButton)sender;
@@ -696,7 +701,7 @@ namespace cc_attendance.att_frm_master
         }
 
         #region 2011-02-15 - code added for picture uploading employee picture
-               
+
         private void btnBrowse_Click(object sender, EventArgs e)
         {
             OpenFileDialog _opg = new OpenFileDialog();
@@ -710,15 +715,15 @@ namespace cc_attendance.att_frm_master
             else
             {
                 MessageBox.Show("Click Browse Button for Select Image");
-            }                        
+            }
         }
 
         #endregion
 
-        
+
 
         protected override void Print(object sender, EventArgs e)
-        {            
+        {
             base.Print(sender, e);
 
             #region Image
@@ -730,14 +735,14 @@ namespace cc_attendance.att_frm_master
             BinaryReader br;
             //string str = Convert.ToString(DateTime.Now.ToFileTime());
 
-            if (pictureBox1.Image !=null)
+            if (pictureBox1.Image != null)
             {
                 MemoryStream mstr = new MemoryStream();
                 pictureBox1.Image.Save(mstr, pictureBox1.Image.RawFormat);
                 byte[] imgbyte = mstr.ToArray();
                 drow[0] = imgbyte;
                 dt.Rows.Add(drow);
-                
+
                 DataSet _dd = new DataSet();
                 _dd.Tables.Add(dt);
                 _dd.WriteXml(_dsPath + "dsg.xsd");
@@ -757,8 +762,8 @@ namespace cc_attendance.att_frm_master
             //    _dd.Tables.Add(dt);
             //    _dd.WriteXml(_dsPath + "dsg.xsd");
             //}
-            
-            #endregion      
+
+            #endregion
 
             #region View Report Allowances
 
@@ -767,10 +772,10 @@ namespace cc_attendance.att_frm_master
                           "alwEmp.endby from m04_01allowance_emp alwEmp " +
                           "inner join m01_00employee emp on emp.emp_id=alwEmp.emp_id " +
                           "inner join s00_00stdallowances std on std.allownace_code=alwEmp.allownace_code " +
-                          "Where alwEmp.emp_id='" + ((MasterList)lst_masterlist.SelectedItem).ListCode + "'"+
+                          "Where alwEmp.emp_id='" + ((MasterList)lst_masterlist.SelectedItem).ListCode + "'" +
                           " AND std.isStdAlwn='1'";
 
-            _dsAllownc = LogIn.HR_Connection.GetDataSet(_sql); 
+            _dsAllownc = LogIn.HR_Connection.GetDataSet(_sql);
 
             #endregion
 
@@ -790,18 +795,18 @@ namespace cc_attendance.att_frm_master
             if (findReportPath(_rptPath, "rpt_employee.rpt"))
             {
                 _rptDoc.Load(_rptPath + "rpt_employee.rpt");
-                
+
                 _rptDoc.Database.Tables[0].SetDataSource(_dsEmp);
                 _rptDoc.Subreports[1].SetDataSource(_dsAllownc);
                 _rptDoc.Subreports[0].SetDataSource(dt);
-                DirLocation.ViewREPORT(_rptDoc,"Employee Details");
+                DirLocation.ViewREPORT(_rptDoc, "Employee Details");
             }
             else
             {
                 MessageBox.Show("rpt_employee.rpt " + " Report Does Not Exist");
-            }          
+            }
 
-            #endregion    
+            #endregion
 
         }
 
@@ -854,7 +859,7 @@ namespace cc_attendance.att_frm_master
             //{
             //}
             #endregion
-            
+
             if (txt_nicno.Text.Length == 10 && Char.IsLetter(txt_nicno.Text[9]))
             {
                 string[] nicInfo = NIC_Infor.NIC_Infor.Check_NIC_10(txt_nicno.Text);
@@ -891,6 +896,6 @@ namespace cc_attendance.att_frm_master
                 rdo_female.Checked = false; rdo_male.Checked = false;
             }
         }
-    
+
     }
 }

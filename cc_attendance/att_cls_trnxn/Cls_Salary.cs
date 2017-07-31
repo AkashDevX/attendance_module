@@ -10,20 +10,10 @@ namespace cc_attendance.att_cls_trnxn
 {
     class Cls_Salary
     {
-       
-        //public bool Allowed_to_modify
-        //{
-        //    get { return allowed_to_modify; }
-        //    set { allowed_to_modify = value; }
-        //}
-
         public bool allow_sal_edit()
         {
-            bool allowed_to_modify=false;
-            //string cur_user = LogIn.mssuser_thisUser.AuthType;
-            //string sql = "SELECT set_name FROM ss_settings WHERE set_id='SLRY_EDIT'";
-            //DataRow drw = LogIn.HR_Connection.GetSingleRow(sql);
-            string auth = Cls_attn_utility_methods.get_setting_value("SLRY_EDIT",LogIn.HR_Connection);
+            bool allowed_to_modify = false;
+            string auth = Cls_attn_utility_methods.get_setting_value("SLRY_EDIT", LogIn.HR_Connection);
 
             if (auth == null)
             {
@@ -32,7 +22,7 @@ namespace cc_attendance.att_cls_trnxn
             else
             {
                 string[] auth_users = auth.Split('|');
-                if (auth_users.Length == 0 || auth_users[0]=="")
+                if (auth_users.Length == 0 || auth_users[0] == "")
                 {
                     allowed_to_modify = true;
                 }
@@ -40,6 +30,7 @@ namespace cc_attendance.att_cls_trnxn
                 {
                     foreach (string i in auth_users)
                     {
+                        Console.WriteLine(i);
                         if (LogIn.mssuser_thisUser.AuthType == i)
                         {
                             allowed_to_modify = true;
@@ -49,8 +40,8 @@ namespace cc_attendance.att_cls_trnxn
                     }
                 }
             }
-            //Console.WriteLine(auth);
-          
+            Console.WriteLine(auth);
+
             return allowed_to_modify;
         }
     }
