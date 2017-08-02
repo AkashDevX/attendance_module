@@ -132,7 +132,6 @@
       <HintPath>..\..\TextLog_Extractor_v03_dev\TextLog_Extractor\bin\Debug\LogData_Extractor.dll</HintPath>
     </Reference>
     <Reference Include="Microsoft.VisualBasic" />
-    <Reference Include="NIC_Infor, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL" />
     <Reference Include="Settings, Version=1.0.3586.27909, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
       <HintPath>.\Settings.dll</HintPath>
@@ -186,6 +185,8 @@
     <Compile Include="att_cls_master\Cls_settings.cs" />
     <Compile Include="att_cls_master\Cls_Shift.cs" />
     <Compile Include="att_cls_master\Cls_std_recipient.cs" />
+    <Compile Include="att_cls_master\NIC_Infor.cs" />
+    <Compile Include="att_cls_trnxn\Cls_Salary.cs" />
     <Compile Include="att_cls_trnxn\Cls_TempRoster.cs" />
     <Compile Include="att_cls_master\Cls_TxtDwonSett.cs" />
     <Compile Include="att_cls_master\Cls_WorkRule.cs" />

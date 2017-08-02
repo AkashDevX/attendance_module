@@ -19,13 +19,13 @@ using CrystalDecisions.CrystalReports.Engine;
 using System.Data.SqlClient;
 using cc_attendance.att_cls_trnxn;
 using System.Text.RegularExpressions;
-using NIC_Infor;
+
 
 namespace cc_attendance.att_frm_master
 {
     public partial class FrmMast_01Employee : SSLib.Forms.FormDBMasterV02
     {
-        NIC_Infor.NIC_Infor NIC = new NIC_Infor.NIC_Infor();
+        NIC_Infor NIC = new NIC_Infor();
         private DBTransaction m_bltin;
         DataSet _dsEmp = new DataSet();
         DataSet _dsImage = new DataSet();
