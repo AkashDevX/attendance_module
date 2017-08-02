@@ -25,12 +25,14 @@ namespace cc_attendance.att_frm_master
 {
     public partial class FrmMast_01Employee : SSLib.Forms.FormDBMasterV02
     {
+        NIC_Infor.NIC_Infor NIC = new NIC_Infor.NIC_Infor();
         private DBTransaction m_bltin;
         DataSet _dsEmp = new DataSet();
         DataSet _dsImage = new DataSet();
         ReportDocument _rptDoc = new ReportDocument();
         Cls_Salary s;
         bool allow_sal_edit = false;
+
         //DataSet DsImages;
 
         #region Assign Dataset path and Report Path
@@ -862,7 +864,7 @@ namespace cc_attendance.att_frm_master
 
             if (txt_nicno.Text.Length == 10 && Char.IsLetter(txt_nicno.Text[9]))
             {
-                string[] nicInfo = NIC_Infor.NIC_Infor.Check_NIC_10(txt_nicno.Text);
+                string[] nicInfo = NIC.Check_NIC_10(txt_nicno.Text);
                 if (nicInfo != null)
                 {
                     dt_birth.Value = DateTime.Parse(nicInfo[0].ToString());
@@ -877,7 +879,7 @@ namespace cc_attendance.att_frm_master
 
             else if (txt_nicno.Text.Length == 12 && Char.IsLetter(txt_nicno.Text[11]))
             {
-                string[] nicInfo = NIC_Infor.NIC_Infor.Check_NIC_12(txt_nicno.Text);
+                string[] nicInfo = NIC.Check_NIC_12(txt_nicno.Text);
                 if (nicInfo != null)
                 {
                     dt_birth.Value = DateTime.Parse(nicInfo[0].ToString());
@@ -896,6 +898,5 @@ namespace cc_attendance.att_frm_master
                 rdo_female.Checked = false; rdo_male.Checked = false;
             }
         }
-
     }
 }
