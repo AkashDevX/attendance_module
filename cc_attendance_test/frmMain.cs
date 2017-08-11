@@ -19,6 +19,7 @@ using H5H6DOWNLOAD;
 using VBNETDLLSample;
 using DB_Initializer;
 using AttLogs;
+using ZDC2911;
 namespace cc_attendance_test
 {
 	/// <summary>
@@ -92,6 +93,7 @@ namespace cc_attendance_test
         private ToolStripMenuItem easyRosterSetToolStrip;
         private ToolStripMenuItem bL2012ToolStripMenuItem;
         private ToolStripMenuItem bioMetricDeviceManagerToolStripMenuItem;
+        private ToolStripMenuItem AC121;
         private ToolStripMenuItem toolStripMenuItem5;
             
 		public frmMain()
@@ -205,6 +207,7 @@ namespace cc_attendance_test
             this.updateMultiToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.processAttendanceMulticlocksToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.helpProvider1 = new System.Windows.Forms.HelpProvider();
+            this.AC121 = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -436,6 +439,7 @@ namespace cc_attendance_test
             this.readDataFromH5H6ToolStripMenuItem,
             this.readDataFromBL202ToolStripMenuItem,
             this.bL2012ToolStripMenuItem,
+            this.AC121,
             this.bioMetricDeviceManagerToolStripMenuItem});
             this.downloadToolStripMenuItem2.Name = "downloadToolStripMenuItem2";
             this.downloadToolStripMenuItem2.Size = new System.Drawing.Size(224, 22);
@@ -668,6 +672,13 @@ namespace cc_attendance_test
             // helpProvider1
             // 
             this.helpProvider1.HelpNamespace = "";
+            // 
+            // AC121
+            // 
+            this.AC121.Name = "AC121";
+            this.AC121.Size = new System.Drawing.Size(219, 22);
+            this.AC121.Text = "Read Data From AC121";
+            this.AC121.Click += new System.EventHandler(this.AC121_Click);
             // 
             // frmMain
             // 
@@ -1482,6 +1493,13 @@ namespace cc_attendance_test
             frm_acc.MdiParent = this;
             frm_acc.Show();
             //AttLogs.
+        }
+
+        private void AC121_Click(object sender, EventArgs e)
+        {
+            ZDC2911.frmDownloadAttendance_ZDC2911 frm_dnld = new frmDownloadAttendance_ZDC2911();
+            frm_dnld.MdiParent = this;
+            frm_dnld.Show();
         }
 
 

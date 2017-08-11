@@ -162,6 +162,10 @@
     <Reference Include="System.Xml">
       <Name>System.XML</Name>
     </Reference>
+    <Reference Include="ZDC2911, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\Attendance ver_7.3_live\cc_TA_download_clxn\ZDC2911\bin\Debug\ZDC2911.dll</HintPath>
+    </Reference>
   </ItemGroup>
   <ItemGroup>
     <Compile Include="att_cls_audit_trail\Cls_AuditAllowances.cs" />

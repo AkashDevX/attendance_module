@@ -43,7 +43,7 @@ namespace cc_attendance_test
             // progressControl1
             // 
             this.progressControl1.BackColor = System.Drawing.SystemColors.Window;
-            this.progressControl1.Location = new System.Drawing.Point(1, 267);
+            this.progressControl1.Location = new System.Drawing.Point(2, 284);
             this.progressControl1.Name = "progressControl1";
             this.progressControl1.Size = new System.Drawing.Size(593, 3);
             this.progressControl1.TabIndex = 0;
@@ -53,7 +53,7 @@ namespace cc_attendance_test
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackgroundImage = global::cc_attendance_test.Properties.Resources.prograss_cyber1;
+            this.BackgroundImage = global::cc_attendance_test.Properties.Resources.progress_cyber2017;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.ClientSize = new System.Drawing.Size(597, 374);
             this.Controls.Add(this.progressControl1);
