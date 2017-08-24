@@ -54,19 +54,22 @@ namespace cc_attendance.att_frm_master
             Trnxn = new DBTransaction(LogIn.HR_Connection);
             s = new Cls_Salary();
             allow_sal_edit = s.allow_sal_edit();
+            
+
             init();
         }
 
         #region private variables
         cls_employee obj_frm = null, obj_ref = null;
         DBTransaction Trnxn;
-
+        int empid_len = 0;
         #endregion
 
         #region protected virtual/override methods
 
         protected override void init()
         {
+            empid_len = Cls_settings.GetEmpIDDBLen();
             Loadcombo();
             base.init();
             UnlockFields(false);
@@ -84,6 +87,7 @@ namespace cc_attendance.att_frm_master
         protected override void EnabletoCreateNew()
         {
             base.EnabletoCreateNew();
+            empid_len = Cls_settings.GetEmpIDDBLen();
             ClearForm();
             UnlockFields(true);
         }
@@ -682,7 +686,7 @@ namespace cc_attendance.att_frm_master
         {
             if (txt_empid.Text.Trim().Length != 0 && FormMode == "NEW")
             {
-                txt_empid.Text = txt_empid.Text.Trim().PadLeft(12, '0');
+                txt_empid.Text = txt_empid.Text.Trim().PadLeft(empid_len, '0');
             }
         }
 

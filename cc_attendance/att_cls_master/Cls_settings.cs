@@ -101,6 +101,14 @@ namespace cc_attendance.att_cls_master
             string[] arrabnm = abnoms.Split(new char[] { ',' });
             return arrabnm;
         }
+        public static int GetEmpIDDBLen()
+        {
+            int empid_len = 10;
+            Cls_settings ss = Cls_settings.Get_Setting("EIDL");
+            if (ss._Setting_Value != "") { empid_len = int.Parse(ss._Setting_Value); }
+            return empid_len;
+        }
+
         #endregion
 }
     }
