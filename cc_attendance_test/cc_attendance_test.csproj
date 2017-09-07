@@ -127,10 +127,15 @@
       <Name>System.XML</Name>
     </Reference>
     <Reference Include="VBNETDLLSample, Version=0.0.0.0, Culture=neutral, processorArchitecture=x86" />
+    <Reference Include="ZDC2911, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\Attendance ver_7.3_live\cc_TA_download_clxn\ZDC2911\bin\Debug\ZDC2911.dll</HintPath>
+    </Reference>
   </ItemGroup>
   <ItemGroup>
     <Content Include="App.ico" />
     <Content Include="ico5.ico" />
+    <None Include="progress_cyber2017.png" />
     <None Include="Resources\prograss_cyber1.png" />
     <None Include="Resources\prograss_cyber.png" />
     <None Include="Resources\prograss_cyber2.png" />

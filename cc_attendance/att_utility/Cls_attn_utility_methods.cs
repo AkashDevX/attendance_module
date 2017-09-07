@@ -132,5 +132,16 @@ namespace cc_attendance.att_utility
             string mstr_last = pcon.GetSingleValue(sql);
             return int.Parse("0" + mstr_last);
         }
+        /*
+         * Some machines have empid as 10 and sonme with 12 chars. In such situations, the database will store with 12 chars
+         * But when downloaded data and the database is updated the 10 chars needs to be converted to 12 
+         * */
+        public static string convert_empid_format(string pemp_id)
+        {
+            string s_empid = pemp_id;
+            int emp_id_len = Cls_settings.GetEmpIDDBLen();
+            s_empid = pemp_id.Trim().PadLeft(emp_id_len, '0');
+            return s_empid;
+        }
     }
 }

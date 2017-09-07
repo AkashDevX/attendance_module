@@ -14,6 +14,7 @@ namespace cc_attendance.att_cls_trnxn
     public class Cls_att_download_data
     {
         private bool _withReadMark = true;
+        private int mint_eidlen = 10;
 
         public bool WithReadMark
         {
@@ -114,9 +115,14 @@ namespace cc_attendance.att_cls_trnxn
 
         public bool GetDataFromTextFile()
         {
-            bool getdata = false; 
+            bool getdata = false;
+            int emp_id_length = Cls_settings.GetEmpIDDBLen();
+            int next_pos = 0;
+         
+
             string emp_id = "", clock_time = "", clock_date = "",temp_clock_time1="",temp_clock_time2="";
             string text_path = this._Path_To_Download + this._Text_file_Name;
+            
             if (File.Exists(text_path))
             {
                 StreamReader st_rdr = new StreamReader(text_path);
@@ -124,18 +130,19 @@ namespace cc_attendance.att_cls_trnxn
                 {
                     if (mstr_current_line.Trim().Length > 0 && mstr_current_line.Trim().Length >=22)
                     {
-                        emp_id = mstr_current_line.Substring(0, 12);
-                        int tmp_yr = int.Parse("0" + mstr_current_line.Substring(12, 4));
-                        int tmp_mon = int.Parse("0" + mstr_current_line.Substring(16, 2));
-                        int tmp_day = int.Parse("0" + mstr_current_line.Substring(18, 2));
+                        //
+                        emp_id = mstr_current_line.Substring(0, emp_id_length);next_pos = emp_id_length;
+                        int tmp_yr = int.Parse("0" + mstr_current_line.Substring(next_pos, 4)); next_pos += 4; //16
+                        int tmp_mon = int.Parse("0" + mstr_current_line.Substring(next_pos, 2));next_pos += 2; //18
+                        int tmp_day = int.Parse("0" + mstr_current_line.Substring(next_pos, 2)); next_pos += 2; //20 
                
                      
                         DateTime dt_dnld_date = new DateTime(tmp_yr, tmp_mon, tmp_day);
                         //clock_date = mstr_current_line.Substring(10, 8);
                         clock_date = dt_dnld_date.ToShortDateString();
 
-                        temp_clock_time1 = mstr_current_line.Substring(20, 2);// hr
-                        temp_clock_time2 = mstr_current_line.Substring(22, 2);// min
+                        temp_clock_time1 = mstr_current_line.Substring(next_pos, 2); next_pos += 2;// hr
+                        temp_clock_time2 = mstr_current_line.Substring(next_pos, 2); next_pos += 2;// min
                         clock_time = temp_clock_time1 + ":" + temp_clock_time2;
 
                         int readMark = GetReadMark(mstr_current_line);

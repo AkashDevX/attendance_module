@@ -1617,3 +1617,6 @@ F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\obj\Debug\cc_attendan
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\obj\Debug\cc_attendance_test.csproj.GenerateResource.Cache
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\obj\Debug\cc_attendance_test.exe
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\obj\Debug\cc_attendance_test.pdb
+F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\bin\Debug\ZDC2911.dll
+F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\bin\Debug\Riss.Devices.dll
+F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\bin\Debug\ZDC2911.pdb

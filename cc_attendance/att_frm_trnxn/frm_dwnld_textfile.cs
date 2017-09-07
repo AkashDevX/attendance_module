@@ -511,6 +511,7 @@ namespace cc_attendance.att_frm_trnxn
         {  
             string rtn_val = "";
             string[] sp_empdata;
+            int mint_empidlen = Cls_settings.GetEmpIDDBLen();
             
             mstr_current_line = mstr_current_line.Trim();
             sp_empdata = mstr_current_line.Split(new char[] { '\t'});
@@ -526,11 +527,11 @@ namespace cc_attendance.att_frm_trnxn
 
                     if (date_pos == time_pos)
                     {//des
-                        rtn_val = string.Join("", new string[] { sp_empdata[id_pos].PadLeft(12, '0') + string.Join("", sp_empdata[date_pos].Split(str_split))});
+                        rtn_val = string.Join("", new string[] { sp_empdata[id_pos].PadLeft(mint_empidlen, '0') + string.Join("", sp_empdata[date_pos].Split(str_split)) });
                         Console.WriteLine(rtn_val);
                         return string.Join("", rtn_val.Split(split_chars));
                     }
-                    rtn_val = string.Join("", new string[] { sp_empdata[id_pos].PadLeft(12, '0') + string.Join("", sp_empdata[date_pos].Split(str_split)) + string.Join("", sp_empdata[time_pos].Split(str_split)) });
+                    rtn_val = string.Join("", new string[] { sp_empdata[id_pos].PadLeft(mint_empidlen, '0') + string.Join("", sp_empdata[date_pos].Split(str_split)) + string.Join("", sp_empdata[time_pos].Split(str_split)) });
                     Console.WriteLine(rtn_val);
                     return rtn_val;
                 }

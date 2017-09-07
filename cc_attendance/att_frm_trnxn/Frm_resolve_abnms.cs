@@ -739,8 +739,10 @@ namespace cc_attendance.att_frm_trnxn
                 {
                     #region     quick add employee
                     ds.Tables["tbl_abm"].Rows[mstr_current_row]["select"] = false;
+                    string temp_empid = ds.Tables["tbl_abm"].Rows[mstr_current_row]["emp_id"].ToString();
+                    temp_empid = Cls_attn_utility_methods.convert_empid_format(temp_empid);
                     // insert the record to the attendance db
-                    sql = "INSERT INTO m01_00employee (emp_id,emp_name,default_shift,dept_id,active,prmState) VALUES ('" + ds.Tables["tbl_abm"].Rows[mstr_current_row]["emp_id"].ToString() + "'"
+                    sql = "INSERT INTO m01_00employee (emp_id,emp_name,default_shift,dept_id,active,prmState) VALUES ('" + temp_empid + "'"
                         + ",'" + txt_emp_name.Text + "','" + ((Cls_Shift)cmb_wrkrule.SelectedItem)._Code + "','DEFDEP','1','0')";
                     c_rec._Dbtrnx.addSqlstmt(sql);
                     c_rec.setToDownload();

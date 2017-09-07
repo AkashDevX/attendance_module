@@ -170,7 +170,7 @@ namespace cc_attendance.att_frm_master
             this.panel1.Controls.Add(this.groupBox4);
             this.panel1.Controls.Add(this.groupBox5);
             this.panel1.Controls.Add(this.groupBox6);
-            this.panel1.Size = new System.Drawing.Size(819, 584);
+            this.panel1.Size = new System.Drawing.Size(819, 583);
             this.panel1.Controls.SetChildIndex(this.groupBox6, 0);
             this.panel1.Controls.SetChildIndex(this.btnCancel, 0);
             this.panel1.Controls.SetChildIndex(this.btnPrint, 0);
@@ -184,24 +184,24 @@ namespace cc_attendance.att_frm_master
             // 
             // btnExit
             // 
-            this.btnExit.Location = new System.Drawing.Point(726, 550);
+            this.btnExit.Location = new System.Drawing.Point(726, 549);
             this.btnExit.Size = new System.Drawing.Size(85, 24);
             // 
             // btnCancel
             // 
-            this.btnCancel.Location = new System.Drawing.Point(638, 550);
+            this.btnCancel.Location = new System.Drawing.Point(638, 549);
             this.btnCancel.Size = new System.Drawing.Size(78, 24);
             this.btnCancel.TabIndex = 19;
             // 
             // btnPrint
             // 
-            this.btnPrint.Location = new System.Drawing.Point(550, 550);
+            this.btnPrint.Location = new System.Drawing.Point(550, 549);
             this.btnPrint.Size = new System.Drawing.Size(78, 24);
             this.btnPrint.TabIndex = 18;
             // 
             // btnSave
             // 
-            this.btnSave.Location = new System.Drawing.Point(469, 550);
+            this.btnSave.Location = new System.Drawing.Point(469, 549);
             this.btnSave.Size = new System.Drawing.Size(71, 24);
             this.btnSave.TabIndex = 17;
             // 
