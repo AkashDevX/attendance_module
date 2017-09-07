@@ -56,7 +56,7 @@ namespace cc_attendance.att_cls_master
         private string mstr_brnch_name = "";
         private string pymt_mode = "";
         private DateTime dateOfBirth;
-
+        
 
         #region added on 18-02-2011
 
@@ -409,10 +409,10 @@ namespace cc_attendance.att_cls_master
                      valid = this._Description.Trim().Length != 0;
                      mstr_errorcode = "CNIRQ"; mstr_errorstring = "Please enter the Employee Name";
                     break;
-                //case 4:
-                //    valid = Cls_attn_utility_methods.IsValueUnique("m01_00employee", this._Code, "emp_id", this._Description, "emp_name");
-                 //   mstr_errorcode = "CNAEX"; mstr_errorstring = "An employee with this name already exists";
-                 //   break;
+                case 4:
+                    valid = Cls_attn_utility_methods.IsValueUnique("m01_00employee", this._Code, "emp_id", this._Description, "emp_name");
+                    mstr_errorcode = "CNAEX"; mstr_errorstring = "An employee with this name already exists";
+                    break;
                
                 case 5:
                     valid = this._Department.Trim().Length != 0;
@@ -1096,7 +1096,7 @@ namespace cc_attendance.att_cls_master
         {
             TrnxnName.addSqlstmt(sqlstmt);
         }
-
+        
         #endregion
         
     }

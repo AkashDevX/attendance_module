@@ -47,21 +47,14 @@ namespace cc_attendance.att_cls_trnxn
             set { valid = value; }
         }
 
-        private int emp_id_len;
-        public int Emp_id_len
-        {
-            get { return emp_id_len; }
-            set { emp_id_len = value; }
-        }
-
         private string emp_id;
         public string EmployeeID
         {
             get 
             {
-                if ((0 < emp_id.Length) && (emp_id.Length < Emp_id_len))
+                if ((0 < emp_id.Length) && (emp_id.Length < 10))
                 {
-                   emp_id = emp_id.PadLeft(Emp_id_len, '0');
+                   emp_id = emp_id.PadLeft(10, '0');
                 }
                 return emp_id; 
             }
@@ -84,7 +77,6 @@ namespace cc_attendance.att_cls_trnxn
 
         public Cls_TempRoster()
         {
-
         }
 
         public Cls_TempRoster(int rowNo, string file_name, string error_msg, char valid,
@@ -97,7 +89,6 @@ namespace cc_attendance.att_cls_trnxn
             this.EmployeeID = emp_id;
             this.RosterDate = ros_date;
             this.WorkRule = workRule;
-            this.Emp_id_len = int.Parse(Cls_settings.Get_Setting("EIDL")._Setting_Value);
         }
 
 
@@ -222,6 +213,7 @@ namespace cc_attendance.att_cls_trnxn
 
         private string[] GetInsertStmts(DataTable dtb)
         {
+            
             List<string> lstSql = new List<string>();
             try
             {
