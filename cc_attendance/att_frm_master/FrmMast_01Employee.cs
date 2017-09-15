@@ -43,8 +43,6 @@ namespace cc_attendance.att_frm_master
         private string mstr_gender = "";
         public DBTransaction bltinTrnxn { get { return m_bltin; } set { m_bltin = value; } }
 
-        private string currentAuthType;
-
         public FrmMast_01Employee()
             : base(LogIn.HR_Connection)
         {
@@ -74,6 +72,7 @@ namespace cc_attendance.att_frm_master
             base.init();
             UnlockFields(false);
             this.MaximizeBox = false;
+            lst_masterlist.BringToFront();
         }
 
         protected virtual void SetformObject()
@@ -136,6 +135,15 @@ namespace cc_attendance.att_frm_master
 
             cmb_pymtmode.Enabled = unLock;
             dt_birth.Enabled = unLock;
+
+            txt_str_fld01.Enabled = unLock;
+            txt_str_fld02.Enabled = unLock;
+            txt_str_fld03.Enabled = unLock;
+            txt_str_fld04.Enabled = unLock;
+            dtp_dt_fld01.Enabled = unLock;
+            dtp_dt_fld02.Enabled = unLock;
+            dtp_dt_fld03.Enabled = unLock;
+            dtp_dt_fld04.Enabled = unLock;
         }
 
         protected override void ClearForm()
@@ -185,6 +193,15 @@ namespace cc_attendance.att_frm_master
             txt_bank_code.Clear();
             txt_branchName.Clear();
             dt_birth.Value = DateTime.Parse(DateTime.Now.ToShortDateString());
+
+            txt_str_fld01.Clear();
+            txt_str_fld02.Clear();
+            txt_str_fld03.Clear();
+            txt_str_fld04.Clear();
+            dtp_dt_fld01.Value = DateTime.Parse(DateTime.Now.ToShortDateString());
+            dtp_dt_fld02.Value = DateTime.Parse(DateTime.Now.ToShortDateString());
+            dtp_dt_fld03.Value = DateTime.Parse(DateTime.Now.ToShortDateString());
+            dtp_dt_fld04.Value = DateTime.Parse(DateTime.Now.ToShortDateString());
         }
 
         protected override string GetListsqlstmt()
@@ -361,6 +378,7 @@ namespace cc_attendance.att_frm_master
                 if (trn_type)
                 {
                     obj_frm.Insert(Trnxn);
+                    InsertUpdateUserDefinedData();
                 }
                 else
                 {
@@ -378,10 +396,11 @@ namespace cc_attendance.att_frm_master
                         + ", gender='" + obj_frm._Gender + "'"
                         + ", imagePath='" + obj_frm._iamegPath + "',prmState='" + obj_frm.EmpState + "', obEPF8P ='"
                         + obj_frm._ObEpf8 + "', obEPF12P ='" + obj_frm._ObEpf12 + "', obETF ='" + obj_frm._ObEtf + "', acc_code = '"
-                        + obj_frm._Acc_Code + "', bank_code ='" + obj_frm._Bank_Code + "', branch_name ='" + obj_frm._Branch_Name + "', pymt_mode ='" + obj_frm._PaymentMode + "' "
+                        + obj_frm._Acc_Code + "', bank_code ='" + obj_frm._Bank_Code + "', branch_name ='" + obj_frm._Branch_Name + "', pymt_mode ='" + obj_frm._PaymentMode + "'"
                         + "WHERE emp_id='" + obj_frm._Code + "'";
                     Console.WriteLine(sql);
                     obj_frm.Update(sql, Trnxn);
+                    InsertUpdateUserDefinedData();
                 }
 
 
@@ -396,6 +415,17 @@ namespace cc_attendance.att_frm_master
             {
                 cls_Error.ErrorMrssageBox(obj_frm._Errorcode, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error, LogIn.HR_Connection, obj_frm._ErrorString);
             }
+        }
+
+        private void InsertUpdateUserDefinedData()
+        {
+            string sql = "UPDATE m01_00employee SET "
+            + "str_fld01 = '" + this.txt_str_fld01.Text + "', "
+            + "str_fld02 = '" + this.txt_str_fld02.Text + "', "
+            + "str_fld03 = '" + this.txt_str_fld03.Text + "', "
+            + "str_fld04 = '" + this.txt_str_fld04.Text + "'"
+            + "WHERE emp_id = '" + obj_frm._Code + "'";
+            obj_frm.Update(sql, Trnxn);
         }
 
         protected override void FillData()
@@ -506,7 +536,33 @@ namespace cc_attendance.att_frm_master
 
                 dt_birth.Value = obj_frm._DateOfBirth;
 
+                GetUserDefinedFieldData();
+
             }
+        }
+
+        private void GetUserDefinedFieldData()
+        {
+            string empId = obj_frm._Code;
+            DataTable dataTable = Cls_schema_details.GetAllFieldNames("m01_00employee");
+            string sql = "SELECT ";
+
+            for (int i = 0; i < dataTable.Rows.Count; i++)
+            {
+                sql += dataTable.Rows[i][0].ToString();
+                if (i != dataTable.Rows.Count - 1)
+                {
+                    sql += ", ";
+                }
+            }
+            sql += " FROM m01_00employee WHERE emp_id = '" + empId + "'";
+            Console.WriteLine(sql);
+
+            DataTable tbl_data = LogIn.HR_Connection.GetDataTable(sql);
+            txt_str_fld01.Text = tbl_data.Rows[0][0].ToString();
+            txt_str_fld02.Text = tbl_data.Rows[0][1].ToString();
+            txt_str_fld03.Text = tbl_data.Rows[0][2].ToString();
+            txt_str_fld04.Text = tbl_data.Rows[0][3].ToString();
         }
 
         #region  new Method added on 2011-02-25 image read,store n convert them to byte array and retiriew image

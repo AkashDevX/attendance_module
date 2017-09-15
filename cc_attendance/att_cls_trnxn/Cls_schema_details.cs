@@ -237,6 +237,13 @@ namespace cc_attendance.att_cls_trnxn
             return temp;
         }
 
+        public static DataTable GetAllFieldNames(string tableName)
+        {
+            string sql = "SELECT var_fieldID FROM ss_schema WHERE table_name = '" + tableName + "'";
+            DataTable dataTable = LogIn.HR_Connection.GetDataTable(sql);
+            return dataTable;
+        }
+
         public Cls_schema_details[] GetRequiredFields(string tableName, string fieldName)
         {
             string sql = "SELECT * FROM ss_schema WHERE table_name = '" + tableName + "' AND is_required = '1'";
@@ -295,7 +302,7 @@ namespace cc_attendance.att_cls_trnxn
         public void AddField(DBTransaction trnxn)
         {
             string datatype = this._DataType == "string" ? "VARCHAR(50)" : "DATETIME";
-            string sql = "ALTER TABLE " + this._TableName + " ADD " + this._FieldName + " " + datatype + "";
+            string sql = "ALTER TABLE " + this._TableName + " ADD " + this._FieldId + " " + datatype + "";
             trnxn.addSqlstmt(sql);
         }
 
