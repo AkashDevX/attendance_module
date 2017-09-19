@@ -373,7 +373,7 @@ namespace cc_attendance.att_frm_master
         {
             Passvariables();
             bool trn_type = FormMode == "NEW";
-            if (obj_frm.Valid(trn_type))
+            if (obj_frm.Valid(trn_type) && valid_userfields())
             {
                 if (trn_type)
                 {
@@ -416,9 +416,17 @@ namespace cc_attendance.att_frm_master
                 cls_Error.ErrorMrssageBox(obj_frm._Errorcode, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error, LogIn.HR_Connection, obj_frm._ErrorString);
             }
         }
+        private bool valid_userfields()
+        {
+            // ss_schema all fields for empmaster table where used_in_installation = 1 and required=1 - method in clss
+            // foreach,check if the respective 
+            return true;
+        }
 
         private void InsertUpdateUserDefinedData()
         {
+           // get all user defined fields for the employee table with used_in_installation = 1
+            // foreach update employee table with the text fields... text fields should be in an array
             string sql = "UPDATE m01_00employee SET "
             + "str_fld01 = '" + this.txt_str_fld01.Text + "', "
             + "str_fld02 = '" + this.txt_str_fld02.Text + "', "
@@ -560,9 +568,10 @@ namespace cc_attendance.att_frm_master
 
             DataTable tbl_data = LogIn.HR_Connection.GetDataTable(sql);
             txt_str_fld01.Text = tbl_data.Rows[0][0].ToString();
-            txt_str_fld02.Text = tbl_data.Rows[0][1].ToString();
-            txt_str_fld03.Text = tbl_data.Rows[0][2].ToString();
-            txt_str_fld04.Text = tbl_data.Rows[0][3].ToString();
+            //txt_str_fld02.Text = tbl_data.Rows[0][1].ToString();
+            //txt_str_fld03.Text = tbl_data.Rows[0][2].ToString();
+            //txt_str_fld04.Text = tbl_data.Rows[0][3].ToString();
+
         }
 
         #region  new Method added on 2011-02-25 image read,store n convert them to byte array and retiriew image

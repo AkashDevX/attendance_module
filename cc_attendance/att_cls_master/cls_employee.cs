@@ -481,8 +481,8 @@ namespace cc_attendance.att_cls_master
                     break;
             }
             return valid;
-        }    
-
+        }
+        
 		public override bool Equals(object obj)
 		{
             bool eql = true;

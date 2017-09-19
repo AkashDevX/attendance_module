@@ -88,12 +88,14 @@ namespace cc_attendance_test
         private ToolStripMenuItem addActivitiesToolStripMenuItem;
         private ToolStripMenuItem addAnActivityToolStripMenuItem;
         private ToolStripMenuItem addAToolStripMenuItem;
-        private ToolStripMenuItem toolStripMenuItem2;
         private ToolStripMenuItem readDataFromBL202ToolStripMenuItem;
         private ToolStripMenuItem easyRosterSetToolStrip;
         private ToolStripMenuItem bL2012ToolStripMenuItem;
         private ToolStripMenuItem bioMetricDeviceManagerToolStripMenuItem;
         private ToolStripMenuItem AC121;
+        private ToolStripMenuItem uploadInoutCSVToolStripMenuItem;
+        private ToolStripMenuItem toolStripMenuItem2;
+        private ToolStripMenuItem schemaDetailsToolStripMenuItem;
         private ToolStripMenuItem toolStripMenuItem5;
             
 		public frmMain()
@@ -165,7 +167,6 @@ namespace cc_attendance_test
             this.toolStripSeparator5 = new System.Windows.Forms.ToolStripSeparator();
             this.dataDownloadToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.data_down_settings = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();
             this.addAnActivityToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.addAToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.addActivitiesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -180,6 +181,7 @@ namespace cc_attendance_test
             this.readDataFromH5H6ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.readDataFromBL202ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.bL2012ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.AC121 = new System.Windows.Forms.ToolStripMenuItem();
             this.bioMetricDeviceManagerToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.updateDBWithNewDataToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.extractAbnomToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -207,7 +209,9 @@ namespace cc_attendance_test
             this.updateMultiToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.processAttendanceMulticlocksToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.helpProvider1 = new System.Windows.Forms.HelpProvider();
-            this.AC121 = new System.Windows.Forms.ToolStripMenuItem();
+            this.uploadInoutCSVToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.toolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();
+            this.schemaDetailsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -233,7 +237,8 @@ namespace cc_attendance_test
             this.toolStripMenuItem2,
             this.addAnActivityToolStripMenuItem,
             this.addAToolStripMenuItem,
-            this.addActivitiesToolStripMenuItem});
+            this.addActivitiesToolStripMenuItem,
+            this.schemaDetailsToolStripMenuItem});
             this.frmCompanyToolStripMenuItem.Name = "frmCompanyToolStripMenuItem";
             this.frmCompanyToolStripMenuItem.Size = new System.Drawing.Size(121, 20);
             this.frmCompanyToolStripMenuItem.Text = "Master Information";
@@ -345,12 +350,6 @@ namespace cc_attendance_test
             this.data_down_settings.Text = "     -    Settings";
             this.data_down_settings.Click += new System.EventHandler(this.data_down_settings_Click);
             // 
-            // toolStripMenuItem2
-            // 
-            this.toolStripMenuItem2.Name = "toolStripMenuItem2";
-            this.toolStripMenuItem2.Size = new System.Drawing.Size(237, 22);
-            this.toolStripMenuItem2.Text = "Schedule Activies";
-            // 
             // addAnActivityToolStripMenuItem
             // 
             this.addAnActivityToolStripMenuItem.Name = "addAnActivityToolStripMenuItem";
@@ -426,7 +425,8 @@ namespace cc_attendance_test
             this.processAttendanceRecordsToolStripMenuItem,
             this.reimburseLateHoursToolStripMenuItem,
             this.generateMonthlySummaryToolStripMenuItem,
-            this.imeCardsToolStripMenuItem});
+            this.imeCardsToolStripMenuItem,
+            this.uploadInoutCSVToolStripMenuItem});
             this.attendanceRecordsToolStripMenuItem.Name = "attendanceRecordsToolStripMenuItem";
             this.attendanceRecordsToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.attendanceRecordsToolStripMenuItem.Text = "Attendance Records";
@@ -479,6 +479,13 @@ namespace cc_attendance_test
             this.bL2012ToolStripMenuItem.Size = new System.Drawing.Size(219, 22);
             this.bL2012ToolStripMenuItem.Text = "Read Data From BL201";
             this.bL2012ToolStripMenuItem.Click += new System.EventHandler(this.bL2012ToolStripMenuItem_Click);
+            // 
+            // AC121
+            // 
+            this.AC121.Name = "AC121";
+            this.AC121.Size = new System.Drawing.Size(219, 22);
+            this.AC121.Text = "Read Data From AC121";
+            this.AC121.Click += new System.EventHandler(this.AC121_Click);
             // 
             // bioMetricDeviceManagerToolStripMenuItem
             // 
@@ -673,12 +680,25 @@ namespace cc_attendance_test
             // 
             this.helpProvider1.HelpNamespace = "";
             // 
-            // AC121
+            // uploadInoutCSVToolStripMenuItem
             // 
-            this.AC121.Name = "AC121";
-            this.AC121.Size = new System.Drawing.Size(219, 22);
-            this.AC121.Text = "Read Data From AC121";
-            this.AC121.Click += new System.EventHandler(this.AC121_Click);
+            this.uploadInoutCSVToolStripMenuItem.Name = "uploadInoutCSVToolStripMenuItem";
+            this.uploadInoutCSVToolStripMenuItem.Size = new System.Drawing.Size(224, 22);
+            this.uploadInoutCSVToolStripMenuItem.Text = "Upload Inout CSV";
+            this.uploadInoutCSVToolStripMenuItem.Click += new System.EventHandler(this.uploadInoutCSVToolStripMenuItem_Click);
+            // 
+            // toolStripMenuItem2
+            // 
+            this.toolStripMenuItem2.Name = "toolStripMenuItem2";
+            this.toolStripMenuItem2.Size = new System.Drawing.Size(237, 22);
+            this.toolStripMenuItem2.Text = "Schedule Activies";
+            // 
+            // schemaDetailsToolStripMenuItem
+            // 
+            this.schemaDetailsToolStripMenuItem.Name = "schemaDetailsToolStripMenuItem";
+            this.schemaDetailsToolStripMenuItem.Size = new System.Drawing.Size(237, 22);
+            this.schemaDetailsToolStripMenuItem.Text = "Define New fields";
+            this.schemaDetailsToolStripMenuItem.Click += new System.EventHandler(this.schemaDetailsToolStripMenuItem_Click);
             // 
             // frmMain
             // 
@@ -1500,6 +1520,20 @@ namespace cc_attendance_test
             ZDC2911.frmDownloadAttendance_ZDC2911 frm_dnld = new frmDownloadAttendance_ZDC2911();
             frm_dnld.MdiParent = this;
             frm_dnld.Show();
+        }
+
+        private void uploadInoutCSVToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Frm_upload_IO_records_CSV upIO = new Frm_upload_IO_records_CSV();
+            upIO.MdiParent = this;
+            upIO.Show();
+        }
+
+        private void schemaDetailsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frm_schema_details schDet = new frm_schema_details();
+            schDet.MdiParent = this;
+            schDet.Show();
         }
 
 

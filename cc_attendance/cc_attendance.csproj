@@ -191,6 +191,7 @@
     <Compile Include="att_cls_master\Cls_std_recipient.cs" />
     <Compile Include="att_cls_master\NIC_Infor.cs" />
     <Compile Include="att_cls_trnxn\Cls_Salary.cs" />
+    <Compile Include="att_cls_trnxn\Cls_schema_details.cs" />
     <Compile Include="att_cls_trnxn\Cls_TempRoster.cs" />
     <Compile Include="att_cls_master\Cls_TxtDwonSett.cs" />
     <Compile Include="att_cls_master\Cls_WorkRule.cs" />
@@ -199,6 +200,7 @@
     <Compile Include="att_cls_trnxn\Cls_att_download_data.cs" />
     <Compile Include="att_cls_trnxn\Cls_Att_Rec_Transit.cs" />
     <Compile Include="att_cls_trnxn\Cls_Summerize_Data.cs" />
+    <Compile Include="att_cls_trnxn\Cls_upload_IO_records_CSV.cs" />
     <Compile Include="att_frm_master\example1.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -336,6 +338,18 @@
     </Compile>
     <Compile Include="att_frm_trnxn\Frm_ImportRosterCSV.Designer.cs">
       <DependentUpon>Frm_ImportRosterCSV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_trnxn\frm_schema_details.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_trnxn\frm_schema_details.designer.cs">
+      <DependentUpon>frm_schema_details.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_trnxn\Frm_upload_IO_records_CSV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_trnxn\Frm_upload_IO_records_CSV.designer.cs">
+      <DependentUpon>Frm_upload_IO_records_CSV.cs</DependentUpon>
     </Compile>
     <Compile Include="att_utility\Cls_att_Util_CheckInvalidchars.cs" />
     <Compile Include="att_utility\CSVManager.cs" />
@@ -560,6 +574,14 @@
     <EmbeddedResource Include="att_frm_trnxn\Frm_ImportRosterCSV.resx">
       <SubType>Designer</SubType>
       <DependentUpon>Frm_ImportRosterCSV.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_trnxn\frm_schema_details.resx">
+      <DependentUpon>frm_schema_details.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_trnxn\Frm_upload_IO_records_CSV.resx">
+      <DependentUpon>Frm_upload_IO_records_CSV.cs</DependentUpon>
+      <SubType>Designer</SubType>
     </EmbeddedResource>
     <EmbeddedResource Include="Form1.resx">
       <SubType>Designer</SubType>
