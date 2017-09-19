@@ -1,0 +1,26 @@
+USE [TimeAttendance]
+GO
+
+/****** Object:  Table [dbo].[tmp_io_records]    Script Date: 9/7/2017 10:41:42 AM ******/
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+SET ANSI_PADDING ON
+GO
+
+CREATE TABLE [dbo].[tmp_io_records](
+	[row_id] [INT] IDENTITY(1,1) NOT NULL,
+	[emp_id] [VARCHAR](15) NULL,
+	[clock_in_date] [VARCHAR](50) NULL,
+	[clock_in_time] [VARCHAR](10) NULL,
+	[clock_out_date] [VARCHAR](50) NULL,
+	[clock_out_time] [VARCHAR](10) NULL,
+	[error] [VARCHAR](100) NULL,
+	[valid] [CHAR](1) NULL,
+	[file_name] [VARCHAR](100) NULL
+) ON [PRIMARY]
+
+GO
