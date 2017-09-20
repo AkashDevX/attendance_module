@@ -226,7 +226,7 @@ namespace cc_attendance.att_cls_trnxn
         public static Cls_schema_details GetFieldAttributes(string tableName, string filedName)
         {
             Cls_schema_details temp = new Cls_schema_details();
-            string sql = "SELECT * FROM ss_schema WHERE table_name = '" + tableName + "' AND var_fld_refname = '" + filedName + "'";
+            string sql = "SELECT * FROM ss_schema WHERE table_name = '" + tableName + "' AND var_fieldID = '" + filedName + "'";
             DataRow row = LogIn.HR_Connection.GetSingleRow(sql);
             temp._TableName = row["table_name"].ToString();
             temp._FieldId = row["var_fieldID"].ToString();
@@ -244,7 +244,14 @@ namespace cc_attendance.att_cls_trnxn
             return dataTable;
         }
 
-        public Cls_schema_details[] GetRequiredFields(string tableName, string fieldName)
+        public static DataTable GetControlList(string tableName)
+        {
+            string sql = "SELECT var_fieldID, var_fld_refname, var_data_type FROM ss_schema WHERE table_name = '" + tableName + "'";
+            DataTable dataTable = LogIn.HR_Connection.GetDataTable(sql);
+            return dataTable;
+        }
+
+        public static Cls_schema_details[] GetRequiredFields(string tableName)
         {
             string sql = "SELECT * FROM ss_schema WHERE table_name = '" + tableName + "' AND is_required = '1'";
             DataTable dataTable = LogIn.HR_Connection.GetDataTable(sql);

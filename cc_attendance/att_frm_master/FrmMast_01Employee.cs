@@ -70,6 +70,7 @@ namespace cc_attendance.att_frm_master
             empid_len = Cls_settings.GetEmpIDDBLen();
             Loadcombo();
             base.init();
+            CreateOtherControls();
             UnlockFields(false);
             this.MaximizeBox = false;
             lst_masterlist.BringToFront();
@@ -136,14 +137,10 @@ namespace cc_attendance.att_frm_master
             cmb_pymtmode.Enabled = unLock;
             dt_birth.Enabled = unLock;
 
-            txt_str_fld01.Enabled = unLock;
-            txt_str_fld02.Enabled = unLock;
-            txt_str_fld03.Enabled = unLock;
-            txt_str_fld04.Enabled = unLock;
-            dtp_dt_fld01.Enabled = unLock;
-            dtp_dt_fld02.Enabled = unLock;
-            dtp_dt_fld03.Enabled = unLock;
-            dtp_dt_fld04.Enabled = unLock;
+            foreach (Control control in pnl_other_controls.Controls)
+            {
+                control.Enabled = unLock;
+            }
         }
 
         protected override void ClearForm()
@@ -194,14 +191,18 @@ namespace cc_attendance.att_frm_master
             txt_branchName.Clear();
             dt_birth.Value = DateTime.Parse(DateTime.Now.ToShortDateString());
 
-            txt_str_fld01.Clear();
-            txt_str_fld02.Clear();
-            txt_str_fld03.Clear();
-            txt_str_fld04.Clear();
-            dtp_dt_fld01.Value = DateTime.Parse(DateTime.Now.ToShortDateString());
-            dtp_dt_fld02.Value = DateTime.Parse(DateTime.Now.ToShortDateString());
-            dtp_dt_fld03.Value = DateTime.Parse(DateTime.Now.ToShortDateString());
-            dtp_dt_fld04.Value = DateTime.Parse(DateTime.Now.ToShortDateString());
+            foreach (Control control in pnl_other_controls.Controls)
+            {
+                if (control is TextBox)
+                {
+                    ((TextBox)control).Clear();
+                }
+                if (control is DateTimePicker)
+                {
+                    ((DateTimePicker)control).Value = DateTime.Now;
+                }
+
+            }
         }
 
         protected override string GetListsqlstmt()
@@ -378,7 +379,7 @@ namespace cc_attendance.att_frm_master
                 if (trn_type)
                 {
                     obj_frm.Insert(Trnxn);
-                    InsertUpdateUserDefinedData();
+                    UpdateUserDefinedData();
                 }
                 else
                 {
@@ -400,7 +401,7 @@ namespace cc_attendance.att_frm_master
                         + "WHERE emp_id='" + obj_frm._Code + "'";
                     Console.WriteLine(sql);
                     obj_frm.Update(sql, Trnxn);
-                    InsertUpdateUserDefinedData();
+                    UpdateUserDefinedData();
                 }
 
 
@@ -411,29 +412,199 @@ namespace cc_attendance.att_frm_master
                 #endregion
 
             }
+            else if (!valid_userfields())
+            {
+                MessageBox.Show("Make sure you have filled required fields in other info tab.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
             else
             {
                 cls_Error.ErrorMrssageBox(obj_frm._Errorcode, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error, LogIn.HR_Connection, obj_frm._ErrorString);
             }
         }
+
         private bool valid_userfields()
         {
             // ss_schema all fields for empmaster table where used_in_installation = 1 and required=1 - method in clss
-            // foreach,check if the respective 
-            return true;
+            // foreach,check if the respective
+            bool valid = true;
+            Cls_schema_details[] temp = Cls_schema_details.GetRequiredFields("m01_00employee");
+
+            foreach (Control control in pnl_other_controls.Controls)
+            {
+                foreach (Cls_schema_details detail in temp)
+                {
+                    if (control.Name.Equals(detail._FieldId))
+                    {
+                        if (control is TextBox)
+                        {
+                            if (((TextBox)control).Text.Trim() == string.Empty)
+                            {
+                                valid = false;
+                                break;
+                            }
+                        }
+                    }
+                }
+            }
+            return valid;
         }
 
-        private void InsertUpdateUserDefinedData()
+        private void UpdateUserDefinedData()
         {
-           // get all user defined fields for the employee table with used_in_installation = 1
-            // foreach update employee table with the text fields... text fields should be in an array
-            string sql = "UPDATE m01_00employee SET "
-            + "str_fld01 = '" + this.txt_str_fld01.Text + "', "
-            + "str_fld02 = '" + this.txt_str_fld02.Text + "', "
-            + "str_fld03 = '" + this.txt_str_fld03.Text + "', "
-            + "str_fld04 = '" + this.txt_str_fld04.Text + "'"
-            + "WHERE emp_id = '" + obj_frm._Code + "'";
+            int i = 0;
+            int controlCount = 0;
+
+            foreach (Control control in pnl_other_controls.Controls)
+            {
+                if (control is TextBox || control is DateTimePicker)
+                {
+                    controlCount++;
+                }
+            }
+
+            string sql = "UPDATE m01_00employee SET ";
+            foreach (Control control in pnl_other_controls.Controls)
+            {
+                if (control is TextBox)
+                {
+                    sql += control.Name + " = " + "'" + control.Text + "'";
+                    if (i != controlCount - 1)
+                    {
+                        sql += ", ";
+                    }
+                    i++;
+                }
+
+                if (control is DateTimePicker)
+                {
+                    string date = control.Text;
+                    DateTime dateValue = Convert.ToDateTime(date);
+                    sql += control.Name + " = " + "'" + dateValue + "'";
+                    if (i != controlCount - 1)
+                    {
+                        sql += ", ";
+                    }
+                    i++;
+                } 
+            }
+            sql += " WHERE emp_id = '" + obj_frm._Code + "'";
+            Console.WriteLine(sql);
             obj_frm.Update(sql, Trnxn);
+        }
+
+        private void GetUserDefinedFieldData()
+        {
+            try
+            {
+                string empId = obj_frm._Code;
+                DataTable dataTable = Cls_schema_details.GetAllFieldNames("m01_00employee");
+                string sql = "SELECT ";
+
+                for (int i = 0; i < dataTable.Rows.Count; i++)
+                {
+                    sql += dataTable.Rows[i][0].ToString();
+                    if (i != dataTable.Rows.Count - 1)
+                    {
+                        sql += ", ";
+                    }
+                }
+                sql += " FROM m01_00employee WHERE emp_id = '" + empId + "'";
+                Console.WriteLine(sql);
+
+                DataTable tbl_data = LogIn.HR_Connection.GetDataTable(sql);
+
+                int index = 0;
+                foreach (Control control in pnl_other_controls.Controls)
+                {
+                    if (control is TextBox)
+                    {
+                        control.Text = tbl_data.Rows[0][index].ToString();
+                        index++;
+                    }
+
+                    if (control is DateTimePicker)
+                    {
+                        try
+                        {
+                            string date = tbl_data.Rows[0][index].ToString();
+                            DateTime dateValue = Convert.ToDateTime(date);
+                            control.Text = dateValue.ToLongDateString();
+                            index++;
+                        }
+                        catch (Exception) { }
+                    }
+                }
+            }
+            catch (Exception) { }
+        }
+
+        private int OtherControlCount()
+        {
+            int controlCount = 0;
+            foreach (Control control in pnl_other_controls.Controls)
+            {
+                if (control is TextBox || control is DateTimePicker)
+                {
+                    controlCount++;
+                }
+            }
+            return controlCount;
+        }
+
+        private void CreateOtherControls()
+        {
+            pnl_other_controls.Controls.Clear();
+            DataTable controlList = Cls_schema_details.GetControlList("m01_00employee");
+            if (controlList.Rows.Count != 0)
+            {
+                int size = controlList.Rows.Count;
+                int locationX_label = 10;
+                int locationX_control = 110;
+                int locationY = 10;
+
+                for (int i = 0; i < size; i++)
+                {
+                    if (controlList.Rows[i]["var_data_type"].ToString().Equals("string"))
+                    {
+                        string labelText = controlList.Rows[i]["var_fld_refname"].ToString();
+                        string controlName = controlList.Rows[i]["var_fieldID"].ToString();
+
+                        Label label = new Label();
+                        TextBox textBox = new TextBox();
+
+                        label.Text = labelText + ":";
+                        textBox.Name = controlName;
+
+                        label.Location = new Point(locationX_label, locationY);
+                        textBox.Location = new Point(locationX_control, locationY);
+
+                        pnl_other_controls.Controls.Add(label);
+                        pnl_other_controls.Controls.Add(textBox);
+                        pnl_other_controls.Show();
+                    }
+
+                    if (controlList.Rows[i]["var_data_type"].ToString().Equals("DateTime"))
+                    {
+                        string labelText = controlList.Rows[i]["var_fld_refname"].ToString();
+                        string controlName = controlList.Rows[i]["var_fieldID"].ToString();
+
+                        Label label = new Label();
+                        DateTimePicker datetimepicker = new DateTimePicker();
+
+                        label.Text = labelText + ":";
+                        datetimepicker.Name = controlName;
+
+                        label.Location = new Point(locationX_label, locationY);
+                        datetimepicker.Location = new Point(locationX_control, locationY);
+
+                        pnl_other_controls.Controls.Add(label);
+                        pnl_other_controls.Controls.Add(datetimepicker);
+                        pnl_other_controls.Show();
+                    }
+
+                    locationY += 30;
+                }
+            }
         }
 
         protected override void FillData()
@@ -545,33 +716,7 @@ namespace cc_attendance.att_frm_master
                 dt_birth.Value = obj_frm._DateOfBirth;
 
                 GetUserDefinedFieldData();
-
             }
-        }
-
-        private void GetUserDefinedFieldData()
-        {
-            string empId = obj_frm._Code;
-            DataTable dataTable = Cls_schema_details.GetAllFieldNames("m01_00employee");
-            string sql = "SELECT ";
-
-            for (int i = 0; i < dataTable.Rows.Count; i++)
-            {
-                sql += dataTable.Rows[i][0].ToString();
-                if (i != dataTable.Rows.Count - 1)
-                {
-                    sql += ", ";
-                }
-            }
-            sql += " FROM m01_00employee WHERE emp_id = '" + empId + "'";
-            Console.WriteLine(sql);
-
-            DataTable tbl_data = LogIn.HR_Connection.GetDataTable(sql);
-            txt_str_fld01.Text = tbl_data.Rows[0][0].ToString();
-            //txt_str_fld02.Text = tbl_data.Rows[0][1].ToString();
-            //txt_str_fld03.Text = tbl_data.Rows[0][2].ToString();
-            //txt_str_fld04.Text = tbl_data.Rows[0][3].ToString();
-
         }
 
         #region  new Method added on 2011-02-25 image read,store n convert them to byte array and retiriew image

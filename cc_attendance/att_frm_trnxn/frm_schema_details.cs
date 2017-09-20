@@ -80,7 +80,7 @@ namespace cc_attendance.att_frm_trnxn
 
         protected override string GetListsqlstmt()
         {
-            sql = "SELECT table_name AS code, var_fld_refname AS Description FROM ss_schema GROUP BY table_name, var_fld_refname ORDER BY var_fld_refname ASC";
+            sql = "SELECT table_name AS code, var_fieldID AS Description FROM ss_schema GROUP BY table_name, var_fieldID ORDER BY var_fieldID ASC";
             return sql;
         }
 
@@ -109,12 +109,12 @@ namespace cc_attendance.att_frm_trnxn
         protected override void UnlockFields(bool unLock)
         {
             base.UnlockFields(unLock);
-            this.txtTableName.Enabled = unLock;
+            this.txtTableName.Enabled = unLock && FormMode == "NEW";
             this.txtFieldId.Enabled = unLock && FormMode == "NEW";
             this.txtFieldName.Enabled = unLock;
             this.cbxDataType.Enabled = unLock && FormMode == "NEW";
-            this.chkUsdInIns.Enabled = unLock && FormMode == "NEW";
-            this.chkRequired.Enabled = unLock && FormMode == "NEW";
+            this.chkUsdInIns.Enabled = unLock;
+            this.chkRequired.Enabled = unLock;
         }
 
         protected override void EnabletoCreateNew()
@@ -169,8 +169,12 @@ namespace cc_attendance.att_frm_trnxn
 
         private string GetUpdateStatemant()
         {
-            string sql = "UPDATE ss_schema SET table_name = '" + objFrm._TableName
-                + "', var_fld_refname = '" + objFrm._FieldName
+            char usdInIns = objFrm._UsedInInstltn ? '1' : '0';
+            char isReq = objFrm._IsRequired ? '1' : '0';
+
+            string sql = "UPDATE ss_schema SET var_fld_refname = '" + objFrm._FieldName
+                + "', used_in_installation = '" + usdInIns
+                + "', is_required = '" + isReq
                 + "' WHERE var_fieldID = '" + objFrm._FieldId + "'";
             return sql;
         }
@@ -189,12 +193,12 @@ namespace cc_attendance.att_frm_trnxn
             }
         }
 
-        private void txtFieldName_KeyPress(object sender, KeyPressEventArgs e)
+        private void txtTableName_KeyPress(object sender, KeyPressEventArgs e)
         {
             e.Handled = e.KeyChar == ' ';
         }
 
-        private void txtTableName_KeyPress(object sender, KeyPressEventArgs e)
+        private void txtFieldId_KeyPress(object sender, KeyPressEventArgs e)
         {
             e.Handled = e.KeyChar == ' ';
         }

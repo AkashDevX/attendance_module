@@ -119,22 +119,7 @@ namespace cc_attendance.att_frm_master
             this.chkPer = new System.Windows.Forms.CheckBox();
             this.tbp_other = new System.Windows.Forms.TabPage();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
-            this.dtp_dt_fld04 = new System.Windows.Forms.DateTimePicker();
-            this.label42 = new System.Windows.Forms.Label();
-            this.dtp_dt_fld03 = new System.Windows.Forms.DateTimePicker();
-            this.label41 = new System.Windows.Forms.Label();
-            this.dtp_dt_fld02 = new System.Windows.Forms.DateTimePicker();
-            this.label40 = new System.Windows.Forms.Label();
-            this.dtp_dt_fld01 = new System.Windows.Forms.DateTimePicker();
-            this.label39 = new System.Windows.Forms.Label();
-            this.txt_str_fld04 = new System.Windows.Forms.TextBox();
-            this.label38 = new System.Windows.Forms.Label();
-            this.txt_str_fld03 = new System.Windows.Forms.TextBox();
-            this.label37 = new System.Windows.Forms.Label();
-            this.txt_str_fld02 = new System.Windows.Forms.TextBox();
-            this.label36 = new System.Windows.Forms.Label();
-            this.txt_str_fld01 = new System.Windows.Forms.TextBox();
-            this.label35 = new System.Windows.Forms.Label();
+            this.pnl_other_controls = new System.Windows.Forms.Panel();
             this.groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.panelUsername)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.panelMode)).BeginInit();
@@ -1130,156 +1115,20 @@ namespace cc_attendance.att_frm_master
             // 
             // groupBox2
             // 
-            this.groupBox2.Controls.Add(this.dtp_dt_fld04);
-            this.groupBox2.Controls.Add(this.label42);
-            this.groupBox2.Controls.Add(this.dtp_dt_fld03);
-            this.groupBox2.Controls.Add(this.label41);
-            this.groupBox2.Controls.Add(this.dtp_dt_fld02);
-            this.groupBox2.Controls.Add(this.label40);
-            this.groupBox2.Controls.Add(this.dtp_dt_fld01);
-            this.groupBox2.Controls.Add(this.label39);
-            this.groupBox2.Controls.Add(this.txt_str_fld04);
-            this.groupBox2.Controls.Add(this.label38);
-            this.groupBox2.Controls.Add(this.txt_str_fld03);
-            this.groupBox2.Controls.Add(this.label37);
-            this.groupBox2.Controls.Add(this.txt_str_fld02);
-            this.groupBox2.Controls.Add(this.label36);
-            this.groupBox2.Controls.Add(this.txt_str_fld01);
-            this.groupBox2.Controls.Add(this.label35);
+            this.groupBox2.Controls.Add(this.pnl_other_controls);
             this.groupBox2.Location = new System.Drawing.Point(6, 6);
             this.groupBox2.Name = "groupBox2";
-            this.groupBox2.Size = new System.Drawing.Size(392, 230);
-            this.groupBox2.TabIndex = 2;
+            this.groupBox2.Size = new System.Drawing.Size(802, 490);
+            this.groupBox2.TabIndex = 4;
             this.groupBox2.TabStop = false;
             this.groupBox2.Text = "User Defined Fields";
             // 
-            // dtp_dt_fld04
+            // pnl_other_controls
             // 
-            this.dtp_dt_fld04.Location = new System.Drawing.Point(65, 201);
-            this.dtp_dt_fld04.Name = "dtp_dt_fld04";
-            this.dtp_dt_fld04.Size = new System.Drawing.Size(236, 20);
-            this.dtp_dt_fld04.TabIndex = 2;
-            // 
-            // label42
-            // 
-            this.label42.AutoSize = true;
-            this.label42.Location = new System.Drawing.Point(6, 206);
-            this.label42.Name = "label42";
-            this.label42.Size = new System.Drawing.Size(49, 14);
-            this.label42.TabIndex = 0;
-            this.label42.Text = "dt_fld04:";
-            // 
-            // dtp_dt_fld03
-            // 
-            this.dtp_dt_fld03.Location = new System.Drawing.Point(65, 175);
-            this.dtp_dt_fld03.Name = "dtp_dt_fld03";
-            this.dtp_dt_fld03.Size = new System.Drawing.Size(236, 20);
-            this.dtp_dt_fld03.TabIndex = 2;
-            // 
-            // label41
-            // 
-            this.label41.AutoSize = true;
-            this.label41.Location = new System.Drawing.Point(6, 180);
-            this.label41.Name = "label41";
-            this.label41.Size = new System.Drawing.Size(49, 14);
-            this.label41.TabIndex = 0;
-            this.label41.Text = "dt_fld03:";
-            // 
-            // dtp_dt_fld02
-            // 
-            this.dtp_dt_fld02.Location = new System.Drawing.Point(65, 149);
-            this.dtp_dt_fld02.Name = "dtp_dt_fld02";
-            this.dtp_dt_fld02.Size = new System.Drawing.Size(236, 20);
-            this.dtp_dt_fld02.TabIndex = 2;
-            // 
-            // label40
-            // 
-            this.label40.AutoSize = true;
-            this.label40.Location = new System.Drawing.Point(6, 154);
-            this.label40.Name = "label40";
-            this.label40.Size = new System.Drawing.Size(49, 14);
-            this.label40.TabIndex = 0;
-            this.label40.Text = "dt_fld02:";
-            // 
-            // dtp_dt_fld01
-            // 
-            this.dtp_dt_fld01.Location = new System.Drawing.Point(65, 123);
-            this.dtp_dt_fld01.Name = "dtp_dt_fld01";
-            this.dtp_dt_fld01.Size = new System.Drawing.Size(236, 20);
-            this.dtp_dt_fld01.TabIndex = 2;
-            // 
-            // label39
-            // 
-            this.label39.AutoSize = true;
-            this.label39.Location = new System.Drawing.Point(6, 128);
-            this.label39.Name = "label39";
-            this.label39.Size = new System.Drawing.Size(49, 14);
-            this.label39.TabIndex = 0;
-            this.label39.Text = "dt_fld01:";
-            // 
-            // txt_str_fld04
-            // 
-            this.txt_str_fld04.Location = new System.Drawing.Point(65, 97);
-            this.txt_str_fld04.Name = "txt_str_fld04";
-            this.txt_str_fld04.Size = new System.Drawing.Size(321, 20);
-            this.txt_str_fld04.TabIndex = 1;
-            // 
-            // label38
-            // 
-            this.label38.AutoSize = true;
-            this.label38.Location = new System.Drawing.Point(6, 100);
-            this.label38.Name = "label38";
-            this.label38.Size = new System.Drawing.Size(53, 14);
-            this.label38.TabIndex = 0;
-            this.label38.Text = "str_fld04:";
-            // 
-            // txt_str_fld03
-            // 
-            this.txt_str_fld03.Location = new System.Drawing.Point(65, 71);
-            this.txt_str_fld03.Name = "txt_str_fld03";
-            this.txt_str_fld03.Size = new System.Drawing.Size(321, 20);
-            this.txt_str_fld03.TabIndex = 1;
-            // 
-            // label37
-            // 
-            this.label37.AutoSize = true;
-            this.label37.Location = new System.Drawing.Point(6, 74);
-            this.label37.Name = "label37";
-            this.label37.Size = new System.Drawing.Size(53, 14);
-            this.label37.TabIndex = 0;
-            this.label37.Text = "str_fld03:";
-            // 
-            // txt_str_fld02
-            // 
-            this.txt_str_fld02.Location = new System.Drawing.Point(65, 45);
-            this.txt_str_fld02.Name = "txt_str_fld02";
-            this.txt_str_fld02.Size = new System.Drawing.Size(321, 20);
-            this.txt_str_fld02.TabIndex = 1;
-            // 
-            // label36
-            // 
-            this.label36.AutoSize = true;
-            this.label36.Location = new System.Drawing.Point(6, 48);
-            this.label36.Name = "label36";
-            this.label36.Size = new System.Drawing.Size(53, 14);
-            this.label36.TabIndex = 0;
-            this.label36.Text = "str_fld02:";
-            // 
-            // txt_str_fld01
-            // 
-            this.txt_str_fld01.Location = new System.Drawing.Point(65, 19);
-            this.txt_str_fld01.Name = "txt_str_fld01";
-            this.txt_str_fld01.Size = new System.Drawing.Size(321, 20);
-            this.txt_str_fld01.TabIndex = 1;
-            // 
-            // label35
-            // 
-            this.label35.AutoSize = true;
-            this.label35.Location = new System.Drawing.Point(6, 22);
-            this.label35.Name = "label35";
-            this.label35.Size = new System.Drawing.Size(53, 14);
-            this.label35.TabIndex = 0;
-            this.label35.Text = "str_fld01:";
+            this.pnl_other_controls.Location = new System.Drawing.Point(6, 19);
+            this.pnl_other_controls.Name = "pnl_other_controls";
+            this.pnl_other_controls.Size = new System.Drawing.Size(790, 465);
+            this.pnl_other_controls.TabIndex = 3;
             // 
             // FrmMast_01Employee
             // 
@@ -1307,7 +1156,6 @@ namespace cc_attendance.att_frm_master
             this.groupBox6.PerformLayout();
             this.tbp_other.ResumeLayout(false);
             this.groupBox2.ResumeLayout(false);
-            this.groupBox2.PerformLayout();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -1407,23 +1255,8 @@ namespace cc_attendance.att_frm_master
         private System.Windows.Forms.CheckBox chk_active;
         private System.Windows.Forms.CheckBox chkPer;
         private System.Windows.Forms.TabPage tbp_other;
-        private System.Windows.Forms.TextBox txt_str_fld01;
-        private System.Windows.Forms.Label label35;
+        private System.Windows.Forms.Panel pnl_other_controls;
         private System.Windows.Forms.GroupBox groupBox2;
-        private System.Windows.Forms.TextBox txt_str_fld03;
-        private System.Windows.Forms.Label label37;
-        private System.Windows.Forms.TextBox txt_str_fld02;
-        private System.Windows.Forms.Label label36;
-        private System.Windows.Forms.Label label39;
-        private System.Windows.Forms.TextBox txt_str_fld04;
-        private System.Windows.Forms.Label label38;
-        private System.Windows.Forms.DateTimePicker dtp_dt_fld04;
-        private System.Windows.Forms.Label label42;
-        private System.Windows.Forms.DateTimePicker dtp_dt_fld03;
-        private System.Windows.Forms.Label label41;
-        private System.Windows.Forms.DateTimePicker dtp_dt_fld02;
-        private System.Windows.Forms.Label label40;
-        private System.Windows.Forms.DateTimePicker dtp_dt_fld01;
 
     }
 }

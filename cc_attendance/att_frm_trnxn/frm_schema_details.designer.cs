@@ -39,8 +39,6 @@ namespace cc_attendance.att_frm_trnxn
             this.chkUsdInIns = new System.Windows.Forms.CheckBox();
             this.chkRequired = new System.Windows.Forms.CheckBox();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
-            this.button1 = new System.Windows.Forms.Button();
-            this.button2 = new System.Windows.Forms.Button();
             this.groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.panelUsername)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.panelMode)).BeginInit();
@@ -132,7 +130,7 @@ namespace cc_attendance.att_frm_trnxn
             // 
             // txtTableName
             // 
-            this.txtTableName.Location = new System.Drawing.Point(109, 19);
+            this.txtTableName.Location = new System.Drawing.Point(128, 19);
             this.txtTableName.Name = "txtTableName";
             this.txtTableName.Size = new System.Drawing.Size(186, 20);
             this.txtTableName.TabIndex = 0;
@@ -140,36 +138,36 @@ namespace cc_attendance.att_frm_trnxn
             // 
             // txtFieldId
             // 
-            this.txtFieldId.Location = new System.Drawing.Point(109, 45);
+            this.txtFieldId.Location = new System.Drawing.Point(128, 45);
             this.txtFieldId.Name = "txtFieldId";
             this.txtFieldId.Size = new System.Drawing.Size(100, 20);
             this.txtFieldId.TabIndex = 1;
+            this.txtFieldId.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtFieldId_KeyPress);
             // 
             // label2
             // 
             this.label2.AutoSize = true;
             this.label2.Location = new System.Drawing.Point(6, 48);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(44, 14);
+            this.label2.Size = new System.Drawing.Size(62, 14);
             this.label2.TabIndex = 1;
-            this.label2.Text = "Field ID:";
+            this.label2.Text = "Field Name:";
             // 
             // txtFieldName
             // 
-            this.txtFieldName.Location = new System.Drawing.Point(109, 71);
+            this.txtFieldName.Location = new System.Drawing.Point(128, 71);
             this.txtFieldName.Name = "txtFieldName";
             this.txtFieldName.Size = new System.Drawing.Size(159, 20);
             this.txtFieldName.TabIndex = 2;
-            this.txtFieldName.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtFieldName_KeyPress);
             // 
             // label3
             // 
             this.label3.AutoSize = true;
             this.label3.Location = new System.Drawing.Point(6, 74);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(62, 14);
+            this.label3.Size = new System.Drawing.Size(116, 14);
             this.label3.TabIndex = 2;
-            this.label3.Text = "Field Name:";
+            this.label3.Text = "Field Reference Name:";
             // 
             // label4
             // 
@@ -187,7 +185,7 @@ namespace cc_attendance.att_frm_trnxn
             this.cbxDataType.Items.AddRange(new object[] {
             "string",
             "DateTime"});
-            this.cbxDataType.Location = new System.Drawing.Point(109, 97);
+            this.cbxDataType.Location = new System.Drawing.Point(128, 97);
             this.cbxDataType.Name = "cbxDataType";
             this.cbxDataType.Size = new System.Drawing.Size(121, 22);
             this.cbxDataType.TabIndex = 3;
@@ -195,7 +193,7 @@ namespace cc_attendance.att_frm_trnxn
             // chkUsdInIns
             // 
             this.chkUsdInIns.AutoSize = true;
-            this.chkUsdInIns.Location = new System.Drawing.Point(109, 125);
+            this.chkUsdInIns.Location = new System.Drawing.Point(128, 125);
             this.chkUsdInIns.Name = "chkUsdInIns";
             this.chkUsdInIns.Size = new System.Drawing.Size(115, 18);
             this.chkUsdInIns.TabIndex = 4;
@@ -205,7 +203,7 @@ namespace cc_attendance.att_frm_trnxn
             // chkRequired
             // 
             this.chkRequired.AutoSize = true;
-            this.chkRequired.Location = new System.Drawing.Point(109, 149);
+            this.chkRequired.Location = new System.Drawing.Point(128, 149);
             this.chkRequired.Name = "chkRequired";
             this.chkRequired.Size = new System.Drawing.Size(69, 18);
             this.chkRequired.TabIndex = 5;
@@ -214,8 +212,6 @@ namespace cc_attendance.att_frm_trnxn
             // 
             // groupBox2
             // 
-            this.groupBox2.Controls.Add(this.button2);
-            this.groupBox2.Controls.Add(this.button1);
             this.groupBox2.Controls.Add(this.txtTableName);
             this.groupBox2.Controls.Add(this.chkRequired);
             this.groupBox2.Controls.Add(this.label4);
@@ -232,24 +228,6 @@ namespace cc_attendance.att_frm_trnxn
             this.groupBox2.TabIndex = 23;
             this.groupBox2.TabStop = false;
             this.groupBox2.Text = "Schema Details";
-            // 
-            // button1
-            // 
-            this.button1.Location = new System.Drawing.Point(413, 176);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(75, 23);
-            this.button1.TabIndex = 6;
-            this.button1.Text = "reqFields";
-            this.button1.UseVisualStyleBackColor = true;
-            // 
-            // button2
-            // 
-            this.button2.Location = new System.Drawing.Point(413, 205);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(75, 23);
-            this.button2.TabIndex = 7;
-            this.button2.Text = "hasData";
-            this.button2.UseVisualStyleBackColor = true;
             // 
             // frm_schema_details
             // 
@@ -283,7 +261,5 @@ namespace cc_attendance.att_frm_trnxn
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.CheckBox chkRequired;
         private System.Windows.Forms.GroupBox groupBox2;
-        private System.Windows.Forms.Button button1;
-        private System.Windows.Forms.Button button2;
     }
 }
