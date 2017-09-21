@@ -9,11 +9,10 @@ namespace cc_attendance
         public cls_atver()
         {
         }
-        public string ver = "8.7";
+        public string ver = "8.8";
         public string get_ver_des()
         {
-            string ver_des = ver + "Released on 2017-08-011 -AC121 Download option \n" +
-                            "12 Character ID length through settings ";
+            string ver_des = ver + "Released on 2017-09-21 -User defined fields, Inout time CSV upload ";
             return ver_des;
         }
         public string att_ver_history()
@@ -90,7 +89,8 @@ namespace cc_attendance
                                 "8.5 - Released on 2016-12-14 -Extended the emp id length to have 15 characters \n" + "Modifications to log data extractor Version 3"+
                                 "8.5a - Released on 2017-06-30 Restricts modification to salaries if not admin - interim solution "+
                                 "8.6 - Released on 2017-08-02 Salary modification restriction to selected user\n NIC information calculator as a separate class object"+
-                                "8.7 - Released on 2017-08-011 -AC121 Download option, 12 Character ID length through settings "; 
+                                "8.7 - Released on 2017-08-011 -AC121 Download option, 12 Character ID length through settings "+
+                                "8.8 - Released on 2017-09-21 -User defined fields, Inout time CSV upload "; 
                                      /*
                                      * "in version 4.5 Modify Payroll working details and keep state\n"+ 
                                      * "of payroll process.view emp image on Employee report and modify EPF report\n";

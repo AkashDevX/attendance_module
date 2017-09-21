@@ -4158,6 +4158,10 @@ F:\Attendance ver_7.3_live\cc_attendance_test_8.6_live\cc_attendance\obj\Debug\c
 F:\Attendance ver_7.3_live\cc_attendance_test_8.6_live\cc_attendance\obj\Debug\cc_attendance.csproj.GenerateResource.Cache
 F:\Attendance ver_7.3_live\cc_attendance_test_8.6_live\cc_attendance\obj\Debug\cc_attendance.dll
 F:\Attendance ver_7.3_live\cc_attendance_test_8.6_live\cc_attendance\obj\Debug\cc_attendance.pdb
+F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\bin\Debug\cc_attendance.dll
+F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\bin\Debug\cc_attendance.pdb
+F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\bin\Debug\Settings.dll
+F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\bin\Debug\SSLib.dll
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\obj\Debug\ResolveAssemblyReference.cache
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\obj\Debug\cc_attendance.att_frm_master.example1.resources
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmRosterProgress.resources
@@ -4182,6 +4186,8 @@ F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\obj\Debug\cc_attendance.at
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frm_shiftsforjobs.resources
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_TxtDownSett.resources
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_ImportRosterCSV.resources
+F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_schema_details.resources
+F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.Frm_upload_IO_records_CSV.resources
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\obj\Debug\cc_attendance.Form1.resources
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\obj\Debug\cc_attendance.frm_report_master.resources
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\obj\Debug\cc_attendance.att_frm_trnxn.frm_analyse_dnlds.resources
@@ -4206,10 +4212,3 @@ F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\obj\Debug\cc_attendance.Pr
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\obj\Debug\cc_attendance.csproj.GenerateResource.Cache
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\obj\Debug\cc_attendance.dll
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\obj\Debug\cc_attendance.pdb
-F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\bin\Debug\cc_attendance.dll
-F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\bin\Debug\cc_attendance.pdb
-F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\bin\Debug\Settings.dll
-F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\bin\Debug\SSLib.dll
-F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\bin\Debug\ZDC2911.dll
-F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\bin\Debug\Riss.Devices.dll
-F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\bin\Debug\ZDC2911.pdb

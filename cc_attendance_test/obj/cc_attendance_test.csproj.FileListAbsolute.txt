@@ -1606,8 +1606,8 @@ F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\bin\Debug\cc_attendan
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\bin\Debug\ProgressBar.dll
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\bin\Debug\Settings.dll
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\bin\Debug\SSLib.dll
-F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\bin\Debug\LogData_Extractor.exe
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\bin\Debug\cc_scheduled_payroll.dll
+F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\bin\Debug\LogData_Extractor.exe
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\bin\Debug\ProgressBar.pdb
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\bin\Debug\cc_attendance.pdb
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\obj\Debug\ResolveAssemblyReference.cache
@@ -1617,6 +1617,3 @@ F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\obj\Debug\cc_attendan
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\obj\Debug\cc_attendance_test.csproj.GenerateResource.Cache
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\obj\Debug\cc_attendance_test.exe
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\obj\Debug\cc_attendance_test.pdb
-F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\bin\Debug\ZDC2911.dll
-F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\bin\Debug\Riss.Devices.dll
-F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\bin\Debug\ZDC2911.pdb
