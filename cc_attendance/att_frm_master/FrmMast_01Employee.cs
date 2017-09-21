@@ -477,8 +477,7 @@ namespace cc_attendance.att_frm_master
 
                 if (control is DateTimePicker)
                 {
-                    string date = control.Text;
-                    DateTime dateValue = Convert.ToDateTime(date);
+                    DateTime dateValue = ((DateTimePicker)control).Value;
                     sql += control.Name + " = " + "'" + dateValue + "'";
                     if (i != controlCount - 1)
                     {

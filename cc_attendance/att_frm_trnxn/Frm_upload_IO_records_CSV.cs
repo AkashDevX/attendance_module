@@ -91,7 +91,7 @@ namespace cc_attendance.att_frm_trnxn
                 objFrm = Cls_upload_IO_records_CSV.GetAllInOutRecords(((MasterList)lst_masterlist.SelectedItem).ListCode);
                 LoadListView(objFrm);
 
-                if (!Cls_upload_IO_records_CSV.HasInvalidData(fileName)) { btnSave.Enabled = true; }
+                if (!Cls_upload_IO_records_CSV.HasInvalidData(fileName)) { btnSave.Enabled = true; } else { btnSave.Enabled = false; }
                 btnDelete.Enabled = true;
             }
         }
@@ -330,6 +330,10 @@ namespace cc_attendance.att_frm_trnxn
                 objFrm = Cls_upload_IO_records_CSV.GetAllInOutRecords(fileName);
                 btnSave.Enabled = true;
             }
+            else
+            {
+                btnSave.Enabled = false;
+            }
         }
 
         private void LoadListView()
@@ -352,6 +356,10 @@ namespace cc_attendance.att_frm_trnxn
             {
                 objFrm = Cls_upload_IO_records_CSV.GetAllInOutRecords(fileName);
                 btnSave.Enabled = true;
+            }
+            else
+            {
+                btnSave.Enabled = false;
             }
 
         }
@@ -388,6 +396,7 @@ namespace cc_attendance.att_frm_trnxn
             ResetFields();
             EnableFlds(false);
             LoadListView(Cls_upload_IO_records_CSV.GetAllInOutRecords(fileName));
+            if (!Cls_upload_IO_records_CSV.HasInvalidData(fileName)) { btnSave.Enabled = true; } else { btnSave.Enabled = false; }
         }
 
         private void btnValidate_Click(object sender, EventArgs e)

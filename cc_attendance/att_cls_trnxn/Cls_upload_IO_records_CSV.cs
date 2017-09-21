@@ -97,7 +97,10 @@ namespace cc_attendance.att_cls_trnxn
             INVALID_CLOCK_IN_DATE = 2,
             INVALID_CLOCK_IN_TIME = 3,
             INVALID_CLOCK_OUT_DATE = 4,
-            INVALID_CLOCK_OUT_TIME = 5
+            INVALID_CLOCK_OUT_TIME = 5,
+            INVALID_DURATION = 6,
+            DUPLICATE_CLOCK_IN_DATES = 7,
+            DUPLICATE_CLOCK_OUT_DATES = 8
         }
         #endregion
 
@@ -247,6 +250,28 @@ namespace cc_attendance.att_cls_trnxn
             return objRecords;
         }
 
+        public static bool CheckDuplicateClockInDates(string fileName, string empId)
+        {
+            string sql = "SELECT emp_id, clock_in_date, COUNT(*) FROM tmp_io_records WHERE file_name = '" + fileName + "' AND emp_id = '" + empId + "' GROUP BY emp_id, clock_in_date  HAVING COUNT(*) > 1";
+            DataTable dataTable = LogIn.HR_Connection.GetDataTable(sql);
+            if (dataTable.Rows.Count == 0)
+            {
+                return true;
+            }
+            return false;
+        }
+
+        public static bool CheckDuplicateClockOutDates(string fileName, string empId)
+        {
+            string sql = "SELECT emp_id, clock_out_date, COUNT(*) FROM tmp_io_records WHERE file_name = '" + fileName + "' AND emp_id = '" + empId + "' GROUP BY emp_id, clock_out_date  HAVING COUNT(*) > 1";
+            DataTable dataTable = LogIn.HR_Connection.GetDataTable(sql);
+            if (dataTable.Rows.Count == 0)
+            {
+                return true;
+            }
+            return false;
+        }
+
         public Cls_valid GetErrors(Cls_upload_IO_records_CSV record)
         {
             bool validRec = false;
@@ -298,6 +323,33 @@ namespace cc_attendance.att_cls_trnxn
                                 {
                                     errorMessage = new Cls_valid(ERRORS.INVALID_CLOCK_OUT_TIME.ToString(), '0');
                                     return errorMessage;
+                                }
+                                else
+                                {
+                                    validRec = (Convert.ToDateTime(record.ClockInDate) < (Convert.ToDateTime(record.clockOutDate))) || ((Convert.ToDateTime(record.clockInDate) == Convert.ToDateTime(record.ClockOutDate)) && (TimeSpan.Parse(record.clockInTime) < TimeSpan.Parse(record.clockOutTime)));
+                                    if (!validRec)
+                                    {
+                                        errorMessage = new Cls_valid(ERRORS.INVALID_DURATION.ToString(), '0');
+                                        return errorMessage;
+                                    }
+                                    else
+                                    {
+                                        validRec = CheckDuplicateClockInDates(record.fileName, record.empId);
+                                        if (!validRec)
+                                        {
+                                            errorMessage = new Cls_valid(ERRORS.DUPLICATE_CLOCK_IN_DATES.ToString(), '0');
+                                            return errorMessage;
+                                        }
+                                        else
+                                        {
+                                            validRec = CheckDuplicateClockOutDates(record.fileName, record.empId);
+                                            if (!validRec)
+                                            {
+                                                errorMessage = new Cls_valid(ERRORS.DUPLICATE_CLOCK_OUT_DATES.ToString(), '0');
+                                                return errorMessage;
+                                            }
+                                        }
+                                    }
                                 }
                             }
                         }
