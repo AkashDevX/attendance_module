@@ -129,9 +129,10 @@
     <Reference Include="LogData_Extractor, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
       <ExecutableExtension>.exe</ExecutableExtension>
-      <HintPath>..\..\TextLog_Extractor_v03_dev\TextLog_Extractor\bin\Debug\LogData_Extractor.dll</HintPath>
+      <HintPath>C:\Users\Tharindu\Desktop\missing_dll\LogData_Extractor.dll</HintPath>
     </Reference>
     <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="Riss.Devices, Version=1.0.0.2075, Culture=neutral, processorArchitecture=MSIL" />
     <Reference Include="Settings, Version=1.0.3586.27909, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
       <HintPath>.\Settings.dll</HintPath>
@@ -164,7 +165,7 @@
     </Reference>
     <Reference Include="ZDC2911, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\Attendance ver_7.3_live\cc_TA_download_clxn\ZDC2911\bin\Debug\ZDC2911.dll</HintPath>
+      <HintPath>..\cc_attendance_test\bin\Debug\ZDC2911.dll</HintPath>
     </Reference>
   </ItemGroup>
   <ItemGroup>
@@ -218,6 +219,12 @@
     </Compile>
     <Compile Include="att_frm_master\FrmRosterViewer.Designer.cs">
       <DependentUpon>FrmRosterViewer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_master\frm_dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_master\frm_dashboard.Designer.cs">
+      <DependentUpon>frm_dashboard.cs</DependentUpon>
     </Compile>
     <Compile Include="att_frm_master\Frm_EasyRosterSetup.cs">
       <SubType>Form</SubType>
@@ -494,6 +501,10 @@
     <EmbeddedResource Include="att_frm_master\FrmRosterViewer.resx">
       <SubType>Designer</SubType>
       <DependentUpon>FrmRosterViewer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_master\frm_dashboard.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frm_dashboard.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="att_frm_master\Frm_EasyRosterSetup.resx">
       <SubType>Designer</SubType>

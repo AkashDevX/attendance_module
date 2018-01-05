@@ -474,3 +474,10 @@ F:\sw_bitbucket\cc_attendance_bitbucket\ProgressBar\obj\Debug\ProgressBar.Progre
 F:\sw_bitbucket\cc_attendance_bitbucket\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
 F:\sw_bitbucket\cc_attendance_bitbucket\ProgressBar\obj\Debug\ProgressBar.dll
 F:\sw_bitbucket\cc_attendance_bitbucket\ProgressBar\obj\Debug\ProgressBar.pdb
+E:\Tharindu\Bitbucket\attendance_module\ProgressBar\bin\Debug\ProgressBar.dll
+E:\Tharindu\Bitbucket\attendance_module\ProgressBar\bin\Debug\ProgressBar.pdb
+E:\Tharindu\Bitbucket\attendance_module\ProgressBar\obj\Debug\ResolveAssemblyReference.cache
+E:\Tharindu\Bitbucket\attendance_module\ProgressBar\obj\Debug\ProgressBar.ProgressControl.resources
+E:\Tharindu\Bitbucket\attendance_module\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.Cache
+E:\Tharindu\Bitbucket\attendance_module\ProgressBar\obj\Debug\ProgressBar.dll
+E:\Tharindu\Bitbucket\attendance_module\ProgressBar\obj\Debug\ProgressBar.pdb

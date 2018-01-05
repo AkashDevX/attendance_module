@@ -100,7 +100,11 @@
     <Reference Include="H5H6DOWNLOAD, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
       <SpecificVersion>False</SpecificVersion>
       <ExecutableExtension>.exe</ExecutableExtension>
-      <HintPath>..\..\TandA_Downloader 1.1\TandA_Downloader 1.1\bin\Debug\H5H6DOWNLOAD.exe</HintPath>
+      <HintPath>C:\Users\Tharindu\Desktop\missing_dll\H5H6DOWNLOAD.dll</HintPath>
+    </Reference>
+    <Reference Include="Riss.Devices, Version=1.0.0.2075, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Riss.Devices.dll</HintPath>
     </Reference>
     <Reference Include="Settings, Version=1.0.3586.27909, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
@@ -127,10 +131,7 @@
       <Name>System.XML</Name>
     </Reference>
     <Reference Include="VBNETDLLSample, Version=0.0.0.0, Culture=neutral, processorArchitecture=x86" />
-    <Reference Include="ZDC2911, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
-      <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\Attendance ver_7.3_live\cc_TA_download_clxn\ZDC2911\bin\Debug\ZDC2911.dll</HintPath>
-    </Reference>
+    <Reference Include="ZDC2911, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="App.ico" />

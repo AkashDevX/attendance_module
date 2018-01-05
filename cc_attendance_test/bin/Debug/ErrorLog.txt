@@ -2122,3 +2122,160 @@ The statement has been terminated.
 SQL Stmt : UPDATE m01_00employee SET  dept_id='DEFDEP', desig_id='01', cat_id='SNRMG', emp_name='Mittha Gunsekara', emp_nic_no='19872262345V', epf_no='4566', emp_add1='198/1A Kesbewa Road, Boralesgamuwa',emp_add2='', emp_add3='',emp_add4='', hire_date='2011-03-12 00:00:00',current_salary=1100.00, daily_rate=36.67,active='1', telephone=0, email='emcee@sltnet.lk' ,default_shift='DIR_NMS' , gender='M', imagePath='C:\Documents and Settings\Cyber Concepts\My Documents\dayjump.JPG',prmState='0', obEPF8P ='0.00', obEPF12P ='0.00', obETF ='0.00', acc_code = '12345678901234567890', bank_code ='SMP', branch_name ='Wellw', pymt_mode ='BNK' WHERE emp_id='0000000001'
 
 
+9/13/2017  8:52 AM
+Error : Column names in each table must be unique. Column name 'str_fld01' in table 'm01_00employee' is specified more than once.
+SQL Stmt : ALTER TABLE m01_00employee ADD str_fld01 VARCHAR(50)
+
+
+9/13/2017  9:33 AM
+Error : Incorrect syntax near the keyword 'WHERE'.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='VAVUNIYA', desig_id='CN', cat_id='ST', emp_name='K.Sivasubramaniam', emp_nic_no='582787652V', epf_no='000022', emp_add1='',emp_add2='', emp_add3='',emp_add4='', hire_date='10/1/1985 12:00:00 AM',current_salary=19800.00, daily_rate=660.00,active='1', telephone=0, email='' ,default_shift='ST_NMS' , gender='M', imagePath='',prmState='1', obEPF8P ='1584.00', obEPF12P ='2376.00', obETF ='594.00', acc_code = '', bank_code ='', branch_name ='', pymt_mode ='CSH', str_fld01 = '', str_fld02 = '', str_fld03 = '', str_fld04 = '', WHERE emp_id='000000000022'
+
+
+9/13/2017  9:33 AM
+Error : Incorrect syntax near the keyword 'WHERE'.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='VAVUNIYA', desig_id='CN', cat_id='ST', emp_name='K.Sivasubramaniam', emp_nic_no='582787652V', epf_no='000022', emp_add1='',emp_add2='', emp_add3='',emp_add4='', hire_date='10/1/1985 12:00:00 AM',current_salary=19800.00, daily_rate=660.00,active='1', telephone=0, email='' ,default_shift='ST_NMS' , gender='M', imagePath='',prmState='1', obEPF8P ='1584.00', obEPF12P ='2376.00', obETF ='594.00', acc_code = '', bank_code ='', branch_name ='', pymt_mode ='CSH', str_fld01 = '', str_fld02 = '', str_fld03 = '', str_fld04 = '', WHERE emp_id='000000000022'
+
+
+9/13/2017  9:33 AM
+Error : Incorrect syntax near the keyword 'WHERE'.
+SQL Stmt : UPDATE m01_00employee SET  dept_id='VAVUNIYA', desig_id='CN', cat_id='ST', emp_name='K.Sivasubramaniam', emp_nic_no='582787652V', epf_no='000022', emp_add1='',emp_add2='', emp_add3='',emp_add4='', hire_date='10/1/1985 12:00:00 AM',current_salary=19800.00, daily_rate=660.00,active='1', telephone=0, email='' ,default_shift='ST_NMS' , gender='M', imagePath='',prmState='1', obEPF8P ='1584.00', obEPF12P ='2376.00', obETF ='594.00', acc_code = '', bank_code ='', branch_name ='', pymt_mode ='CSH', str_fld01 = 'Sinhala', str_fld02 = '', str_fld03 = '', str_fld04 = '', WHERE emp_id='000000000022'
+
+
+9/13/2017  11:32 AM
+Error : Invalid object name 'Employee'.
+SQL Stmt : DELETE Employee WHERE emp_id='000009999999'
+
+
+9/13/2017  11:32 AM
+Error : Invalid object name 'Employee'.
+SQL Stmt : DELETE Employee WHERE emp_id='000000999999'
+
+
+9/13/2017  11:36 AM
+Error : Invalid object name 'Employee'.
+SQL Stmt : DELETE Employee WHERE emp_id='000000999999'
+
+
+9/13/2017  11:37 AM
+Error : Invalid object name 'Employee'.
+SQL Stmt : DELETE Employee WHERE emp_id='000000999999'
+
+
+9/13/2017  11:38 AM
+Error : Invalid object name 'Employee'.
+SQL Stmt : DELETE Employee WHERE emp_id='000000000444'
+
+
+9/13/2017  11:39 AM
+Error : Invalid object name 'Employee'.
+SQL Stmt : DELETE Employee WHERE emp_id='000000999999'
+
+
+9/20/2017  8:23 AM
+Error : Invalid column name 'str_fld02'.
+Invalid column name 'str_fld03'.
+Invalid column name 'str_fld04'.
+SQL Stmt : UPDATE m01_00employee SET str_fld01 = 'Sinhala', str_fld02 = '', str_fld03 = '', str_fld04 = ''WHERE emp_id = '000000000022'
+
+
+9/20/2017  11:23 AM
+Error : Incorrect syntax near ','.
+SQL Stmt : UPDATE m01_00employee SET str_fld01 = Sinhala, , dt_fld01 = Wednesday, September 20, 2017, WHERE emp_id = '000000000022'
+
+
+9/20/2017  11:35 AM
+Error : Conversion failed when converting date and/or time from character string.
+SQL Stmt : UPDATE m01_00employee SET str_fld01 = 'Sinhala', dt_fld01 = 'Wednesday, September 20, 2017', str_fld02 = 'Sri Lankan' WHERE emp_id = '000000000022'
+
+
+9/20/2017  2:48 PM
+Error : Invalid object name 'Employee'.
+SQL Stmt : DELETE Employee WHERE emp_id='000009999999'
+
+
+9/20/2017  4:47 PM
+Error : Invalid object name 'Employee'.
+SQL Stmt : DELETE Employee WHERE emp_id='252525252525'
+
+
+9/20/2017  4:47 PM
+Error : Invalid object name 'Employee'.
+SQL Stmt : DELETE Employee WHERE emp_id='323232323232'
+
+
+9/20/2017  4:47 PM
+Error : Invalid object name 'Employee'.
+SQL Stmt : DELETE Employee WHERE emp_id='565656565656'
+
+
+9/20/2017  4:48 PM
+Error : Invalid object name 'Employee'.
+SQL Stmt : DELETE Employee WHERE emp_id='000999999999'
+
+
+9/21/2017  1:25 PM
+Error : Incorrect syntax near the keyword 'WHERE'.
+SQL Stmt : UPDATE m01_00employee SET  WHERE emp_id = '000000000022'
+
+
+11/15/2017  2:00 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000001','11/15/2017 12:00:00 AM','11:34','11/15/2017 12:00:00 AM','00:00','0','AC12120171115',10874)
+
+
+11/15/2017  2:00 PM
+Error : The conversion of a varchar data type to a datetime data type resulted in an out-of-range value.
+The statement has been terminated.
+SQL Stmt : UPDATE t00_00download_hdr SET downl_date ='1/1/0001 12:00:00 AM' WHERE downl_id ='AC12120171115'
+
+
+11/15/2017  2:04 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000001','11/15/2017 12:00:00 AM','11:34','11/15/2017 12:00:00 AM','00:00','0','AC12120171115',10874)
+
+
+11/15/2017  2:04 PM
+Error : The conversion of a varchar data type to a datetime data type resulted in an out-of-range value.
+The statement has been terminated.
+SQL Stmt : UPDATE t00_00download_hdr SET downl_date ='1/1/0001 12:00:00 AM' WHERE downl_id ='AC12120171115'
+
+
+11/15/2017  2:04 PM
+Error : String or binary data would be truncated.
+The statement has been terminated.
+SQL Stmt : INSERT INTO t00_01attendance_raw_data(emp_id, clock_in_date, clock_in_time, clock_out_date, clock_out_time, confirmed, downl_id, record_seq)values('000000000001','11/15/2017 12:00:00 AM','11:34','11/15/2017 12:00:00 AM','00:00','0','DCJL20171115',10874)
+
+
+11/15/2017  2:04 PM
+Error : The conversion of a varchar data type to a datetime data type resulted in an out-of-range value.
+The statement has been terminated.
+SQL Stmt : UPDATE t00_00download_hdr SET downl_date ='1/1/0001 12:00:00 AM' WHERE downl_id ='DCJL20171115'
+
+
+11/15/2017  2:04 PM
+Error : The conversion of a varchar data type to a datetime data type resulted in an out-of-range value.
+The statement has been terminated.
+SQL Stmt : UPDATE t00_00download_hdr SET downl_date ='1/1/0001 12:00:00 AM' WHERE downl_id ='DCJL20171115'
+
+
+11/15/2017  2:04 PM
+Error : The conversion of a varchar data type to a datetime data type resulted in an out-of-range value.
+The statement has been terminated.
+SQL Stmt : UPDATE t00_00download_hdr SET downl_date ='1/1/0001 12:00:00 AM' WHERE downl_id ='DCJL20171115'
+
+
+11/15/2017  2:04 PM
+Error : The conversion of a varchar data type to a datetime data type resulted in an out-of-range value.
+The statement has been terminated.
+SQL Stmt : UPDATE t00_00download_hdr SET downl_date ='1/1/0001 12:00:00 AM' WHERE downl_id ='DCJL20171115'
+
+
+11/15/2017  2:04 PM
+Error : The conversion of a varchar data type to a datetime data type resulted in an out-of-range value.
+The statement has been terminated.
+SQL Stmt : UPDATE t00_00download_hdr SET downl_date ='1/1/0001 12:00:00 AM' WHERE downl_id ='DCJL20171115'
+
+

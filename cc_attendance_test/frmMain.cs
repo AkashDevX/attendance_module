@@ -1542,11 +1542,7 @@ namespace cc_attendance_test
 
         private void AC121_Click(object sender, EventArgs e)
         {
-            //ZDC2911.frmDownloadAttendance_ZDC2911 frm_dnld = new frmDownloadAttendance_ZDC2911();
-            //frm_dnld.MdiParent = this;
-            //frm_dnld.Show();
-
-            ZDC2911.frmDownloadAttendance frm_dnld = new ZDC2911.frmDownloadAttendance();
+            ZDC2911.frmDownloadAttendance_ZDC2911 frm_dnld = new frmDownloadAttendance_ZDC2911();
             frm_dnld.MdiParent = this;
             frm_dnld.Show();
         }
