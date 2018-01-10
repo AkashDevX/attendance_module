@@ -52,7 +52,7 @@ namespace cc_attendance.att_frm_master
             Trnxn = new DBTransaction(LogIn.HR_Connection);
             s = new Cls_Salary();
             allow_sal_edit = s.allow_sal_edit();
-            
+
 
             init();
         }
@@ -374,12 +374,14 @@ namespace cc_attendance.att_frm_master
         {
             Passvariables();
             bool trn_type = FormMode == "NEW";
+            int otherControlCount = OtherControlCount();
             if (obj_frm.Valid(trn_type) && valid_userfields())
             {
                 if (trn_type)
                 {
                     obj_frm.Insert(Trnxn);
-                    UpdateUserDefinedData();
+                    if (otherControlCount > 0)    //updated
+                    { UpdateUserDefinedData(); }
                 }
                 else
                 {
@@ -401,7 +403,8 @@ namespace cc_attendance.att_frm_master
                         + "WHERE emp_id='" + obj_frm._Code + "'";
                     Console.WriteLine(sql);
                     obj_frm.Update(sql, Trnxn);
-                    UpdateUserDefinedData();
+                    if (otherControlCount > 0) //updated
+                    { UpdateUserDefinedData(); }
                 }
 
 
@@ -484,7 +487,7 @@ namespace cc_attendance.att_frm_master
                         sql += ", ";
                     }
                     i++;
-                } 
+                }
             }
             sql += " WHERE emp_id = '" + obj_frm._Code + "'";
             Console.WriteLine(sql);
@@ -919,6 +922,7 @@ namespace cc_attendance.att_frm_master
 
         private void btnBrowse_Click(object sender, EventArgs e)
         {
+            Console.WriteLine("Clicked");
             OpenFileDialog _opg = new OpenFileDialog();
             _opg.Filter = "JPG|*.jpg|GIF|*.gif|PNG|*.png|BMP|*.bmp";
             if (DialogResult.OK == _opg.ShowDialog())
@@ -1111,5 +1115,22 @@ namespace cc_attendance.att_frm_master
                 rdo_female.Checked = false; rdo_male.Checked = false;
             }
         }
+
+        private void toolBar1_ButtonClick_1(object sender, ToolBarButtonClickEventArgs e)
+        {
+
+        }
+
+        private void pnl_other_controls_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void btnSave_Click_1(object sender, EventArgs e)
+        {
+
+        }
+
+
     }
 }

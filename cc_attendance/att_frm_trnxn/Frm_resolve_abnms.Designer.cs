@@ -50,6 +50,7 @@ namespace cc_attendance.att_frm_trnxn
             this.txt_emp_name = new System.Windows.Forms.TextBox();
             this.txt_seq = new System.Windows.Forms.TextBox();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
+            this.btn_Chn_InOut = new System.Windows.Forms.Button();
             this.btn_selall = new System.Windows.Forms.Button();
             this.btn_acpt = new System.Windows.Forms.Button();
             this.btn_ch_in = new System.Windows.Forms.Button();
@@ -290,6 +291,7 @@ namespace cc_attendance.att_frm_trnxn
             // 
             // groupBox2
             // 
+            this.groupBox2.Controls.Add(this.btn_Chn_InOut);
             this.groupBox2.Controls.Add(this.btn_selall);
             this.groupBox2.Controls.Add(this.btn_acpt);
             this.groupBox2.Controls.Add(this.btn_ch_in);
@@ -306,6 +308,17 @@ namespace cc_attendance.att_frm_trnxn
             this.groupBox2.TabIndex = 6;
             this.groupBox2.TabStop = false;
             this.groupBox2.Text = "Action";
+            // 
+            // btn_Chn_InOut
+            // 
+            this.btn_Chn_InOut.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btn_Chn_InOut.Location = new System.Drawing.Point(255, 19);
+            this.btn_Chn_InOut.Name = "btn_Chn_InOut";
+            this.btn_Chn_InOut.Size = new System.Drawing.Size(103, 23);
+            this.btn_Chn_InOut.TabIndex = 11;
+            this.btn_Chn_InOut.Text = "Change In\\ Out";
+            this.btn_Chn_InOut.UseVisualStyleBackColor = true;
+            this.btn_Chn_InOut.Click += new System.EventHandler(this.button1_Click);
             // 
             // btn_selall
             // 
@@ -338,6 +351,7 @@ namespace cc_attendance.att_frm_trnxn
             this.btn_ch_in.TabIndex = 7;
             this.btn_ch_in.Text = "Change in";
             this.btn_ch_in.UseVisualStyleBackColor = true;
+            this.btn_ch_in.Visible = false;
             this.btn_ch_in.Click += new System.EventHandler(this.btn_ch_in_Click);
             // 
             // btn_quikad
@@ -404,6 +418,7 @@ namespace cc_attendance.att_frm_trnxn
             this.btn_ch_out.TabIndex = 1;
             this.btn_ch_out.Text = "Change out";
             this.btn_ch_out.UseVisualStyleBackColor = true;
+            this.btn_ch_out.Visible = false;
             this.btn_ch_out.Click += new System.EventHandler(this.btn_ch_out_Click);
             // 
             // btn_ch_rule
@@ -527,5 +542,6 @@ namespace cc_attendance.att_frm_trnxn
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.TextBox txt_emp_ids;
+        private System.Windows.Forms.Button btn_Chn_InOut;
     }
 }

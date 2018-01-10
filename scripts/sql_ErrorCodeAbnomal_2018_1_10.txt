@@ -1,0 +1,5 @@
+INSERT INTO dbo.ss_errors
+        ( ErrorID, ErrorDescription )
+VALUES  ( 'ABNREC', -- ErrorID - varchar(10)
+          'Abnormalities for Selected Records are Not Rectified!'  -- ErrorDescription - varchar(100)
+          )

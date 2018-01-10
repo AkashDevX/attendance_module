@@ -55,7 +55,7 @@ namespace cc_attendance.att_frm_trnxn
         #endregion
 
         #region Private Methods
-      
+
         void SetDataSet()
         {
             ds.Tables.Clear();
@@ -70,10 +70,10 @@ namespace cc_attendance.att_frm_trnxn
             ds.Tables["tbl_abm"].Columns.Add("out_time", typeof(string));
             ds.Tables["tbl_abm"].Columns.Add("wrk_rule", typeof(string));
             ds.Tables["tbl_abm"].Columns.Add("abnormality", typeof(string));
-            ds.Tables["tbl_abm"].Columns.Add("wrk_ruleid", typeof(string)); 
+            ds.Tables["tbl_abm"].Columns.Add("wrk_ruleid", typeof(string));
             ds.Tables["tbl_abm"].Columns.Add("downloadid", typeof(string));
         }
-      
+
         void InitializeGrid()
         {
             SetDataSet();
@@ -147,8 +147,8 @@ namespace cc_attendance.att_frm_trnxn
 
             //out time
             dg_text = new DataGridViewTextBoxColumn();
-            dg_text.HeaderText =  "Out Time";
-            dg_text.DataPropertyName =  "out_time";
+            dg_text.HeaderText = "Out Time";
+            dg_text.DataPropertyName = "out_time";
             dg_text.DisplayIndex = seq;
             dg_text.ReadOnly = true;
             dg_text.Width = 55;
@@ -163,7 +163,7 @@ namespace cc_attendance.att_frm_trnxn
             dg_text.ReadOnly = true;
             dg_abnmgrid.Columns.Add(dg_text);
             seq++;
-            
+
             //work rule
             dg_text = new DataGridViewTextBoxColumn();
             dg_text.HeaderText = "Work rule";
@@ -172,8 +172,6 @@ namespace cc_attendance.att_frm_trnxn
             dg_text.ReadOnly = true;
             dg_abnmgrid.Columns.Add(dg_text);
             seq++;
-
-           
 
             //work rule id
             dg_text = new DataGridViewTextBoxColumn();
@@ -192,16 +190,16 @@ namespace cc_attendance.att_frm_trnxn
             dg_text.ReadOnly = true;
             dg_abnmgrid.Columns.Add(dg_text);
             seq++;
-            
+
             ds.Tables["tbl_abm"].Clear();
             dg_abnmgrid.DataSource = ds.Tables["tbl_abm"];
         }
-  
+
         void LoadDataToGrid(bool is_no_abm)
         {
-            
+
             UnlockActionControls(false);
-            Cls_Att_Rec_Transit[] c_at =null;
+            Cls_Att_Rec_Transit[] c_at = null;
             if (cmb_department.SelectedIndex > -1)
             {
                 _dept_id = ((Cls_Department)cmb_department.SelectedItem)._Code;
@@ -214,11 +212,11 @@ namespace cc_attendance.att_frm_trnxn
             else
             {
                 // c_at =Cls_Att_Rec_Transit.getAllRecordsByEmpId(((cls_employee)cmb_empname.SelectedItem)._Code,mstr_abnm);
-               
+
                 #region 2011-04-06
 
-              
-                if(((cls_abnormalities)cmb_abtype.SelectedItem)._Code=="ALL")
+
+                if (((cls_abnormalities)cmb_abtype.SelectedItem)._Code == "ALL")
                 {
                     c_at = Cls_Att_Rec_Transit.getAllAbnmByEmployee(((cls_employee)cmb_empname.SelectedItem)._Code);
                 }
@@ -227,7 +225,7 @@ namespace cc_attendance.att_frm_trnxn
                     c_at = Cls_Att_Rec_Transit.getAllRecordsByEmpId(((cls_employee)cmb_empname.SelectedItem)._Code, mstr_abnm);
                 }
 
-             
+
                 #endregion 2011-04-06
             }
             int row_no = 0; ds.Tables["tbl_abm"].Clear();
@@ -261,15 +259,19 @@ namespace cc_attendance.att_frm_trnxn
             else
             {
                 if (is_no_abm) { MessageBox.Show("No more records found for this employee"); }
-                else 
-                { 
+                else
+                {
                     MessageBox.Show("No more records found for this abnormality");
-                    if (mstr_abnm == "NOEMP") { LoadWorkRules(); }
-                    
+                    if (mstr_abnm == "NOEMP")
+                    {
+                        LoadWorkRules();   ///updated
+                        UnlockActionControls(true);
+                    }
+
                 }
             }
         }
-    
+
         void ClearControls()
         {
             cmb_abtype.Text = "";
@@ -284,17 +286,17 @@ namespace cc_attendance.att_frm_trnxn
             cmb_department.SelectedIndex = -1;
             btn_save.Text = "Save";
         }
-     
+
         void ClearTextboxes()
         {
             txt_emp_name.Clear();
             txt_indate.Clear();
             txt_intime.Clear();
             txt_outdate.Clear();
-            
+
             dtp_indate.Value = DateTime.Today;
             dtp_out.Value = DateTime.Today;
-            
+
             txt_outtime.Clear();
             txt_seq.Clear();
             cmb_wrkrule.SelectedIndex = -1;
@@ -306,7 +308,8 @@ namespace cc_attendance.att_frm_trnxn
         {
             cmb_department.Items.Clear();
             Cls_Department[] my_depts = Cls_Department.AllGetDepartments();
-            if (my_depts.Length > -1){
+            if (my_depts.Length > -1)
+            {
                 cmb_department.Items.AddRange(my_depts);
                 cmb_department.ValueMember = "_Code";
                 cmb_department.DisplayMember = "_Description";
@@ -319,7 +322,7 @@ namespace cc_attendance.att_frm_trnxn
             cmb_empname.Items.Clear();
             cmb_abtype.Items.Clear();
             string[] abs_type = new string[3] { "ALL", "NOEMP", "NWRKRL" };
-            cls_abnormalities[] abs = cls_abnormalities.getSelectedAbnorrmilities(abs_type); 
+            cls_abnormalities[] abs = cls_abnormalities.getSelectedAbnorrmilities(abs_type);
             //cls_abnormalities[] abs = cls_abnormalities.get_analysed_abnormalities();
             if (abs != null)
             {
@@ -329,9 +332,9 @@ namespace cc_attendance.att_frm_trnxn
             }
 
             LoadWorkRules();
-            
+
         }
-   
+
         void LoadWorkRules()
         {
             cmb_wrkrule.Items.Clear();
@@ -339,7 +342,7 @@ namespace cc_attendance.att_frm_trnxn
             cmb_wrkrule.DisplayMember = "_Description";
             cmb_wrkrule.ValueMember = "_Code";
         }
-    
+
         void LoadShifts()
         {
             cmb_wrkrule.Items.Clear();
@@ -348,16 +351,16 @@ namespace cc_attendance.att_frm_trnxn
             cmb_wrkrule.ValueMember = "_Code";
 
         }
-   
+
         void UnlockControls(bool unlock)
         {
             txt_seq.ReadOnly = !unlock;
             txt_emp_name.ReadOnly = !unlock;
             dtp_indate.Enabled = unlock;
-            
+
             txt_intime.ReadOnly = !unlock;
             dtp_out.Enabled = unlock;
-            
+
             txt_outtime.ReadOnly = !unlock;
             cmb_wrkrule.Enabled = unlock;
             btn_save.Enabled = unlock;
@@ -378,7 +381,8 @@ namespace cc_attendance.att_frm_trnxn
             btn_quikad.Enabled = unlock;
             btn_acpt.Enabled = unlock && !grid_has_nullseq();
             btn_selall.Enabled = unlock;
-
+            //////edited
+            btn_Chn_InOut.Enabled = unlock;
         }
 
         private bool grid_has_nullseq()
@@ -391,39 +395,39 @@ namespace cc_attendance.att_frm_trnxn
             }
             return mbl_hasnull;
         }
-    
+
         private bool GetCurrentRow()
         {
             mstr_current_row = 0;
             int row_seq = 0; int sel_rows = 0;
             bool is_selected = false;
-            foreach(DataRow row in ds.Tables["tbl_abm"].Rows)
+            foreach (DataRow row in ds.Tables["tbl_abm"].Rows)
             {
                 if (bool.Parse(row["select"].ToString()) == true && row["select"].ToString().Trim().Length > 0)
                 {
                     sel_rows++;
-                    if (sel_rows>1) 
+                    if (sel_rows > 1)
                     {
-                        MessageBox.Show("Please select only one record for this operation", "Invalid Selection", MessageBoxButtons.OK, MessageBoxIcon.Error); break; 
+                        MessageBox.Show("Please select only one record for this operation", "Invalid Selection", MessageBoxButtons.OK, MessageBoxIcon.Error); break;
                     }
-                    mstr_current_row = row_seq; 
+                    mstr_current_row = row_seq;
                 }
                 row_seq++;
             }
-            if (sel_rows == 1 && mstr_active_button != "remove"){ SetDataToTextBoxes(); is_selected = true; }
+            if (sel_rows == 1 && mstr_active_button != "remove") { SetDataToTextBoxes(); is_selected = true; }
             else if (sel_rows == 0) { MessageBox.Show("Please select a record for transaction", "Invalid Selection", MessageBoxButtons.OK, MessageBoxIcon.Error); }
-            
+
             return is_selected;
         }
-   
+
         void SetDataToTextBoxes()
         {
-            txt_seq.Text=ds.Tables["tbl_abm"].Rows[mstr_current_row]["sequence"].ToString();
+            txt_seq.Text = ds.Tables["tbl_abm"].Rows[mstr_current_row]["sequence"].ToString();
             txt_emp_name.Text = ds.Tables["tbl_abm"].Rows[mstr_current_row]["name"].ToString();
-            
+
             txt_indate.Text = DateTime.Parse(ds.Tables["tbl_abm"].Rows[mstr_current_row]["in_date"].ToString()).Date.ToLongDateString();
-            txt_outdate.Text =DateTime.Parse(ds.Tables["tbl_abm"].Rows[mstr_current_row]["out_date"].ToString()).Date.ToLongDateString();
-            
+            txt_outdate.Text = DateTime.Parse(ds.Tables["tbl_abm"].Rows[mstr_current_row]["out_date"].ToString()).Date.ToLongDateString();
+
             dtp_indate.Value = DateTime.Parse(ds.Tables["tbl_abm"].Rows[mstr_current_row]["in_date"].ToString()).Date;
             txt_intime.Text = ds.Tables["tbl_abm"].Rows[mstr_current_row]["in_time"].ToString();
 
@@ -435,9 +439,9 @@ namespace cc_attendance.att_frm_trnxn
             }
             dtp_out.Value = tmp_date.Date;
             txt_outtime.Text = ds.Tables["tbl_abm"].Rows[mstr_current_row]["out_time"].ToString();
-            if (mstr_active_button == "ch_out" && dtp_out.Value.Year < DateTime.Today.Year -1) 
+            if (mstr_active_button == "ch_out" && dtp_out.Value.Year < DateTime.Today.Year - 1)
             { dtp_out.Value = DateTime.Parse(ds.Tables["tbl_abm"].Rows[mstr_current_row]["in_date"].ToString()); }
-            
+
             if (mstr_active_button == "ins_in")
             {
                 dtp_out.Value = DateTime.Parse(ds.Tables["tbl_abm"].Rows[mstr_current_row]["in_date"].ToString());
@@ -448,22 +452,22 @@ namespace cc_attendance.att_frm_trnxn
             UnlockActionControls(false);
             btn_save.Enabled = true;
         }
-     
+
         void select_workrule()
         {
-                int i = 0; cmb_wrkrule.SelectedIndex = -1;
-                foreach (Cls_WorkRule wrk in cmb_wrkrule.Items)
+            int i = 0; cmb_wrkrule.SelectedIndex = -1;
+            foreach (Cls_WorkRule wrk in cmb_wrkrule.Items)
+            {
+                if (wrk._Code == ds.Tables["tbl_abm"].Rows[mstr_current_row]["wrk_ruleid"].ToString())
                 {
-                    if (wrk._Code == ds.Tables["tbl_abm"].Rows[mstr_current_row]["wrk_ruleid"].ToString())
-                    {
-                        cmb_wrkrule.SelectedIndex = i;
-                        return;
-                    }
-                    else { i++; }
+                    cmb_wrkrule.SelectedIndex = i;
+                    return;
                 }
-            
+                else { i++; }
+            }
+
         }
-    
+
         private bool ExecuteTransaction(Cls_Attendance_record c_rec, string success, string failure)
         {
             bool updated = c_rec._Dbtrnx.executeTrnxn();
@@ -471,7 +475,7 @@ namespace cc_attendance.att_frm_trnxn
             {
                 cls_Error.ErrorMrssageBox(success, "Successful", MessageBoxButtons.OK, MessageBoxIcon.Information, LogIn.HR_Connection);
                 ds.Tables["tbl_abm"].Clear();
-                if(cmb_empname.SelectedIndex ==-1)
+                if (cmb_empname.SelectedIndex == -1)
                 { LoadDataToGrid(false); }
                 else { LoadDataToGrid(true); }
                 ClearTextboxes();
@@ -483,8 +487,8 @@ namespace cc_attendance.att_frm_trnxn
             }
             return updated;
         }
-     
-#endregion
+
+        #endregion
 
         private void Frm_resolve_abnms_Load(object sender, EventArgs e)
         {
@@ -492,7 +496,7 @@ namespace cc_attendance.att_frm_trnxn
             LoadCombos();
             UnlockActionControls(false);
         }
-   
+
         private void cmb_abtype_SelectedIndexChanged(object sender, EventArgs e)
         {
             bool reset = true;
@@ -513,7 +517,10 @@ namespace cc_attendance.att_frm_trnxn
                 if (cmb_abtype.SelectedIndex != -1)
                 {
                     mstr_abnm = ((cls_abnormalities)cmb_abtype.SelectedItem)._Code;
-                    if (mstr_abnm == "NOEMP") { LoadShifts(); }
+                    if (mstr_abnm == "NOEMP")
+                    {
+                        LoadShifts();
+                    }
                     if (mstr_abnm != "NWRKRL" && mstr_abnm != "NOEMP")
                     {
                         cmb_empname.Enabled = true;
@@ -550,7 +557,7 @@ namespace cc_attendance.att_frm_trnxn
             }
             txt_emp_ids.Focus();
         }
- 
+
         private void load_emp_forab()
         {
             cmb_empname.Items.Clear();
@@ -574,7 +581,7 @@ namespace cc_attendance.att_frm_trnxn
                 cmb_empname.Enabled = false;
             }
         }
-    
+
         private void cmb_empname_SelectedIndexChanged(object sender, EventArgs e)
         {
             if (cmb_empname.SelectedIndex != -1)
@@ -584,7 +591,7 @@ namespace cc_attendance.att_frm_trnxn
             }
 
         }
-    
+
         private void btn_cancel_Click(object sender, EventArgs e)
         {
             ClearTextboxes();
@@ -592,7 +599,7 @@ namespace cc_attendance.att_frm_trnxn
             UnlockActionControls(true);
             set_control_access();
         }
-      
+
         private void btn_ch_rule_Click(object sender, EventArgs e)
         {
             mstr_active_button = "ch_rule";
@@ -601,10 +608,10 @@ namespace cc_attendance.att_frm_trnxn
                 cmb_wrkrule.Enabled = true;
             }
         }
-     
+
         private void btn_ch_out_Click(object sender, EventArgs e)
         {
-            mstr_active_button = "ch_out"; 
+            mstr_active_button = "ch_out";
             if (GetCurrentRow())
             {
                 txt_outdate.ReadOnly = false;
@@ -612,10 +619,10 @@ namespace cc_attendance.att_frm_trnxn
                 dtp_out.Enabled = true;
             }
         }
-     
+
         private void btn_ins_out_Click(object sender, EventArgs e)
         {
-            mstr_active_button = "ins_out"; 
+            mstr_active_button = "ins_out";
             if (GetCurrentRow())
             {
                 if (mstr_current_row != dg_abnmgrid.Rows.Count - 1)
@@ -631,7 +638,7 @@ namespace cc_attendance.att_frm_trnxn
                 }
             }
         }
-        
+
         private void btn_remove_Click(object sender, EventArgs e)
         {
             #region remove
@@ -644,12 +651,12 @@ namespace cc_attendance.att_frm_trnxn
                 c_rec._Dbtrnx = this._Trnxn;
                 mstr_current_row = 0;
 
-               // update_data();
+                // update_data();
                 addtotransaction(false, 0, ds.Tables["tbl_abm"].Rows.Count);//do not change position.db should be updated before deleting.otherwise row not found.           
-                
+
                 foreach (DataRow row in ds.Tables["tbl_abm"].Rows)
                 {
-                    if (row["select"].ToString().Trim().Length > 0 && bool.Parse(row["select"].ToString()) == true )
+                    if (row["select"].ToString().Trim().Length > 0 && bool.Parse(row["select"].ToString()) == true)
                     {
                         if (ds.Tables["tbl_abm"].Rows[mstr_current_row]["sequence"].ToString().Trim().Length > 0)
                         {
@@ -657,30 +664,29 @@ namespace cc_attendance.att_frm_trnxn
                             c_rec.DeleteAttendanceRec();
                             row["select"] = false;
                         }
-                        
+
                     }
                     mstr_current_row++;
-                }                
-                ExecuteTransaction(c_rec, "TRTDS","TRDU");
+                }
+                ExecuteTransaction(c_rec, "TRTDS", "TRDU");
             }
             btn_cancel.Enabled = true;
             btn_exit.Enabled = true;
             #endregion
         }
-        
+
         private void btn_save_Click(object sender, EventArgs e)
         {
-           
-           string error_code=""; string error_string = "";
-            if(valid_settings(out error_string, out error_code))
+            string error_code = ""; string error_string = "";
+            if (valid_settings(out error_string, out error_code))
             {
-                #region Save Button Methods  
+                #region Save Button Methods
                 string sql = "";
                 UnlockActionControls(false);
                 btn_cancel.Enabled = false;
                 btn_exit.Enabled = false;
                 btn_clear.Enabled = false;
-                
+
                 Cls_Attendance_record c_rec = new Cls_Attendance_record();
                 c_rec._Dbtrnx = this._Trnxn;
 
@@ -688,23 +694,23 @@ namespace cc_attendance.att_frm_trnxn
                 {
                     #region ch_rule
                     cmb_wrkrule.Enabled = true;
-                    
+
                     //insert the work rule to the grid and update the roster. 
                     ds.Tables["tbl_abm"].Rows[mstr_current_row]["wrk_rule"] = ((Cls_WorkRule)cmb_wrkrule.SelectedItem)._Description;
                     ds.Tables["tbl_abm"].Rows[mstr_current_row]["wrk_ruleid"] = ((Cls_WorkRule)cmb_wrkrule.SelectedItem)._Code;
                     ds.Tables["tbl_abm"].Rows[mstr_current_row]["select"] = false;
 
                     ds.AcceptChanges();
-                    
+
                     sql = "SELECT * FROM t01_02roster WHERE emp_id ='" + ds.Tables["tbl_abm"].Rows[mstr_current_row]["emp_id"].ToString() + "'";
                     sql += " AND ros_date ='" + dtp_indate.Value + "'";
                     DataTable dt = LogIn.HR_Connection.GetDataTable(sql);
-                    if (dt.Rows.Count==0)
+                    if (dt.Rows.Count == 0)
                     {
                         sql = "INSERT INTO t01_02roster(emp_id, ros_date,work_rule) "
                               + "VALUES('" + ds.Tables["tbl_abm"].Rows[mstr_current_row]["emp_id"].ToString()
                               + "', '" + dtp_indate.Value + "','" + ((Cls_WorkRule)cmb_wrkrule.SelectedItem)._Code + "')";
-                        c_rec._Dbtrnx.addSqlstmt(sql); 
+                        c_rec._Dbtrnx.addSqlstmt(sql);
                         //ExecuteTransaction(c_rec, "TRTSS", "TRSU");
                     }
                     addtotransaction(false, mstr_current_row, 1);
@@ -718,15 +724,6 @@ namespace cc_attendance.att_frm_trnxn
 
                     ds.Tables["tbl_abm"].Rows[mstr_current_row]["out_date"] = dtp_out.Value;
                     ds.Tables["tbl_abm"].Rows[mstr_current_row]["out_time"] = txt_outtime.Text;
-                    ds.Tables["tbl_abm"].Rows[mstr_current_row]["select"] = false;
-                    ds.AcceptChanges();
-                    addtotransaction(false, mstr_current_row, 1);
-                    ExecuteTransaction(c_rec, "TRTSS", "TRSU");
-                    #endregion
-                }
-                else if (mstr_active_button == "ch_in")
-                {
-                    #region ch_in
                     ds.Tables["tbl_abm"].Rows[mstr_current_row]["in_date"] = dtp_indate.Value;
                     ds.Tables["tbl_abm"].Rows[mstr_current_row]["in_time"] = txt_intime.Text;
                     ds.Tables["tbl_abm"].Rows[mstr_current_row]["select"] = false;
@@ -735,6 +732,17 @@ namespace cc_attendance.att_frm_trnxn
                     ExecuteTransaction(c_rec, "TRTSS", "TRSU");
                     #endregion
                 }
+                /*   else if (mstr_active_button == "ch_in")
+                   {
+                       #region ch_in
+                       ds.Tables["tbl_abm"].Rows[mstr_current_row]["in_date"] = dtp_indate.Value;
+                       ds.Tables["tbl_abm"].Rows[mstr_current_row]["in_time"] = txt_intime.Text;
+                       ds.Tables["tbl_abm"].Rows[mstr_current_row]["select"] = false;
+                       ds.AcceptChanges();
+                       addtotransaction(false, mstr_current_row, 1);
+                       ExecuteTransaction(c_rec, "TRTSS", "TRSU");
+                       #endregion
+                   }       */
                 else if (mstr_active_button == "quick_add")
                 {
                     #region     quick add employee
@@ -742,14 +750,14 @@ namespace cc_attendance.att_frm_trnxn
                     string temp_empid = ds.Tables["tbl_abm"].Rows[mstr_current_row]["emp_id"].ToString();
                     temp_empid = Cls_attn_utility_methods.convert_empid_format(temp_empid);
                     // insert the record to the attendance db
-                    sql = "INSERT INTO m01_00employee (emp_id,emp_name,default_shift,dept_id,active,prmState) VALUES ('" + temp_empid + "'"
-                        + ",'" + txt_emp_name.Text + "','" + ((Cls_Shift)cmb_wrkrule.SelectedItem)._Code + "','DEFDEP','1','0')";
+                    sql = "INSERT INTO m01_00employee (emp_id,emp_name,default_shift,dept_id,active,prmState) VALUES ('" + temp_empid + "'" + ",'" + txt_emp_name.Text + "','" + ((Cls_Shift)cmb_wrkrule.SelectedItem)._Code + "','DEFDEP','1','0')";
                     c_rec._Dbtrnx.addSqlstmt(sql);
                     c_rec.setToDownload();
-                    
+                    //****updated query                                
                     // update all the records with that employee as unconfirmed and delete from transit table
-                    sql = "UPDATE t00_01attendance_raw_data set confirmed='0' WHERE emp_id='" + ds.Tables["tbl_abm"].Rows[mstr_current_row]["emp_id"].ToString() + "'";
+                    sql = "UPDATE t00_01attendance_raw_data set confirmed='0',dept_id='DEFDEP' WHERE emp_id='" + ds.Tables["tbl_abm"].Rows[mstr_current_row]["emp_id"].ToString() + "'";
                     c_rec._Dbtrnx.addSqlstmt(sql);
+
                     sql = "DELETE t00_01attendance_transit WHERE emp_id='" + ds.Tables["tbl_abm"].Rows[mstr_current_row]["emp_id"].ToString() + "'";
                     c_rec._Dbtrnx.addSqlstmt(sql);
                     ExecuteTransaction(c_rec, "TRTSS", "TRSU");
@@ -770,7 +778,7 @@ namespace cc_attendance.att_frm_trnxn
 
                         ds.Tables["tbl_abm"].Rows[cur_row + 1]["in_date"] = DateTime.Parse(ds.Tables["tbl_abm"].Rows[cur_row]["out_date"].ToString());
                         ds.Tables["tbl_abm"].Rows[cur_row + 1]["in_time"] = ds.Tables["tbl_abm"].Rows[cur_row]["out_time"].ToString();
-                        
+
                         // the out date should also be filled to avoid any null values which will cause the program to break
                         ds.Tables["tbl_abm"].Rows[cur_row + 1]["out_date"] = DateTime.Parse(ds.Tables["tbl_abm"].Rows[cur_row]["out_date"].ToString());
                         ds.Tables["tbl_abm"].Rows[cur_row + 1]["out_time"] = ds.Tables["tbl_abm"].Rows[cur_row]["out_time"].ToString();
@@ -779,9 +787,9 @@ namespace cc_attendance.att_frm_trnxn
                         ds.Tables["tbl_abm"].Rows[cur_row + 1]["select"] = false;
                         ds.Tables["tbl_abm"].Rows[cur_row + 1]["emp_id"] = ds.Tables["tbl_abm"].Rows[cur_row]["emp_id"].ToString();
                         ds.Tables["tbl_abm"].Rows[cur_row + 1]["name"] = ds.Tables["tbl_abm"].Rows[cur_row]["name"].ToString();
-                        
+
                         // need to get the right work rule for that day based on the default shift
-                        string mstr_wrkruleid =Cls_Att_Rec_Transit.get_work_ruleid(ds.Tables["tbl_abm"].Rows[cur_row + 1]["emp_id"].ToString(), 
+                        string mstr_wrkruleid = Cls_Att_Rec_Transit.get_work_ruleid(ds.Tables["tbl_abm"].Rows[cur_row + 1]["emp_id"].ToString(),
                             DateTime.Parse(ds.Tables["tbl_abm"].Rows[cur_row + 1]["in_date"].ToString()));
 
                         ds.Tables["tbl_abm"].Rows[cur_row + 1]["wrk_ruleid"] = mstr_wrkruleid;
@@ -809,7 +817,7 @@ namespace cc_attendance.att_frm_trnxn
                         {
                             ds.Tables["tbl_abm"].Rows[cur_row]["out_date"] = dtp_out.Value;
                             ds.Tables["tbl_abm"].Rows[cur_row]["out_time"] = txt_outtime.Text;
-                           // ds.Tables["tbl_abm"].AcceptChanges();
+                            // ds.Tables["tbl_abm"].AcceptChanges();
                         }
                         else
                         {
@@ -822,13 +830,13 @@ namespace cc_attendance.att_frm_trnxn
 
                         }
                     }
-                    addtotransaction(false, mstr_current_row, ds.Tables["tbl_abm"].Rows.Count-mstr_current_row);
+                    addtotransaction(false, mstr_current_row, ds.Tables["tbl_abm"].Rows.Count - mstr_current_row);
                     ExecuteTransaction(c_rec, "TRTSS", "TRSU");
                     ds.Tables["tbl_abm"].Rows[mstr_current_row]["select"] = false;
 
                     #endregion
                 }
-                
+
                 #endregion
                 ClearTextboxes();
                 UnlockControls(false);
@@ -842,66 +850,67 @@ namespace cc_attendance.att_frm_trnxn
             btn_clear.Enabled = true;
             set_control_access();
 
+
         }
-     
+
         private void btn_exit_Click(object sender, EventArgs e)
         {
             this.Close();
         }
-     
+
         private bool valid_settings(out string error_string, out string error_code)
         {
             error_code = "INDET"; error_string = "";
             bool valid = true;
-            
-                for (int i = 0; i < 5; i++)
-                {
-                    switch (i)
-                    {
-                        case 0:
-                            valid = txt_emp_name.Text != "";
-                            error_string = "Please enter the employee name";
-                            break;
-                        case 1:
-                            valid = (cmb_wrkrule.SelectedIndex != -1);
-                            error_string = mstr_active_button == "quick_add" ? "Please select the default shift" : "Please select a work rule";
-                            break;
-                        case 2:
-                            if (mstr_active_button != "quick_add")
-                            {           
-                                valid = Cls_attn_utility_methods.valid_time_format(txt_intime.Text, out error_code, out error_string);
-                                error_string += "\nPlease check the in time";
-                                if (valid)
-                                {
-                                    txt_intime.Text = Cls_attn_utility_methods.re_format_time(txt_intime.Text);
-                                }
-                            }
-                            break;
-                        case 3:
-                            if (mstr_active_button != "quick_add")
-                            {   
-                                valid = Cls_attn_utility_methods.valid_time_format(txt_outtime.Text, out error_code, out error_string);
-                                error_string += "\nPlease check the out time";
-                                if (valid)
-                                {
-                                    txt_outtime.Text = Cls_attn_utility_methods.re_format_time(txt_outtime.Text);
 
-                                }
-                            }
-                            break;
-                        case 4:
-                            if (mstr_active_button != "quick_add")
+            for (int i = 0; i < 5; i++)
+            {
+                switch (i)
+                {
+                    case 0:
+                        valid = txt_emp_name.Text != "";
+                        error_string = "Please enter the employee name";
+                        break;
+                    case 1:
+                        valid = (cmb_wrkrule.SelectedIndex != -1);
+                        error_string = mstr_active_button == "quick_add" ? "Please select the default shift" : "Please select a work rule";
+                        break;
+                    case 2:
+                        if (mstr_active_button != "quick_add")
+                        {
+                            valid = Cls_attn_utility_methods.valid_time_format(txt_intime.Text, out error_code, out error_string);
+                            error_string += "\nPlease check the in time";
+                            if (valid)
                             {
-                                DateTime indt = dtp_indate.Value.Add(Cls_attn_utility_methods.spanduration(txt_intime.Text));
-                                DateTime outdt = dtp_out.Value.Add(Cls_attn_utility_methods.spanduration(txt_outtime.Text));
-                                valid = indt < outdt;
-                                error_string = "Clock out details are earlier than the clock in details";
+                                txt_intime.Text = Cls_attn_utility_methods.re_format_time(txt_intime.Text);
                             }
-                            break;
-                    }// switch
-                    if (!valid) { break; }
-                }
-            
+                        }
+                        break;
+                    case 3:
+                        if (mstr_active_button != "quick_add")
+                        {
+                            valid = Cls_attn_utility_methods.valid_time_format(txt_outtime.Text, out error_code, out error_string);
+                            error_string += "\nPlease check the out time";
+                            if (valid)
+                            {
+                                txt_outtime.Text = Cls_attn_utility_methods.re_format_time(txt_outtime.Text);
+
+                            }
+                        }
+                        break;
+                    case 4:
+                        if (mstr_active_button != "quick_add")
+                        {
+                            DateTime indt = dtp_indate.Value.Add(Cls_attn_utility_methods.spanduration(txt_intime.Text));
+                            DateTime outdt = dtp_out.Value.Add(Cls_attn_utility_methods.spanduration(txt_outtime.Text));
+                            valid = indt < outdt;
+                            error_string = "Clock out details are earlier than the clock in details";
+                        }
+                        break;
+                }// switch
+                if (!valid) { break; }
+            }
+
             return valid;
         }
 
@@ -942,8 +951,8 @@ namespace cc_attendance.att_frm_trnxn
 
         private void btn_ins_in_Click(object sender, EventArgs e)
         {
-           mstr_active_button = "ins_in";
-           if (GetCurrentRow()) 
+            mstr_active_button = "ins_in";
+            if (GetCurrentRow())
             {
                 if (mstr_current_row != dg_abnmgrid.Rows.Count - 1)
                 {
@@ -957,13 +966,13 @@ namespace cc_attendance.att_frm_trnxn
                 }
             }
         }
-       
+
         private void btn_repro_Click(object sender, EventArgs e)
         {
             #region reprocess
             mstr_active_button = "re_pro";
             DialogResult res = MessageBox.Show("The displayed record(s) will be set for reprocessng.\nDo you want to continue?"
-            , "Cofirm", MessageBoxButtons.YesNo,MessageBoxIcon.Question);
+            , "Cofirm", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
             if (res.Equals(DialogResult.Yes))
             {
                 update_data();
@@ -972,10 +981,10 @@ namespace cc_attendance.att_frm_trnxn
             btn_exit.Enabled = true;
             #endregion
         }
-    
+
         private bool update_data()
         {
-            Cls_Attendance_record c_rec = addtotransaction(true, 0, ds.Tables["tbl_abm"].Rows.Count);            
+            Cls_Attendance_record c_rec = addtotransaction(true, 0, ds.Tables["tbl_abm"].Rows.Count);
             return ExecuteTransaction(c_rec, "TRTSS", "TRSU");
         }
 
@@ -986,13 +995,13 @@ namespace cc_attendance.att_frm_trnxn
             Cls_Att_Rec_Transit c_trnrec = new Cls_Att_Rec_Transit();
 
             c_rec._Dbtrnx = this._Trnxn; string sql = ""; c_trnrec._DBTrnxn = this._Trnxn;
-            int cur_row = start_row; int lastrecseq = 1;
+            int cur_row = start_row; int lastrecseq = 1; int inv_row_count = 0;
 
             Console.WriteLine("Rows in the table " + ds.Tables["tbl_abm"].Rows.Count.ToString());
             //while (cur_row < ds.Tables["tbl_abm"].Rows.Count)
             while (cur_row < start_row + num_rows)
             {
-                if (ds.Tables["tbl_abm"].Rows[cur_row]["sequence"].ToString() != "")
+                if (ds.Tables["tbl_abm"].Rows[cur_row]["sequence"].ToString() != "" && ds.Tables["tbl_abm"].Rows[cur_row]["out_time"].ToString() != "00:00")
                 {
                     // update transaction
                     c_rec._EmployeeID = ds.Tables["tbl_abm"].Rows[cur_row]["emp_id"].ToString();
@@ -1001,12 +1010,12 @@ namespace cc_attendance.att_frm_trnxn
                     c_rec._ClockInTime = ds.Tables["tbl_abm"].Rows[cur_row]["in_time"].ToString();
                     c_rec._ClockOutDate = DateTime.Parse(ds.Tables["tbl_abm"].Rows[cur_row]["out_date"].ToString());
                     c_rec._ClockOutTime = ds.Tables["tbl_abm"].Rows[cur_row]["out_time"].ToString();
-                    
+
                     sql = "UPDATE t00_01attendance_raw_data "
                        + "SET clock_out_date='" + DateTime.Parse(ds.Tables["tbl_abm"].Rows[cur_row]["out_date"].ToString())
                        + "', clock_out_time='" + ds.Tables["tbl_abm"].Rows[cur_row]["out_time"].ToString()
                        + "', clock_in_time='" + ds.Tables["tbl_abm"].Rows[cur_row]["in_time"].ToString()
-                       + "' ,clock_in_date='" + DateTime.Parse(ds.Tables["tbl_abm"].Rows[cur_row]["in_date"].ToString()) + "' "
+                       + "' ,clock_in_date='" + DateTime.Parse(ds.Tables["tbl_abm"].Rows[cur_row]["in_date"].ToString()) + "'"
                        + " WHERE record_seq=" + c_rec._RecordSeq;
                     c_rec.Update(sql);
 
@@ -1021,10 +1030,14 @@ namespace cc_attendance.att_frm_trnxn
                        + "', clock_out_time='" + ds.Tables["tbl_abm"].Rows[cur_row]["out_time"].ToString()
                        + "', clock_in_time='" + ds.Tables["tbl_abm"].Rows[cur_row]["in_time"].ToString()
                        + "' ,clock_in_date='" + DateTime.Parse(ds.Tables["tbl_abm"].Rows[cur_row]["in_date"].ToString()) + "' "
-                       
+
                        + " WHERE record_seq=" + c_rec._RecordSeq;
                     this._Trnxn.addSqlstmt(sql);
                     //ds.Tables["tbl_abm"].Rows[cur_row]["abnormality"] = "";
+                }
+                else if (ds.Tables["tbl_abm"].Rows[cur_row]["out_time"].ToString() == "00:00")
+                {
+                    inv_row_count++;
                 }
                 else
                 {
@@ -1040,7 +1053,7 @@ namespace cc_attendance.att_frm_trnxn
                     #endregion
                 }
                 // show the current analysis now
-                
+
                 // delete the transactions from the transit record
                 // update the transactons with 0 in the raw data
                 if (pChangeStatus)
@@ -1049,11 +1062,12 @@ namespace cc_attendance.att_frm_trnxn
                 }
                 cur_row++;
             }
+            Console.WriteLine("Invalid out time record count: " + inv_row_count.ToString());
             return c_rec;
         }
-       
-        
-       
+
+
+
         private void insert_new_rec(int lastrecseq, Cls_Attendance_record c_rec, int cur_row)
         {
             c_rec._ClockInDate = DateTime.Parse(ds.Tables["tbl_abm"].Rows[cur_row]["in_date"].ToString());
@@ -1065,7 +1079,7 @@ namespace cc_attendance.att_frm_trnxn
             c_rec._DownloadId = ds.Tables["tbl_abm"].Rows[cur_row]["downloadid"].ToString();
             c_rec._EmployeeID = ds.Tables["tbl_abm"].Rows[cur_row]["emp_id"].ToString();
             c_rec._RecordSeq = Cls_attn_utility_methods.Get_Last_recseq(LogIn.HR_Connection) + lastrecseq;
-            c_rec.Insert(false, false,lastrecseq); // because the abnormalitiees will always be resolved in the raw data
+            c_rec.Insert(false, false, lastrecseq); // because the abnormalitiees will always be resolved in the raw data
             Cls_settings.updateRecSeq(c_rec._RecordSeq, c_rec._Dbtrnx);
         }
 
@@ -1075,25 +1089,27 @@ namespace cc_attendance.att_frm_trnxn
             switch (mstr_abnm)
             {
                 case "NWRKRL":  // no work rule
-                        btn_ch_rule.Enabled = true;
+                    btn_ch_rule.Enabled = true;
                     break;
                 case "NCLKREC": // No clockout record
-                        btn_ch_out.Enabled = true;
-                        //btn_ins_out.Enabled = true;
-                        btn_selall.Enabled = true;
-                        btn_remove.Enabled = !grid_has_nullseq();
-                        btn_repro.Enabled = true;
+                    btn_ch_out.Enabled = true;
+                    //btn_ins_out.Enabled = true;
+                    btn_selall.Enabled = true;
+                    btn_remove.Enabled = !grid_has_nullseq();
+                    btn_repro.Enabled = true;
                     break;
                 case "ABNINFO": // Abnormal clock in info 
-                        //btn_ch_rule.Enabled = true;
-                        btn_ch_in.Enabled = true;
-                        btn_ch_out.Enabled = true;
-                        btn_ins_in.Enabled = true;
-                        btn_ins_out.Enabled = true;
-                        btn_remove.Enabled = !grid_has_nullseq();
-                        btn_repro.Enabled = true;
-                        btn_selall.Enabled = !grid_has_nullseq();
-                        btn_acpt.Enabled = !grid_has_nullseq();
+                    //btn_ch_rule.Enabled = true;
+                    btn_ch_in.Enabled = true;
+                    btn_ch_out.Enabled = true;
+                    btn_ins_in.Enabled = true;
+                    btn_ins_out.Enabled = true;
+                    btn_remove.Enabled = !grid_has_nullseq();
+                    btn_repro.Enabled = true;
+                    btn_selall.Enabled = !grid_has_nullseq();
+                    btn_acpt.Enabled = !grid_has_nullseq();
+                    // edited
+                    btn_Chn_InOut.Enabled = true;
                     break;
                 case "ALL": // Abnormal clock in info 
                     //btn_ch_rule.Enabled = true;
@@ -1105,24 +1121,26 @@ namespace cc_attendance.att_frm_trnxn
                     btn_repro.Enabled = true;
                     btn_selall.Enabled = !grid_has_nullseq();
                     btn_acpt.Enabled = !grid_has_nullseq();
+                    //edited
+                    btn_Chn_InOut.Enabled = true;
                     break;
                 case "DURMSM":  // Work duration mismatch 
-                        btn_repro.Enabled = true;
-                        btn_ch_out.Enabled = true;
-                        btn_ins_out.Enabled = true;
-                        btn_remove.Enabled = !grid_has_nullseq();
-                        btn_selall.Enabled = !grid_has_nullseq();
-                        btn_acpt.Enabled =  !grid_has_nullseq();
-                        break;
+                    btn_repro.Enabled = true;
+                    btn_ch_out.Enabled = true;
+                    btn_ins_out.Enabled = true;
+                    btn_remove.Enabled = !grid_has_nullseq();
+                    btn_selall.Enabled = !grid_has_nullseq();
+                    btn_acpt.Enabled = !grid_has_nullseq();
+                    break;
                 case "CNFLVE": // Conflicts with leave Record 
-                        btn_remove.Enabled = true;
-                        btn_repro.Enabled = true;
-                        btn_selall.Enabled = !grid_has_nullseq();
-                        btn_acpt.Enabled = !grid_has_nullseq();
-                        break;
+                    btn_remove.Enabled = true;
+                    btn_repro.Enabled = true;
+                    btn_selall.Enabled = !grid_has_nullseq();
+                    btn_acpt.Enabled = !grid_has_nullseq();
+                    break;
                 case "NOEMP": // Employee Not Found 
-                        btn_remove.Enabled = !grid_has_nullseq();
-                        btn_quikad.Enabled = true;
+                    btn_remove.Enabled = !grid_has_nullseq();
+                    btn_quikad.Enabled = true;
                     break;
             }
         }
@@ -1134,7 +1152,7 @@ namespace cc_attendance.att_frm_trnxn
             {
                 txt_emp_ids.AutoCompleteCustomSource.Add(emp._Code);
             }
-          
+
         }
 
         private void btn_quikad_Click(object sender, EventArgs e)
@@ -1161,36 +1179,82 @@ namespace cc_attendance.att_frm_trnxn
         private void btn_acpt_Click(object sender, EventArgs e)
         {
             #region accept
+            bool naviEdit = true;
             mstr_active_button = "accept";
-            DialogResult res = MessageBox.Show("All selected records will be considered as confirmed.\n"
-            + "Do you want to continue? ", "Cofirm", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
-            if (res.Equals(DialogResult.Yes))
+            /////edited
+            mstr_current_row = 0;
+            foreach (DataRow row in ds.Tables["tbl_abm"].Rows)
             {
-                Cls_Attendance_record c_rec = new Cls_Attendance_record();
-                c_rec._Dbtrnx = this.mstr_trnxn;
-                mstr_current_row = 0;
-                int lastrecseq = 1;
-
-                addtotransaction(false, 0, ds.Tables["tbl_abm"].Rows.Count);//do not change position.db should be updated before accepting.
-
-                foreach (DataRow row in ds.Tables["tbl_abm"].Rows)
+                // String abnom_type = ds.Tables["tbl_abm"].Rows[mstr_current_row]["abnormality"].ToString();
+                if (ds.Tables["tbl_abm"].Rows[mstr_current_row]["sequence"].ToString() != "")
                 {
-                    if (ds.Tables["tbl_abm"].Rows[mstr_current_row]["sequence"].ToString() != "")
+                    String abnom_type = ds.Tables["tbl_abm"].Rows[mstr_current_row]["abnormality"].ToString();
+                    if (row["select"].ToString().Trim().Length > 0 && bool.Parse(row["select"].ToString()) == true)
                     {
-                        if (row["select"].ToString().Trim().Length > 0 && bool.Parse(row["select"].ToString()) == true)
+                        if (abnom_type.Equals("NOEMP") || abnom_type.Equals("NWRKRL") || abnom_type.Equals("NCLKREC"))
                         {
-                            c_rec._RecordSeq = int.Parse(ds.Tables["tbl_abm"].Rows[mstr_current_row]["sequence"].ToString());
-                            c_rec.AcceptAbnormality(); // the raw data is taken as confirmed
-                            row["select"] = false;
+                            if (abnom_type.Equals("NCLKREC"))
+                            {
+                                if (ds.Tables["tbl_abm"].Rows[mstr_current_row]["in_time"].ToString().Equals("00:00") || ds.Tables["tbl_abm"].Rows[mstr_current_row]["out_time"].ToString().Equals("00:00"))
+                                {
+                                    naviEdit = false;
+                                }
+
+                            }
+                            //////edited 1/2
+                            if (abnom_type.Equals("NOEMP"))
+                            {
+                                if (ds.Tables["tbl_abm"].Rows[mstr_current_row]["name"].ToString().Equals(""))
+                                {
+                                    naviEdit = false;
+                                }
+
+                            }
+                            //////edited
                         }
                     }
-                    mstr_current_row++;
                 }
-
-                ExecuteTransaction(c_rec, "TRTSS", "TRSU");
+                mstr_current_row++;
             }
-            btn_cancel.Enabled = true;
-            btn_exit.Enabled = true;
+            if (naviEdit == true)
+            {
+                /////edited
+                DialogResult res = MessageBox.Show("All selected records will be considered as confirmed.\n"
+               + "Do you want to continue? ", "Cofirm", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                if (res.Equals(DialogResult.Yes))
+                {
+                    Cls_Attendance_record c_rec = new Cls_Attendance_record();
+                    c_rec._Dbtrnx = this.mstr_trnxn;
+                    mstr_current_row = 0;
+                    int lastrecseq = 1;
+
+                    addtotransaction(false, 0, ds.Tables["tbl_abm"].Rows.Count);//do not change position.db should be updated before accepting.
+
+                    foreach (DataRow row in ds.Tables["tbl_abm"].Rows)
+                    {
+                        if (ds.Tables["tbl_abm"].Rows[mstr_current_row]["sequence"].ToString() != "")
+                        {
+                            if (row["select"].ToString().Trim().Length > 0 && bool.Parse(row["select"].ToString()) == true)
+                            {
+                                c_rec._RecordSeq = int.Parse(ds.Tables["tbl_abm"].Rows[mstr_current_row]["sequence"].ToString());
+                                c_rec.AcceptAbnormality(); // the raw data is taken as confirmed
+                                row["select"] = false;
+                            }
+                        }
+                        mstr_current_row++;
+                    }
+
+                    ExecuteTransaction(c_rec, "TRTSS", "TRSU");
+                }
+                btn_cancel.Enabled = true;
+                btn_exit.Enabled = true;
+            }
+            else
+            {
+                cls_Error.ErrorMrssageBox("ABNREC", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error, LogIn.HR_Connection);
+
+            }
+            //edited
             #endregion
         }
 
@@ -1202,11 +1266,12 @@ namespace cc_attendance.att_frm_trnxn
             }
             if (recs_selected) { recs_selected = false; btn_selall.Text = "Select all"; }
             else { recs_selected = true; btn_selall.Text = "Unselect all"; }
-       }
+        }
 
         private void cmb_department_SelectedIndexChanged(object sender, EventArgs e)
         {
-            if (cmb_department.SelectedIndex > -1){
+            if (cmb_department.SelectedIndex > -1)
+            {
                 cmb_abtype.SelectedIndex = -1;
                 cmb_empname.SelectedIndex = -1;
             }
@@ -1218,11 +1283,30 @@ namespace cc_attendance.att_frm_trnxn
             {
                 for (int i = 0; i < cmb_empname.Items.Count; i++)
                 {
-                    if(((cls_employee)cmb_empname.Items[i])._Code == txt_emp_ids.Text.Trim())
-                    cmb_empname.SelectedIndex = i;
+                    if (((cls_employee)cmb_empname.Items[i])._Code == txt_emp_ids.Text.Trim())
+                        cmb_empname.SelectedIndex = i;
                 }
             }
         }
+        /// <summary>
 
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
+        /// 
+        private void button1_Click(object sender, EventArgs e) ////edited
+        {
+            if (GetCurrentRow())
+            {
+                mstr_active_button = "ch_out";
+                dtp_indate.Enabled = true;
+                dtp_out.Enabled = true;
+                txt_intime.ReadOnly = false;
+                txt_outdate.ReadOnly = false;
+                txt_outtime.ReadOnly = false;
+            }
+
+        }
+        ////edited
     }
 }

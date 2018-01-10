@@ -4218,7 +4218,6 @@ E:\Tharindu\Bitbucket\attendance_module\cc_attendance\bin\Debug\LogData_Extracto
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance\bin\Debug\Settings.dll
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance\bin\Debug\SSLib.dll
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance\bin\Debug\ZDC2911.dll
-E:\Tharindu\Bitbucket\attendance_module\cc_attendance\bin\Debug\ZDC2911.pdb
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance\obj\Debug\ResolveAssemblyReference.cache
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance\obj\Debug\cc_attendance.att_frm_master.example1.resources
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance\obj\Debug\cc_attendance.att_frm_master.FrmRosterProgress.resources

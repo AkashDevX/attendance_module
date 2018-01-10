@@ -635,6 +635,7 @@ namespace cc_attendance.att_frm_master
             this.btnBrowse.TabIndex = 56;
             this.btnBrowse.Text = "&Browse...";
             this.btnBrowse.UseVisualStyleBackColor = true;
+            this.btnBrowse.Click += new System.EventHandler(this.btnBrowse_Click);
             // 
             // txt_address2
             // 

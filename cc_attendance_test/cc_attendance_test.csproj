@@ -20,7 +20,8 @@
     <OutputType>WinExe</OutputType>
     <RootNamespace>cc_attendance_test</RootNamespace>
     <RunPostBuildEvent>OnBuildSuccess</RunPostBuildEvent>
-    <StartupObject>cc_attendance_test.Program</StartupObject>
+    <StartupObject>
+    </StartupObject>
     <FileUpgradeFlags>
     </FileUpgradeFlags>
     <UpgradeBackupLocation>

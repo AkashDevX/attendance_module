@@ -1617,8 +1617,6 @@ F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\obj\Debug\cc_attendan
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\obj\Debug\cc_attendance_test.csproj.GenerateResource.Cache
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\obj\Debug\cc_attendance_test.exe
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\obj\Debug\cc_attendance_test.pdb
-E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\bin\Debug\cc_attendance_test.exe.config
-E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\bin\Debug\cc_attendance_test.exe
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\bin\Debug\cc_attendance_test.pdb
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\bin\Debug\cc_attendance.dll
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\bin\Debug\H5H6DOWNLOAD.dll
@@ -1629,12 +1627,13 @@ E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\bin\Debug\SSLib.dll
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\bin\Debug\cc_scheduled_payroll.dll
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\bin\Debug\LogData_Extractor.dll
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\bin\Debug\ProgressBar.pdb
-E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\bin\Debug\ZDC2911.pdb
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\bin\Debug\cc_attendance.pdb
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\obj\Debug\ResolveAssemblyReference.cache
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\obj\Debug\cc_attendance_test.frmMain.resources
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\obj\Debug\cc_attendance_test.Progress.resources
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\obj\Debug\cc_attendance_test.Properties.Resources.resources
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\obj\Debug\cc_attendance_test.csproj.GenerateResource.Cache
-E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\obj\Debug\cc_attendance_test.exe
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\obj\Debug\cc_attendance_test.pdb
+E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\bin\Debug\cc_attendance_test.exe.config
+E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\bin\Debug\cc_attendance_test.exe
+E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\obj\Debug\cc_attendance_test.exe
