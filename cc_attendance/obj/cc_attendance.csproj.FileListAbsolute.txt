@@ -4269,3 +4269,5 @@ E:\Tharindu\Bitbucket\attendance_module\cc_attendance\obj\Debug\cc_attendance.Pr
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance\obj\Debug\cc_attendance.csproj.GenerateResource.Cache
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance\obj\Debug\cc_attendance.dll
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance\obj\Debug\cc_attendance.pdb
+F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\bin\Debug\ZDC2911.dll
+F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frm_dashboard.resources

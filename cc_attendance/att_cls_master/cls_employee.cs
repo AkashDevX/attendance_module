@@ -430,79 +430,88 @@ namespace cc_attendance.att_cls_master
                      valid = this._Description.Trim().Length != 0;
                      mstr_errorcode = "CNIRQ"; mstr_errorstring = "Please enter the Employee Name";
                     break;
-                case 4:
+               /* case 4:
                     valid = Cls_attn_utility_methods.IsValueUnique("m01_00employee", this._Code, "emp_id", this._Description, "emp_name");
                     mstr_errorcode = "CNAEX"; mstr_errorstring = "An employee with this name already exists";
+                    break;*/
+                case 4:
+                    valid = this._Initials.Trim().Length != 0;
+                    mstr_errorcode = "INCDE"; mstr_errorstring = "Please enter the initials";
                     break;
-               
                 case 5:
-                    valid = this._Department.Trim().Length != 0;
-                    mstr_errorcode = "RDINP"; mstr_errorstring = "Please select the Department";
+                    valid = this._NicNo.Trim().Length != 0;
+                    mstr_errorcode = "RDINP"; mstr_errorstring = "Please enter the NIC No";
                     break;
                 case 6:
-                    valid = Cls_attn_utility_methods.ValueFoundInTable("m00_01dept", this._Department, "dept_id");
-                    mstr_errorcode = "INCDE"; mstr_errorstring = "This Department does not exist";
-                    break;
-                case 7:
-                    valid = this._Designation.Trim().Length != 0;
-                    mstr_errorcode = "RDINP"; mstr_errorstring = "Please select the Designation";
-                    break;
-                case 8:
-                    valid = Cls_attn_utility_methods.ValueFoundInTable("m00_02designation", this._Designation, "desig_id");
-                    mstr_errorcode = "INCDE"; mstr_errorstring = "This designation does not exist";
-                    break;
-                case 9:
-                    valid = this._Category.Trim().Length != 0;
-                    mstr_errorcode = "RDINP"; mstr_errorstring = "Please select the Category";
-                    break;
-                case 10:
-                    valid = Cls_attn_utility_methods.ValueFoundInTable("m00_03category", this._Category, "cat_id");
-                    mstr_errorcode = "INCDE"; mstr_errorstring = "Invalid category selected";
-                    break;
-                case 11:
-                    valid = this._NicNo.Trim().Length != 0;
-                    mstr_errorcode = "RDINP"; mstr_errorstring = "Please check the NIC No";
-                    break;
-                case 12:
                     valid = Cls_attn_utility_methods.IsValueUnique("m01_00employee", this._Code, "emp_id", this._NicNo, "emp_nic_no");
                     mstr_errorcode = "INCDE"; mstr_errorstring = "An employee with this ID already exists";
                     break;
-                //case 13:
+                case 7:
+                    valid = (this._Gender.Trim().Length != 0 && (_Gender == "M" || _Gender == "F"));
+                    mstr_errorcode = "RDINP"; mstr_errorstring = "Please indicate Male of Female";
+                    break;    
+                case 8:
+                    valid = this._Department.Trim().Length != 0;
+                    mstr_errorcode = "RDINP"; mstr_errorstring = "Please select the Department";
+                    break;
+                case 9:
+                    valid = Cls_attn_utility_methods.ValueFoundInTable("m00_01dept", this._Department, "dept_id");
+                    mstr_errorcode = "INCDE"; mstr_errorstring = "This Department does not exist";
+                    break;
+                case 10:
+                    valid = this._Designation.Trim().Length != 0;
+                    mstr_errorcode = "RDINP"; mstr_errorstring = "Please select the Designation";
+                    break;
+                case 11:
+                    valid = Cls_attn_utility_methods.ValueFoundInTable("m00_02designation", this._Designation, "desig_id");
+                    mstr_errorcode = "INCDE"; mstr_errorstring = "This designation does not exist";
+                    break;
+                case 12:
+                    valid = this._Category.Trim().Length != 0;
+                    mstr_errorcode = "RDINP"; mstr_errorstring = "Please select the Category";
+                    break;
+                case 13:
+                    valid = Cls_attn_utility_methods.ValueFoundInTable("m00_03category", this._Category, "cat_id");
+                    mstr_errorcode = "INCDE"; mstr_errorstring = "Invalid category selected";
+                    break;
+                
+                
+                //case 14:
                 //    valid = this._EpfNo.Trim().Length != 0;
                 //    mstr_errorcode = "RDINP"; mstr_errorstring = "Please check the EPF No";
                 //    break;
-                //case 14:
+                //case 15:
                 //    valid = Cls_attn_utility_methods.IsValueUnique("m01_00employee", this._Code, "emp_id", this._EpfNo, "epf_no");
                 //    mstr_errorcode = "INCDE"; mstr_errorstring = "This EPF No is already assigned to another employee";
                 //    break;
-                case 15:
+                case 16:
                     valid = this._DateRecruited.ToString().Trim().Length != 0;
                     mstr_errorcode = "RDINP"; mstr_errorstring = "Please check the Date Recruited";
                     break;
-                case 16:
+                case 17:
                     valid = this._CurrentSalary.ToString().Trim().Length != 0;
                     mstr_errorcode = "RDINP"; mstr_errorstring = "Please check the Current Salary";
                     break;
-                //case 17:
+                //case 18:
                 //    valid = this._CurrentSalary!= 0;
                 //    mstr_errorcode = "INAM"; mstr_errorstring = "Please enter a value greater than zero as salary";
                 //    break;
-                case 18:
+                case 19:
                     valid = this._DefaultShift.Trim().Length != 0;
                     mstr_errorcode = "RDINP"; mstr_errorstring = "Please check the Default Shift";
                     break;
                
-                case 19:
-                    valid = (this._Gender.Trim().Length != 0 && (_Gender=="M" || _Gender=="F")) ;
-                    mstr_errorcode = "RDINP"; mstr_errorstring = "Please indicate Male of Female";
-                    break;    
+                
                // case 20:
                //     valid = this._PaymentMode.Length != 0;
                //     mstr_errorcode = "RDINP"; mstr_errorstring = "Please select the payment mode";
                //     break;
+
+               
             }
             return valid;
         }
+
         
 		public override bool Equals(object obj)
 		{

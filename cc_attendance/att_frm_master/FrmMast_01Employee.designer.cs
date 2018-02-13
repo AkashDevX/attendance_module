@@ -183,7 +183,7 @@ namespace cc_attendance.att_frm_master
             // panel1
             // 
             this.panel1.Controls.Add(this.tbc_employee);
-            this.panel1.Size = new System.Drawing.Size(849, 694);
+            this.panel1.Size = new System.Drawing.Size(849, 690);
             this.panel1.Controls.SetChildIndex(this.lst_masterlist, 0);
             this.panel1.Controls.SetChildIndex(this.tbc_employee, 0);
             this.panel1.Controls.SetChildIndex(this.btnCancel, 0);
@@ -194,24 +194,24 @@ namespace cc_attendance.att_frm_master
             // 
             // btnExit
             // 
-            this.btnExit.Location = new System.Drawing.Point(756, 660);
+            this.btnExit.Location = new System.Drawing.Point(756, 656);
             this.btnExit.Size = new System.Drawing.Size(85, 24);
             // 
             // btnCancel
             // 
-            this.btnCancel.Location = new System.Drawing.Point(668, 660);
+            this.btnCancel.Location = new System.Drawing.Point(668, 656);
             this.btnCancel.Size = new System.Drawing.Size(78, 24);
             this.btnCancel.TabIndex = 19;
             // 
             // btnPrint
             // 
-            this.btnPrint.Location = new System.Drawing.Point(580, 660);
+            this.btnPrint.Location = new System.Drawing.Point(580, 656);
             this.btnPrint.Size = new System.Drawing.Size(78, 24);
             this.btnPrint.TabIndex = 18;
             // 
             // btnSave
             // 
-            this.btnSave.Location = new System.Drawing.Point(499, 660);
+            this.btnSave.Location = new System.Drawing.Point(499, 656);
             this.btnSave.Size = new System.Drawing.Size(71, 24);
             this.btnSave.TabIndex = 17;
             // 
@@ -276,7 +276,7 @@ namespace cc_attendance.att_frm_master
             this.groupBox5.Controls.Add(this.lblnicno);
             this.groupBox5.Controls.Add(this.label7);
             this.groupBox5.Controls.Add(this.label6);
-            this.groupBox5.Location = new System.Drawing.Point(418, 289);
+            this.groupBox5.Location = new System.Drawing.Point(418, 303);
             this.groupBox5.Name = "groupBox5";
             this.groupBox5.Size = new System.Drawing.Size(385, 232);
             this.groupBox5.TabIndex = 81;
@@ -772,7 +772,7 @@ namespace cc_attendance.att_frm_master
             this.groupBox4.Controls.Add(this.rdo_female);
             this.groupBox4.Location = new System.Drawing.Point(6, 6);
             this.groupBox4.Name = "groupBox4";
-            this.groupBox4.Size = new System.Drawing.Size(405, 553);
+            this.groupBox4.Size = new System.Drawing.Size(405, 537);
             this.groupBox4.TabIndex = 0;
             this.groupBox4.TabStop = false;
             this.groupBox4.Text = "Personal";
@@ -1128,7 +1128,7 @@ namespace cc_attendance.att_frm_master
             this.groupBox6.Controls.Add(this.chkAllowance);
             this.groupBox6.Controls.Add(this.chk_active);
             this.groupBox6.Controls.Add(this.chkPer);
-            this.groupBox6.Location = new System.Drawing.Point(417, 172);
+            this.groupBox6.Location = new System.Drawing.Point(417, 171);
             this.groupBox6.Name = "groupBox6";
             this.groupBox6.Size = new System.Drawing.Size(386, 99);
             this.groupBox6.TabIndex = 82;
@@ -1203,7 +1203,7 @@ namespace cc_attendance.att_frm_master
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 14F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(846, 753);
+            this.ClientSize = new System.Drawing.Size(846, 750);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "FrmMast_01Employee";
             this.Text = "Employee";

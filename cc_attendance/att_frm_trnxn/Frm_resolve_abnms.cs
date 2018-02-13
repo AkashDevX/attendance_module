@@ -904,7 +904,7 @@ namespace cc_attendance.att_frm_trnxn
                             DateTime indt = dtp_indate.Value.Add(Cls_attn_utility_methods.spanduration(txt_intime.Text));
                             DateTime outdt = dtp_out.Value.Add(Cls_attn_utility_methods.spanduration(txt_outtime.Text));
                             valid = indt < outdt;
-                            error_string = "Clock out details are earlier than the clock in details";
+                            error_string = "Clock out details are equql to or earlier than the clock in details";
                         }
                         break;
                 }// switch
@@ -1195,7 +1195,7 @@ namespace cc_attendance.att_frm_trnxn
                         {
                             if (abnom_type.Equals("NCLKREC"))
                             {
-                                if (ds.Tables["tbl_abm"].Rows[mstr_current_row]["in_time"].ToString().Equals("00:00") || ds.Tables["tbl_abm"].Rows[mstr_current_row]["out_time"].ToString().Equals("00:00"))
+                                if (ds.Tables["tbl_abm"].Rows[mstr_current_row]["in_time"].ToString().Equals("00:00") || ds.Tables["tbl_abm"].Rows[mstr_current_row]["out_time"].ToString().Equals("00:00") || ds.Tables["tbl_abm"].Rows[mstr_current_row]["out_time"].ToString().Trim().Length==0 || ds.Tables["tbl_abm"].Rows[mstr_current_row]["in_time"].ToString().Trim().Length==0)
                                 {
                                     naviEdit = false;
                                 }

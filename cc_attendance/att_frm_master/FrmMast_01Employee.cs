@@ -32,7 +32,8 @@ namespace cc_attendance.att_frm_master
         ReportDocument _rptDoc = new ReportDocument();
         Cls_Salary s;
         bool allow_sal_edit = false;
-
+        bool isValiotherInfo = false;
+        string otherInfoFname = "";
         //DataSet DsImages;
 
         #region Assign Dataset path and Report Path
@@ -380,7 +381,7 @@ namespace cc_attendance.att_frm_master
         protected override void Save(object sender, EventArgs e)
         {
             Passvariables();
-            bool trn_type = FormMode == "NEW";
+            bool trn_type = FormMode == "NEW"; isValiotherInfo = true;
             int otherControlCount = OtherControlCount();
             if (obj_frm.Valid(trn_type) && valid_userfields())
             {
@@ -422,9 +423,9 @@ namespace cc_attendance.att_frm_master
                 #endregion
 
             }
-            else if (!valid_userfields())
+            else if (!isValiotherInfo)
             {
-                MessageBox.Show("Make sure you have filled required fields in other info tab.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show(otherInfoFname, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
             else
             {
@@ -436,7 +437,7 @@ namespace cc_attendance.att_frm_master
         {
             // ss_schema all fields for empmaster table where used_in_installation = 1 and required=1 - method in clss
             // foreach,check if the respective
-            bool valid = true;
+             isValiotherInfo = true; otherInfoFname = "";
             Cls_schema_details[] temp = Cls_schema_details.GetRequiredFields("m01_00employee");
 
             foreach (Control control in pnl_other_controls.Controls)
@@ -449,14 +450,15 @@ namespace cc_attendance.att_frm_master
                         {
                             if (((TextBox)control).Text.Trim() == string.Empty)
                             {
-                                valid = false;
+                              isValiotherInfo = false;
+                              otherInfoFname = "Please fill "+detail._FieldName+" in other info tab";
                                 break;
                             }
                         }
                     }
                 }
             }
-            return valid;
+            return isValiotherInfo;
         }
 
         private void UpdateUserDefinedData()
