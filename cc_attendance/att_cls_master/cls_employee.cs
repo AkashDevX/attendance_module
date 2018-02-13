@@ -55,6 +55,9 @@ namespace cc_attendance.att_cls_master
         private string mstr_bank_code = "";
         private string mstr_brnch_name = "";
         private string pymt_mode = "";
+        private string mstr_first_name = "";
+        private string mstr_last_name = "";
+        private string mstr_initial = "";
         private DateTime dateOfBirth;
         
 
@@ -143,7 +146,7 @@ namespace cc_attendance.att_cls_master
                              decimal pdailyrate, char pactive, int ptelephone, string pemail,
                             decimal pcurrentsalary, string pdefault_shift, string pgender, string pImgPath, char pState
             , string obepf8, string obepf12, string obetf, string accCode, string bankcode, string branchName, string pymtmode
-            ,MemoryStream emp_image, DateTime dateOfBirth)
+            ,MemoryStream emp_image, DateTime dateOfBirth,string fname,string lname,string initials)
         {
             this._Code = pCode;
             this._Description = pname;
@@ -176,6 +179,9 @@ namespace cc_attendance.att_cls_master
             this._PaymentMode = pymtmode;
             this._EmpImage = emp_image;
             this._DateOfBirth = dateOfBirth;
+            this._Initials = initials;
+            this._Fname = fname;
+            this._Lname = lname;
         }
      
         #endregion
@@ -185,6 +191,21 @@ namespace cc_attendance.att_cls_master
         {
             set { mstr_comp = value; }
             get { return mstr_comp; }
+        }
+        public string _Fname
+        {
+            set { mstr_first_name = value; }
+            get { return mstr_first_name; }
+        }
+        public string _Lname
+        {
+            set { mstr_last_name = value; }
+            get { return mstr_last_name; }
+        }
+        public string _Initials
+        {
+            set { mstr_initial = value; }
+            get { return mstr_initial; }
         }
         public string _Address1
         {
@@ -450,10 +471,10 @@ namespace cc_attendance.att_cls_master
                 //    valid = this._EpfNo.Trim().Length != 0;
                 //    mstr_errorcode = "RDINP"; mstr_errorstring = "Please check the EPF No";
                 //    break;
-                case 14:
-                    valid = Cls_attn_utility_methods.IsValueUnique("m01_00employee", this._Code, "emp_id", this._EpfNo, "epf_no");
-                    mstr_errorcode = "INCDE"; mstr_errorstring = "This EPF No is already assigned to another employee";
-                    break;
+                //case 14:
+                //    valid = Cls_attn_utility_methods.IsValueUnique("m01_00employee", this._Code, "emp_id", this._EpfNo, "epf_no");
+                //    mstr_errorcode = "INCDE"; mstr_errorstring = "This EPF No is already assigned to another employee";
+                //    break;
                 case 15:
                     valid = this._DateRecruited.ToString().Trim().Length != 0;
                     mstr_errorcode = "RDINP"; mstr_errorstring = "Please check the Date Recruited";
@@ -475,10 +496,10 @@ namespace cc_attendance.att_cls_master
                     valid = (this._Gender.Trim().Length != 0 && (_Gender=="M" || _Gender=="F")) ;
                     mstr_errorcode = "RDINP"; mstr_errorstring = "Please indicate Male of Female";
                     break;    
-                case 20:
-                    valid = this._PaymentMode.Length != 0;
-                    mstr_errorcode = "RDINP"; mstr_errorstring = "Please select the payment mode";
-                    break;
+               // case 20:
+               //     valid = this._PaymentMode.Length != 0;
+               //     mstr_errorcode = "RDINP"; mstr_errorstring = "Please select the payment mode";
+               //     break;
             }
             return valid;
         }
@@ -676,7 +697,7 @@ namespace cc_attendance.att_cls_master
                     decimal.Round (decimal.Parse("0"+dr["current_salary"].ToString()),2), dr["default_shift"].ToString(),
                     dr["gender"].ToString(), dr["imagePath"].ToString(), _stte, dr["obEPF8P"].ToString(), dr["obEPF12P"].ToString(),
                     dr["obETF"].ToString(), dr["acc_code"].ToString(), dr["bank_code"].ToString(), dr["branch_name"].ToString(),
-                    dr["pymt_mode"].ToString(), ms, DateTime.Parse(dr["dateof_birth"].ToString()).Date);// char.Parse(dr["prmState"].ToString()));
+                    dr["pymt_mode"].ToString(), ms, DateTime.Parse(dr["dateof_birth"].ToString()).Date, dr["first_name"].ToString(), dr["last_name"].ToString(), dr["initials"].ToString());// char.Parse(dr["prmState"].ToString()));
             }
             return obj_emp;
         }
@@ -1044,7 +1065,9 @@ namespace cc_attendance.att_cls_master
             sql = cls_CreateInsert.InsertFldNameinSQL(sql, "bank_code", this._Bank_Code);
             sql = cls_CreateInsert.InsertFldNameinSQL(sql, "branch_name", this._Branch_Name);
             sql = cls_CreateInsert.InsertFldNameinSQL(sql, "pymt_mode", this._PaymentMode);
-
+            sql = cls_CreateInsert.InsertFldNameinSQL(sql, "initials", this._Initials);
+            sql = cls_CreateInsert.InsertFldNameinSQL(sql, "first_name", this._Fname);
+            sql = cls_CreateInsert.InsertFldNameinSQL(sql, "last_name", this._Lname);
             #region added on 2011-03-29
             sql = cls_CreateInsert.InsertFldNameinSQL(sql, "prmState", this.EmpState);
             
@@ -1080,7 +1103,9 @@ namespace cc_attendance.att_cls_master
             sql = cls_CreateInsert.InsertValueinSQL(sql, this._Bank_Code, true);
             sql = cls_CreateInsert.InsertValueinSQL(sql, this._Branch_Name, true);
             sql = cls_CreateInsert.InsertValueinSQL(sql, this._PaymentMode, true);
-           
+            sql = cls_CreateInsert.InsertValueinSQL(sql, this._Initials, true);
+            sql = cls_CreateInsert.InsertValueinSQL(sql, this._Fname, true);
+            sql = cls_CreateInsert.InsertValueinSQL(sql, this._Lname, true);
             #region added on 2011-03-39
 
             sql = cls_CreateInsert.InsertValueinSQL(sql, this.EmpState, true);

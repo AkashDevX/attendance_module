@@ -32,51 +32,6 @@ namespace cc_attendance.att_frm_master
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FrmMast_01Employee));
             this.tbc_employee = new System.Windows.Forms.TabControl();
             this.tbp_general = new System.Windows.Forms.TabPage();
-            this.groupBox3 = new System.Windows.Forms.GroupBox();
-            this.label2 = new System.Windows.Forms.Label();
-            this.lbldepartment = new System.Windows.Forms.Label();
-            this.cmb_category = new System.Windows.Forms.ComboBox();
-            this.cmb_department = new System.Windows.Forms.ComboBox();
-            this.lbldesignation = new System.Windows.Forms.Label();
-            this.lblcategory = new System.Windows.Forms.Label();
-            this.cmb_designation = new System.Windows.Forms.ComboBox();
-            this.label3 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
-            this.label5 = new System.Windows.Forms.Label();
-            this.lbldef_shift = new System.Windows.Forms.Label();
-            this.cmb_default_shift = new System.Windows.Forms.ComboBox();
-            this.groupBox4 = new System.Windows.Forms.GroupBox();
-            this.dt_birth = new System.Windows.Forms.DateTimePicker();
-            this.label33 = new System.Windows.Forms.Label();
-            this.label34 = new System.Windows.Forms.Label();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.label9 = new System.Windows.Forms.Label();
-            this.lblempcode = new System.Windows.Forms.Label();
-            this.lbladdress = new System.Windows.Forms.Label();
-            this.txt_nicno = new System.Windows.Forms.TextBox();
-            this.lblempname = new System.Windows.Forms.Label();
-            this.txt_empid = new System.Windows.Forms.TextBox();
-            this.txt_address3 = new System.Windows.Forms.TextBox();
-            this.txt_email = new System.Windows.Forms.TextBox();
-            this.txt_address4 = new System.Windows.Forms.TextBox();
-            this.label16 = new System.Windows.Forms.Label();
-            this.lbltelno = new System.Windows.Forms.Label();
-            this.label15 = new System.Windows.Forms.Label();
-            this.txt_empname = new System.Windows.Forms.TextBox();
-            this.label14 = new System.Windows.Forms.Label();
-            this.txt_address1 = new System.Windows.Forms.TextBox();
-            this.label13 = new System.Windows.Forms.Label();
-            this.txtFilepath = new System.Windows.Forms.TextBox();
-            this.lblemail = new System.Windows.Forms.Label();
-            this.label1 = new System.Windows.Forms.Label();
-            this.txt_telno = new System.Windows.Forms.TextBox();
-            this.btnBrowse = new System.Windows.Forms.Button();
-            this.txt_address2 = new System.Windows.Forms.TextBox();
-            this.lblepfno = new System.Windows.Forms.Label();
-            this.label12 = new System.Windows.Forms.Label();
-            this.rdo_male = new System.Windows.Forms.RadioButton();
-            this.label11 = new System.Windows.Forms.Label();
-            this.rdo_female = new System.Windows.Forms.RadioButton();
             this.groupBox5 = new System.Windows.Forms.GroupBox();
             this.cmb_pymtmode = new System.Windows.Forms.ComboBox();
             this.label32 = new System.Windows.Forms.Label();
@@ -113,6 +68,57 @@ namespace cc_attendance.att_frm_master
             this.lblnicno = new System.Windows.Forms.Label();
             this.label7 = new System.Windows.Forms.Label();
             this.label6 = new System.Windows.Forms.Label();
+            this.groupBox3 = new System.Windows.Forms.GroupBox();
+            this.label2 = new System.Windows.Forms.Label();
+            this.lbldepartment = new System.Windows.Forms.Label();
+            this.cmb_category = new System.Windows.Forms.ComboBox();
+            this.cmb_department = new System.Windows.Forms.ComboBox();
+            this.lbldesignation = new System.Windows.Forms.Label();
+            this.lblcategory = new System.Windows.Forms.Label();
+            this.cmb_designation = new System.Windows.Forms.ComboBox();
+            this.label3 = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
+            this.label5 = new System.Windows.Forms.Label();
+            this.lbldef_shift = new System.Windows.Forms.Label();
+            this.cmb_default_shift = new System.Windows.Forms.ComboBox();
+            this.groupBox4 = new System.Windows.Forms.GroupBox();
+            this.label38 = new System.Windows.Forms.Label();
+            this.label37 = new System.Windows.Forms.Label();
+            this.txtInitials = new System.Windows.Forms.TextBox();
+            this.txtLname = new System.Windows.Forms.TextBox();
+            this.label36 = new System.Windows.Forms.Label();
+            this.label35 = new System.Windows.Forms.Label();
+            this.dt_birth = new System.Windows.Forms.DateTimePicker();
+            this.label33 = new System.Windows.Forms.Label();
+            this.label34 = new System.Windows.Forms.Label();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.label9 = new System.Windows.Forms.Label();
+            this.lblempcode = new System.Windows.Forms.Label();
+            this.lbladdress = new System.Windows.Forms.Label();
+            this.txt_nicno = new System.Windows.Forms.TextBox();
+            this.lblempname = new System.Windows.Forms.Label();
+            this.txt_empid = new System.Windows.Forms.TextBox();
+            this.txt_address3 = new System.Windows.Forms.TextBox();
+            this.txt_email = new System.Windows.Forms.TextBox();
+            this.txt_address4 = new System.Windows.Forms.TextBox();
+            this.label16 = new System.Windows.Forms.Label();
+            this.lbltelno = new System.Windows.Forms.Label();
+            this.label15 = new System.Windows.Forms.Label();
+            this.txt_empname = new System.Windows.Forms.TextBox();
+            this.label14 = new System.Windows.Forms.Label();
+            this.txt_address1 = new System.Windows.Forms.TextBox();
+            this.label13 = new System.Windows.Forms.Label();
+            this.txtFilepath = new System.Windows.Forms.TextBox();
+            this.lblemail = new System.Windows.Forms.Label();
+            this.label1 = new System.Windows.Forms.Label();
+            this.txt_telno = new System.Windows.Forms.TextBox();
+            this.btnBrowse = new System.Windows.Forms.Button();
+            this.txt_address2 = new System.Windows.Forms.TextBox();
+            this.lblepfno = new System.Windows.Forms.Label();
+            this.label12 = new System.Windows.Forms.Label();
+            this.rdo_male = new System.Windows.Forms.RadioButton();
+            this.label11 = new System.Windows.Forms.Label();
+            this.rdo_female = new System.Windows.Forms.RadioButton();
             this.groupBox6 = new System.Windows.Forms.GroupBox();
             this.chkAllowance = new System.Windows.Forms.CheckBox();
             this.chk_active = new System.Windows.Forms.CheckBox();
@@ -126,10 +132,10 @@ namespace cc_attendance.att_frm_master
             this.panel1.SuspendLayout();
             this.tbc_employee.SuspendLayout();
             this.tbp_general.SuspendLayout();
+            this.groupBox5.SuspendLayout();
             this.groupBox3.SuspendLayout();
             this.groupBox4.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
-            this.groupBox5.SuspendLayout();
             this.groupBox6.SuspendLayout();
             this.tbp_other.SuspendLayout();
             this.groupBox2.SuspendLayout();
@@ -144,6 +150,7 @@ namespace cc_attendance.att_frm_master
             // 
             this.groupBox1.Location = new System.Drawing.Point(7, 8);
             this.groupBox1.Size = new System.Drawing.Size(797, 48);
+            this.groupBox1.TabIndex = 0;
             // 
             // btnSearch
             // 
@@ -176,7 +183,7 @@ namespace cc_attendance.att_frm_master
             // panel1
             // 
             this.panel1.Controls.Add(this.tbc_employee);
-            this.panel1.Size = new System.Drawing.Size(849, 631);
+            this.panel1.Size = new System.Drawing.Size(849, 694);
             this.panel1.Controls.SetChildIndex(this.lst_masterlist, 0);
             this.panel1.Controls.SetChildIndex(this.tbc_employee, 0);
             this.panel1.Controls.SetChildIndex(this.btnCancel, 0);
@@ -187,24 +194,24 @@ namespace cc_attendance.att_frm_master
             // 
             // btnExit
             // 
-            this.btnExit.Location = new System.Drawing.Point(756, 597);
+            this.btnExit.Location = new System.Drawing.Point(756, 660);
             this.btnExit.Size = new System.Drawing.Size(85, 24);
             // 
             // btnCancel
             // 
-            this.btnCancel.Location = new System.Drawing.Point(668, 597);
+            this.btnCancel.Location = new System.Drawing.Point(668, 660);
             this.btnCancel.Size = new System.Drawing.Size(78, 24);
             this.btnCancel.TabIndex = 19;
             // 
             // btnPrint
             // 
-            this.btnPrint.Location = new System.Drawing.Point(580, 597);
+            this.btnPrint.Location = new System.Drawing.Point(580, 660);
             this.btnPrint.Size = new System.Drawing.Size(78, 24);
             this.btnPrint.TabIndex = 18;
             // 
             // btnSave
             // 
-            this.btnSave.Location = new System.Drawing.Point(499, 597);
+            this.btnSave.Location = new System.Drawing.Point(499, 660);
             this.btnSave.Size = new System.Drawing.Size(71, 24);
             this.btnSave.TabIndex = 17;
             // 
@@ -215,487 +222,22 @@ namespace cc_attendance.att_frm_master
             this.tbc_employee.Location = new System.Drawing.Point(10, 62);
             this.tbc_employee.Name = "tbc_employee";
             this.tbc_employee.SelectedIndex = 0;
-            this.tbc_employee.Size = new System.Drawing.Size(822, 529);
-            this.tbc_employee.TabIndex = 20;
+            this.tbc_employee.Size = new System.Drawing.Size(822, 592);
+            this.tbc_employee.TabIndex = 0;
             // 
             // tbp_general
             // 
+            this.tbp_general.Controls.Add(this.groupBox5);
             this.tbp_general.Controls.Add(this.groupBox3);
             this.tbp_general.Controls.Add(this.groupBox4);
-            this.tbp_general.Controls.Add(this.groupBox5);
             this.tbp_general.Controls.Add(this.groupBox6);
             this.tbp_general.Location = new System.Drawing.Point(4, 23);
             this.tbp_general.Name = "tbp_general";
             this.tbp_general.Padding = new System.Windows.Forms.Padding(3);
-            this.tbp_general.Size = new System.Drawing.Size(814, 502);
+            this.tbp_general.Size = new System.Drawing.Size(814, 565);
             this.tbp_general.TabIndex = 0;
             this.tbp_general.Text = "General Info";
             this.tbp_general.UseVisualStyleBackColor = true;
-            // 
-            // groupBox3
-            // 
-            this.groupBox3.Controls.Add(this.label2);
-            this.groupBox3.Controls.Add(this.lbldepartment);
-            this.groupBox3.Controls.Add(this.cmb_category);
-            this.groupBox3.Controls.Add(this.cmb_department);
-            this.groupBox3.Controls.Add(this.lbldesignation);
-            this.groupBox3.Controls.Add(this.lblcategory);
-            this.groupBox3.Controls.Add(this.cmb_designation);
-            this.groupBox3.Controls.Add(this.label3);
-            this.groupBox3.Controls.Add(this.label4);
-            this.groupBox3.Controls.Add(this.label5);
-            this.groupBox3.Controls.Add(this.lbldef_shift);
-            this.groupBox3.Controls.Add(this.cmb_default_shift);
-            this.groupBox3.Location = new System.Drawing.Point(417, 6);
-            this.groupBox3.Name = "groupBox3";
-            this.groupBox3.Size = new System.Drawing.Size(385, 141);
-            this.groupBox3.TabIndex = 79;
-            this.groupBox3.TabStop = false;
-            this.groupBox3.Text = "Shift /  Department / Designation";
-            // 
-            // label2
-            // 
-            this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(89, 111);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(10, 14);
-            this.label2.TabIndex = 63;
-            this.label2.Text = ":";
-            // 
-            // lbldepartment
-            // 
-            this.lbldepartment.AutoSize = true;
-            this.lbldepartment.Location = new System.Drawing.Point(13, 22);
-            this.lbldepartment.Name = "lbldepartment";
-            this.lbldepartment.Size = new System.Drawing.Size(62, 14);
-            this.lbldepartment.TabIndex = 23;
-            this.lbldepartment.Text = "Department";
-            // 
-            // cmb_category
-            // 
-            this.cmb_category.BackColor = System.Drawing.SystemColors.Menu;
-            this.cmb_category.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cmb_category.FormattingEnabled = true;
-            this.cmb_category.Location = new System.Drawing.Point(102, 80);
-            this.cmb_category.Name = "cmb_category";
-            this.cmb_category.Size = new System.Drawing.Size(277, 22);
-            this.cmb_category.TabIndex = 5;
-            // 
-            // cmb_department
-            // 
-            this.cmb_department.BackColor = System.Drawing.SystemColors.Menu;
-            this.cmb_department.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cmb_department.FormattingEnabled = true;
-            this.cmb_department.Location = new System.Drawing.Point(103, 21);
-            this.cmb_department.Name = "cmb_department";
-            this.cmb_department.Size = new System.Drawing.Size(276, 22);
-            this.cmb_department.TabIndex = 3;
-            // 
-            // lbldesignation
-            // 
-            this.lbldesignation.AutoSize = true;
-            this.lbldesignation.Location = new System.Drawing.Point(13, 51);
-            this.lbldesignation.Name = "lbldesignation";
-            this.lbldesignation.Size = new System.Drawing.Size(63, 14);
-            this.lbldesignation.TabIndex = 25;
-            this.lbldesignation.Text = "Designation";
-            // 
-            // lblcategory
-            // 
-            this.lblcategory.AutoSize = true;
-            this.lblcategory.Location = new System.Drawing.Point(13, 83);
-            this.lblcategory.Name = "lblcategory";
-            this.lblcategory.Size = new System.Drawing.Size(51, 14);
-            this.lblcategory.TabIndex = 26;
-            this.lblcategory.Text = "Category";
-            // 
-            // cmb_designation
-            // 
-            this.cmb_designation.BackColor = System.Drawing.SystemColors.Menu;
-            this.cmb_designation.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cmb_designation.FormattingEnabled = true;
-            this.cmb_designation.Location = new System.Drawing.Point(103, 51);
-            this.cmb_designation.Name = "cmb_designation";
-            this.cmb_designation.Size = new System.Drawing.Size(276, 22);
-            this.cmb_designation.TabIndex = 4;
-            // 
-            // label3
-            // 
-            this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(90, 24);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(10, 14);
-            this.label3.TabIndex = 60;
-            this.label3.Text = ":";
-            // 
-            // label4
-            // 
-            this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(90, 51);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(10, 14);
-            this.label4.TabIndex = 61;
-            this.label4.Text = ":";
-            // 
-            // label5
-            // 
-            this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(89, 83);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(10, 14);
-            this.label5.TabIndex = 62;
-            this.label5.Text = ":";
-            // 
-            // lbldef_shift
-            // 
-            this.lbldef_shift.AutoSize = true;
-            this.lbldef_shift.Location = new System.Drawing.Point(13, 111);
-            this.lbldef_shift.Name = "lbldef_shift";
-            this.lbldef_shift.Size = new System.Drawing.Size(69, 14);
-            this.lbldef_shift.TabIndex = 50;
-            this.lbldef_shift.Text = "Default Shift ";
-            // 
-            // cmb_default_shift
-            // 
-            this.cmb_default_shift.BackColor = System.Drawing.SystemColors.Menu;
-            this.cmb_default_shift.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cmb_default_shift.FormattingEnabled = true;
-            this.cmb_default_shift.Location = new System.Drawing.Point(102, 108);
-            this.cmb_default_shift.Name = "cmb_default_shift";
-            this.cmb_default_shift.Size = new System.Drawing.Size(277, 22);
-            this.cmb_default_shift.TabIndex = 9;
-            // 
-            // groupBox4
-            // 
-            this.groupBox4.Controls.Add(this.dt_birth);
-            this.groupBox4.Controls.Add(this.label33);
-            this.groupBox4.Controls.Add(this.label34);
-            this.groupBox4.Controls.Add(this.pictureBox1);
-            this.groupBox4.Controls.Add(this.label9);
-            this.groupBox4.Controls.Add(this.lblempcode);
-            this.groupBox4.Controls.Add(this.lbladdress);
-            this.groupBox4.Controls.Add(this.txt_nicno);
-            this.groupBox4.Controls.Add(this.lblempname);
-            this.groupBox4.Controls.Add(this.txt_empid);
-            this.groupBox4.Controls.Add(this.txt_address3);
-            this.groupBox4.Controls.Add(this.txt_email);
-            this.groupBox4.Controls.Add(this.txt_address4);
-            this.groupBox4.Controls.Add(this.label16);
-            this.groupBox4.Controls.Add(this.lbltelno);
-            this.groupBox4.Controls.Add(this.label15);
-            this.groupBox4.Controls.Add(this.txt_empname);
-            this.groupBox4.Controls.Add(this.label14);
-            this.groupBox4.Controls.Add(this.txt_address1);
-            this.groupBox4.Controls.Add(this.label13);
-            this.groupBox4.Controls.Add(this.txtFilepath);
-            this.groupBox4.Controls.Add(this.lblemail);
-            this.groupBox4.Controls.Add(this.label1);
-            this.groupBox4.Controls.Add(this.txt_telno);
-            this.groupBox4.Controls.Add(this.btnBrowse);
-            this.groupBox4.Controls.Add(this.txt_address2);
-            this.groupBox4.Controls.Add(this.lblepfno);
-            this.groupBox4.Controls.Add(this.label12);
-            this.groupBox4.Controls.Add(this.rdo_male);
-            this.groupBox4.Controls.Add(this.label11);
-            this.groupBox4.Controls.Add(this.rdo_female);
-            this.groupBox4.Location = new System.Drawing.Point(6, 6);
-            this.groupBox4.Name = "groupBox4";
-            this.groupBox4.Size = new System.Drawing.Size(405, 484);
-            this.groupBox4.TabIndex = 80;
-            this.groupBox4.TabStop = false;
-            this.groupBox4.Text = "Personal";
-            // 
-            // dt_birth
-            // 
-            this.dt_birth.Location = new System.Drawing.Point(105, 122);
-            this.dt_birth.Name = "dt_birth";
-            this.dt_birth.Size = new System.Drawing.Size(276, 20);
-            this.dt_birth.TabIndex = 77;
-            this.dt_birth.Value = new System.DateTime(1999, 1, 1, 12, 0, 0, 0);
-            // 
-            // label33
-            // 
-            this.label33.AutoSize = true;
-            this.label33.Location = new System.Drawing.Point(14, 122);
-            this.label33.Name = "label33";
-            this.label33.Size = new System.Drawing.Size(69, 14);
-            this.label33.TabIndex = 75;
-            this.label33.Text = "Date Of Birth";
-            // 
-            // label34
-            // 
-            this.label34.AutoSize = true;
-            this.label34.Location = new System.Drawing.Point(96, 122);
-            this.label34.Name = "label34";
-            this.label34.Size = new System.Drawing.Size(10, 14);
-            this.label34.TabIndex = 76;
-            this.label34.Text = ":";
-            // 
-            // pictureBox1
-            // 
-            this.pictureBox1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pictureBox1.Location = new System.Drawing.Point(105, 328);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(159, 141);
-            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox1.TabIndex = 53;
-            this.pictureBox1.TabStop = false;
-            // 
-            // label9
-            // 
-            this.label9.AutoSize = true;
-            this.label9.Location = new System.Drawing.Point(96, 328);
-            this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(10, 14);
-            this.label9.TabIndex = 74;
-            this.label9.Text = ":";
-            // 
-            // lblempcode
-            // 
-            this.lblempcode.AutoSize = true;
-            this.lblempcode.Location = new System.Drawing.Point(14, 17);
-            this.lblempcode.Name = "lblempcode";
-            this.lblempcode.Size = new System.Drawing.Size(65, 14);
-            this.lblempcode.TabIndex = 19;
-            this.lblempcode.Text = "Employee ID";
-            // 
-            // lbladdress
-            // 
-            this.lbladdress.AutoSize = true;
-            this.lbladdress.Location = new System.Drawing.Point(14, 160);
-            this.lbladdress.Name = "lbladdress";
-            this.lbladdress.Size = new System.Drawing.Size(49, 14);
-            this.lbladdress.TabIndex = 36;
-            this.lbladdress.Text = "Address";
-            // 
-            // txt_nicno
-            // 
-            this.txt_nicno.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txt_nicno.Location = new System.Drawing.Point(108, 69);
-            this.txt_nicno.MaxLength = 12;
-            this.txt_nicno.Name = "txt_nicno";
-            this.txt_nicno.Size = new System.Drawing.Size(128, 20);
-            this.txt_nicno.TabIndex = 6;
-            this.txt_nicno.TextChanged += new System.EventHandler(this.txt_nicno_TextChanged);
-            // 
-            // lblempname
-            // 
-            this.lblempname.AutoSize = true;
-            this.lblempname.Location = new System.Drawing.Point(14, 45);
-            this.lblempname.Name = "lblempname";
-            this.lblempname.Size = new System.Drawing.Size(83, 14);
-            this.lblempname.TabIndex = 20;
-            this.lblempname.Text = "Employee Name";
-            // 
-            // txt_empid
-            // 
-            this.txt_empid.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txt_empid.Location = new System.Drawing.Point(108, 15);
-            this.txt_empid.MaxLength = 12;
-            this.txt_empid.Name = "txt_empid";
-            this.txt_empid.Size = new System.Drawing.Size(128, 20);
-            this.txt_empid.TabIndex = 1;
-            this.txt_empid.Leave += new System.EventHandler(this.txt_empid_Leave);
-            // 
-            // txt_address3
-            // 
-            this.txt_address3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txt_address3.Location = new System.Drawing.Point(105, 208);
-            this.txt_address3.MaxLength = 50;
-            this.txt_address3.Name = "txt_address3";
-            this.txt_address3.Size = new System.Drawing.Size(282, 20);
-            this.txt_address3.TabIndex = 14;
-            // 
-            // txt_email
-            // 
-            this.txt_email.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txt_email.Location = new System.Drawing.Point(106, 260);
-            this.txt_email.MaxLength = 50;
-            this.txt_email.Name = "txt_email";
-            this.txt_email.Size = new System.Drawing.Size(281, 20);
-            this.txt_email.TabIndex = 17;
-            // 
-            // txt_address4
-            // 
-            this.txt_address4.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txt_address4.Location = new System.Drawing.Point(106, 234);
-            this.txt_address4.MaxLength = 50;
-            this.txt_address4.Name = "txt_address4";
-            this.txt_address4.Size = new System.Drawing.Size(282, 20);
-            this.txt_address4.TabIndex = 15;
-            // 
-            // label16
-            // 
-            this.label16.AutoSize = true;
-            this.label16.Location = new System.Drawing.Point(96, 287);
-            this.label16.Name = "label16";
-            this.label16.Size = new System.Drawing.Size(10, 14);
-            this.label16.TabIndex = 73;
-            this.label16.Text = ":";
-            // 
-            // lbltelno
-            // 
-            this.lbltelno.AutoSize = true;
-            this.lbltelno.Location = new System.Drawing.Point(14, 288);
-            this.lbltelno.Name = "lbltelno";
-            this.lbltelno.Size = new System.Drawing.Size(66, 14);
-            this.lbltelno.TabIndex = 43;
-            this.lbltelno.Text = "Contact / Tel";
-            // 
-            // label15
-            // 
-            this.label15.AutoSize = true;
-            this.label15.Location = new System.Drawing.Point(96, 262);
-            this.label15.Name = "label15";
-            this.label15.Size = new System.Drawing.Size(10, 14);
-            this.label15.TabIndex = 72;
-            this.label15.Text = ":";
-            // 
-            // txt_empname
-            // 
-            this.txt_empname.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txt_empname.Location = new System.Drawing.Point(108, 43);
-            this.txt_empname.MaxLength = 50;
-            this.txt_empname.Name = "txt_empname";
-            this.txt_empname.Size = new System.Drawing.Size(248, 20);
-            this.txt_empname.TabIndex = 2;
-            // 
-            // label14
-            // 
-            this.label14.AutoSize = true;
-            this.label14.Location = new System.Drawing.Point(96, 160);
-            this.label14.Name = "label14";
-            this.label14.Size = new System.Drawing.Size(10, 14);
-            this.label14.TabIndex = 71;
-            this.label14.Text = ":";
-            // 
-            // txt_address1
-            // 
-            this.txt_address1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txt_address1.Location = new System.Drawing.Point(106, 158);
-            this.txt_address1.MaxLength = 50;
-            this.txt_address1.Name = "txt_address1";
-            this.txt_address1.Size = new System.Drawing.Size(282, 20);
-            this.txt_address1.TabIndex = 12;
-            // 
-            // label13
-            // 
-            this.label13.AutoSize = true;
-            this.label13.Location = new System.Drawing.Point(96, 71);
-            this.label13.Name = "label13";
-            this.label13.Size = new System.Drawing.Size(10, 14);
-            this.label13.TabIndex = 70;
-            this.label13.Text = ":";
-            // 
-            // txtFilepath
-            // 
-            this.txtFilepath.BackColor = System.Drawing.SystemColors.MenuBar;
-            this.txtFilepath.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtFilepath.Location = new System.Drawing.Point(125, 328);
-            this.txtFilepath.MaxLength = 50;
-            this.txtFilepath.Name = "txtFilepath";
-            this.txtFilepath.ReadOnly = true;
-            this.txtFilepath.Size = new System.Drawing.Size(111, 20);
-            this.txtFilepath.TabIndex = 55;
-            this.txtFilepath.Visible = false;
-            // 
-            // lblemail
-            // 
-            this.lblemail.AutoSize = true;
-            this.lblemail.Location = new System.Drawing.Point(15, 262);
-            this.lblemail.Name = "lblemail";
-            this.lblemail.Size = new System.Drawing.Size(38, 14);
-            this.lblemail.TabIndex = 44;
-            this.lblemail.Text = "E-mail ";
-            // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(14, 328);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(86, 14);
-            this.label1.TabIndex = 54;
-            this.label1.Text = "Employee Photo ";
-            // 
-            // txt_telno
-            // 
-            this.txt_telno.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txt_telno.Location = new System.Drawing.Point(106, 286);
-            this.txt_telno.MaxLength = 10;
-            this.txt_telno.Name = "txt_telno";
-            this.txt_telno.Size = new System.Drawing.Size(129, 20);
-            this.txt_telno.TabIndex = 16;
-            // 
-            // btnBrowse
-            // 
-            this.btnBrowse.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnBrowse.Location = new System.Drawing.Point(291, 328);
-            this.btnBrowse.Name = "btnBrowse";
-            this.btnBrowse.Size = new System.Drawing.Size(96, 23);
-            this.btnBrowse.TabIndex = 56;
-            this.btnBrowse.Text = "&Browse...";
-            this.btnBrowse.UseVisualStyleBackColor = true;
-            this.btnBrowse.Click += new System.EventHandler(this.btnBrowse_Click);
-            // 
-            // txt_address2
-            // 
-            this.txt_address2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txt_address2.Location = new System.Drawing.Point(106, 182);
-            this.txt_address2.MaxLength = 50;
-            this.txt_address2.Name = "txt_address2";
-            this.txt_address2.Size = new System.Drawing.Size(282, 20);
-            this.txt_address2.TabIndex = 13;
-            // 
-            // lblepfno
-            // 
-            this.lblepfno.AutoSize = true;
-            this.lblepfno.Location = new System.Drawing.Point(14, 71);
-            this.lblepfno.Name = "lblepfno";
-            this.lblepfno.Size = new System.Drawing.Size(39, 14);
-            this.lblepfno.TabIndex = 29;
-            this.lblepfno.Text = "NIC No";
-            // 
-            // label12
-            // 
-            this.label12.AutoSize = true;
-            this.label12.Location = new System.Drawing.Point(96, 45);
-            this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(10, 14);
-            this.label12.TabIndex = 69;
-            this.label12.Text = ":";
-            // 
-            // rdo_male
-            // 
-            this.rdo_male.AutoSize = true;
-            this.rdo_male.Location = new System.Drawing.Point(106, 95);
-            this.rdo_male.Name = "rdo_male";
-            this.rdo_male.Size = new System.Drawing.Size(47, 18);
-            this.rdo_male.TabIndex = 51;
-            this.rdo_male.TabStop = true;
-            this.rdo_male.Text = "Male";
-            this.rdo_male.UseVisualStyleBackColor = true;
-            this.rdo_male.CheckedChanged += new System.EventHandler(this.rdo_male_CheckedChanged);
-            // 
-            // label11
-            // 
-            this.label11.AutoSize = true;
-            this.label11.Location = new System.Drawing.Point(96, 17);
-            this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(10, 14);
-            this.label11.TabIndex = 68;
-            this.label11.Text = ":";
-            // 
-            // rdo_female
-            // 
-            this.rdo_female.AutoSize = true;
-            this.rdo_female.Location = new System.Drawing.Point(159, 95);
-            this.rdo_female.Name = "rdo_female";
-            this.rdo_female.Size = new System.Drawing.Size(59, 18);
-            this.rdo_female.TabIndex = 52;
-            this.rdo_female.TabStop = true;
-            this.rdo_female.Text = "Female";
-            this.rdo_female.UseVisualStyleBackColor = true;
-            this.rdo_female.CheckedChanged += new System.EventHandler(this.rdo_female_CheckedChanged);
             // 
             // groupBox5
             // 
@@ -734,12 +276,13 @@ namespace cc_attendance.att_frm_master
             this.groupBox5.Controls.Add(this.lblnicno);
             this.groupBox5.Controls.Add(this.label7);
             this.groupBox5.Controls.Add(this.label6);
-            this.groupBox5.Location = new System.Drawing.Point(417, 153);
+            this.groupBox5.Location = new System.Drawing.Point(418, 289);
             this.groupBox5.Name = "groupBox5";
             this.groupBox5.Size = new System.Drawing.Size(385, 232);
             this.groupBox5.TabIndex = 81;
             this.groupBox5.TabStop = false;
             this.groupBox5.Text = "Salary";
+            this.groupBox5.Visible = false;
             // 
             // cmb_pymtmode
             // 
@@ -1055,12 +598,537 @@ namespace cc_attendance.att_frm_master
             this.label6.TabIndex = 63;
             this.label6.Text = ":";
             // 
+            // groupBox3
+            // 
+            this.groupBox3.Controls.Add(this.label2);
+            this.groupBox3.Controls.Add(this.lbldepartment);
+            this.groupBox3.Controls.Add(this.cmb_category);
+            this.groupBox3.Controls.Add(this.cmb_department);
+            this.groupBox3.Controls.Add(this.lbldesignation);
+            this.groupBox3.Controls.Add(this.lblcategory);
+            this.groupBox3.Controls.Add(this.cmb_designation);
+            this.groupBox3.Controls.Add(this.label3);
+            this.groupBox3.Controls.Add(this.label4);
+            this.groupBox3.Controls.Add(this.label5);
+            this.groupBox3.Controls.Add(this.lbldef_shift);
+            this.groupBox3.Controls.Add(this.cmb_default_shift);
+            this.groupBox3.Location = new System.Drawing.Point(417, 6);
+            this.groupBox3.Name = "groupBox3";
+            this.groupBox3.Size = new System.Drawing.Size(385, 141);
+            this.groupBox3.TabIndex = 79;
+            this.groupBox3.TabStop = false;
+            this.groupBox3.Text = "Shift /  Department / Designation";
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Location = new System.Drawing.Point(89, 111);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(10, 14);
+            this.label2.TabIndex = 63;
+            this.label2.Text = ":";
+            // 
+            // lbldepartment
+            // 
+            this.lbldepartment.AutoSize = true;
+            this.lbldepartment.Location = new System.Drawing.Point(13, 22);
+            this.lbldepartment.Name = "lbldepartment";
+            this.lbldepartment.Size = new System.Drawing.Size(62, 14);
+            this.lbldepartment.TabIndex = 23;
+            this.lbldepartment.Text = "Department";
+            // 
+            // cmb_category
+            // 
+            this.cmb_category.BackColor = System.Drawing.SystemColors.Menu;
+            this.cmb_category.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.cmb_category.FormattingEnabled = true;
+            this.cmb_category.Location = new System.Drawing.Point(102, 80);
+            this.cmb_category.Name = "cmb_category";
+            this.cmb_category.Size = new System.Drawing.Size(277, 22);
+            this.cmb_category.TabIndex = 2;
+            // 
+            // cmb_department
+            // 
+            this.cmb_department.BackColor = System.Drawing.SystemColors.Menu;
+            this.cmb_department.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.cmb_department.FormattingEnabled = true;
+            this.cmb_department.Location = new System.Drawing.Point(103, 21);
+            this.cmb_department.Name = "cmb_department";
+            this.cmb_department.Size = new System.Drawing.Size(276, 22);
+            this.cmb_department.TabIndex = 0;
+            // 
+            // lbldesignation
+            // 
+            this.lbldesignation.AutoSize = true;
+            this.lbldesignation.Location = new System.Drawing.Point(13, 51);
+            this.lbldesignation.Name = "lbldesignation";
+            this.lbldesignation.Size = new System.Drawing.Size(63, 14);
+            this.lbldesignation.TabIndex = 25;
+            this.lbldesignation.Text = "Designation";
+            // 
+            // lblcategory
+            // 
+            this.lblcategory.AutoSize = true;
+            this.lblcategory.Location = new System.Drawing.Point(13, 83);
+            this.lblcategory.Name = "lblcategory";
+            this.lblcategory.Size = new System.Drawing.Size(51, 14);
+            this.lblcategory.TabIndex = 26;
+            this.lblcategory.Text = "Category";
+            // 
+            // cmb_designation
+            // 
+            this.cmb_designation.BackColor = System.Drawing.SystemColors.Menu;
+            this.cmb_designation.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.cmb_designation.FormattingEnabled = true;
+            this.cmb_designation.Location = new System.Drawing.Point(103, 51);
+            this.cmb_designation.Name = "cmb_designation";
+            this.cmb_designation.Size = new System.Drawing.Size(276, 22);
+            this.cmb_designation.TabIndex = 1;
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Location = new System.Drawing.Point(90, 24);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(10, 14);
+            this.label3.TabIndex = 60;
+            this.label3.Text = ":";
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Location = new System.Drawing.Point(90, 51);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(10, 14);
+            this.label4.TabIndex = 61;
+            this.label4.Text = ":";
+            // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.Location = new System.Drawing.Point(89, 83);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(10, 14);
+            this.label5.TabIndex = 62;
+            this.label5.Text = ":";
+            // 
+            // lbldef_shift
+            // 
+            this.lbldef_shift.AutoSize = true;
+            this.lbldef_shift.Location = new System.Drawing.Point(13, 111);
+            this.lbldef_shift.Name = "lbldef_shift";
+            this.lbldef_shift.Size = new System.Drawing.Size(69, 14);
+            this.lbldef_shift.TabIndex = 50;
+            this.lbldef_shift.Text = "Default Shift ";
+            // 
+            // cmb_default_shift
+            // 
+            this.cmb_default_shift.BackColor = System.Drawing.SystemColors.Menu;
+            this.cmb_default_shift.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.cmb_default_shift.FormattingEnabled = true;
+            this.cmb_default_shift.Location = new System.Drawing.Point(102, 108);
+            this.cmb_default_shift.Name = "cmb_default_shift";
+            this.cmb_default_shift.Size = new System.Drawing.Size(277, 22);
+            this.cmb_default_shift.TabIndex = 3;
+            // 
+            // groupBox4
+            // 
+            this.groupBox4.Controls.Add(this.label38);
+            this.groupBox4.Controls.Add(this.label37);
+            this.groupBox4.Controls.Add(this.txtInitials);
+            this.groupBox4.Controls.Add(this.txtLname);
+            this.groupBox4.Controls.Add(this.label36);
+            this.groupBox4.Controls.Add(this.label35);
+            this.groupBox4.Controls.Add(this.dt_birth);
+            this.groupBox4.Controls.Add(this.label33);
+            this.groupBox4.Controls.Add(this.label34);
+            this.groupBox4.Controls.Add(this.pictureBox1);
+            this.groupBox4.Controls.Add(this.label9);
+            this.groupBox4.Controls.Add(this.lblempcode);
+            this.groupBox4.Controls.Add(this.lbladdress);
+            this.groupBox4.Controls.Add(this.txt_nicno);
+            this.groupBox4.Controls.Add(this.lblempname);
+            this.groupBox4.Controls.Add(this.txt_empid);
+            this.groupBox4.Controls.Add(this.txt_address3);
+            this.groupBox4.Controls.Add(this.txt_email);
+            this.groupBox4.Controls.Add(this.txt_address4);
+            this.groupBox4.Controls.Add(this.label16);
+            this.groupBox4.Controls.Add(this.lbltelno);
+            this.groupBox4.Controls.Add(this.label15);
+            this.groupBox4.Controls.Add(this.txt_empname);
+            this.groupBox4.Controls.Add(this.label14);
+            this.groupBox4.Controls.Add(this.txt_address1);
+            this.groupBox4.Controls.Add(this.label13);
+            this.groupBox4.Controls.Add(this.txtFilepath);
+            this.groupBox4.Controls.Add(this.lblemail);
+            this.groupBox4.Controls.Add(this.label1);
+            this.groupBox4.Controls.Add(this.txt_telno);
+            this.groupBox4.Controls.Add(this.btnBrowse);
+            this.groupBox4.Controls.Add(this.txt_address2);
+            this.groupBox4.Controls.Add(this.lblepfno);
+            this.groupBox4.Controls.Add(this.label12);
+            this.groupBox4.Controls.Add(this.rdo_male);
+            this.groupBox4.Controls.Add(this.label11);
+            this.groupBox4.Controls.Add(this.rdo_female);
+            this.groupBox4.Location = new System.Drawing.Point(6, 6);
+            this.groupBox4.Name = "groupBox4";
+            this.groupBox4.Size = new System.Drawing.Size(405, 553);
+            this.groupBox4.TabIndex = 0;
+            this.groupBox4.TabStop = false;
+            this.groupBox4.Text = "Personal";
+            // 
+            // label38
+            // 
+            this.label38.AutoSize = true;
+            this.label38.Location = new System.Drawing.Point(96, 99);
+            this.label38.Name = "label38";
+            this.label38.Size = new System.Drawing.Size(10, 14);
+            this.label38.TabIndex = 83;
+            this.label38.Text = ":";
+            // 
+            // label37
+            // 
+            this.label37.AutoSize = true;
+            this.label37.Location = new System.Drawing.Point(96, 73);
+            this.label37.Name = "label37";
+            this.label37.Size = new System.Drawing.Size(10, 14);
+            this.label37.TabIndex = 82;
+            this.label37.Text = ":";
+            // 
+            // txtInitials
+            // 
+            this.txtInitials.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtInitials.Location = new System.Drawing.Point(108, 97);
+            this.txtInitials.MaxLength = 50;
+            this.txtInitials.Name = "txtInitials";
+            this.txtInitials.Size = new System.Drawing.Size(248, 20);
+            this.txtInitials.TabIndex = 3;
+            // 
+            // txtLname
+            // 
+            this.txtLname.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtLname.Location = new System.Drawing.Point(108, 71);
+            this.txtLname.MaxLength = 50;
+            this.txtLname.Name = "txtLname";
+            this.txtLname.Size = new System.Drawing.Size(248, 20);
+            this.txtLname.TabIndex = 2;
+            // 
+            // label36
+            // 
+            this.label36.AutoSize = true;
+            this.label36.Location = new System.Drawing.Point(13, 99);
+            this.label36.Name = "label36";
+            this.label36.Size = new System.Drawing.Size(36, 14);
+            this.label36.TabIndex = 79;
+            this.label36.Text = "Initials";
+            // 
+            // label35
+            // 
+            this.label35.AutoSize = true;
+            this.label35.Location = new System.Drawing.Point(13, 71);
+            this.label35.Name = "label35";
+            this.label35.Size = new System.Drawing.Size(58, 14);
+            this.label35.TabIndex = 78;
+            this.label35.Text = "Last Name";
+            // 
+            // dt_birth
+            // 
+            this.dt_birth.Location = new System.Drawing.Point(105, 183);
+            this.dt_birth.Name = "dt_birth";
+            this.dt_birth.Size = new System.Drawing.Size(276, 20);
+            this.dt_birth.TabIndex = 7;
+            this.dt_birth.Value = new System.DateTime(1999, 1, 1, 12, 0, 0, 0);
+            // 
+            // label33
+            // 
+            this.label33.AutoSize = true;
+            this.label33.Location = new System.Drawing.Point(14, 183);
+            this.label33.Name = "label33";
+            this.label33.Size = new System.Drawing.Size(69, 14);
+            this.label33.TabIndex = 75;
+            this.label33.Text = "Date Of Birth";
+            // 
+            // label34
+            // 
+            this.label34.AutoSize = true;
+            this.label34.Location = new System.Drawing.Point(96, 183);
+            this.label34.Name = "label34";
+            this.label34.Size = new System.Drawing.Size(10, 14);
+            this.label34.TabIndex = 76;
+            this.label34.Text = ":";
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pictureBox1.Location = new System.Drawing.Point(105, 389);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(159, 141);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox1.TabIndex = 53;
+            this.pictureBox1.TabStop = false;
+            // 
+            // label9
+            // 
+            this.label9.AutoSize = true;
+            this.label9.Location = new System.Drawing.Point(96, 389);
+            this.label9.Name = "label9";
+            this.label9.Size = new System.Drawing.Size(10, 14);
+            this.label9.TabIndex = 74;
+            this.label9.Text = ":";
+            // 
+            // lblempcode
+            // 
+            this.lblempcode.AutoSize = true;
+            this.lblempcode.Location = new System.Drawing.Point(14, 17);
+            this.lblempcode.Name = "lblempcode";
+            this.lblempcode.Size = new System.Drawing.Size(65, 14);
+            this.lblempcode.TabIndex = 19;
+            this.lblempcode.Text = "Employee ID";
+            // 
+            // lbladdress
+            // 
+            this.lbladdress.AutoSize = true;
+            this.lbladdress.Location = new System.Drawing.Point(14, 221);
+            this.lbladdress.Name = "lbladdress";
+            this.lbladdress.Size = new System.Drawing.Size(49, 14);
+            this.lbladdress.TabIndex = 36;
+            this.lbladdress.Text = "Address";
+            // 
+            // txt_nicno
+            // 
+            this.txt_nicno.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txt_nicno.Location = new System.Drawing.Point(108, 130);
+            this.txt_nicno.MaxLength = 12;
+            this.txt_nicno.Name = "txt_nicno";
+            this.txt_nicno.Size = new System.Drawing.Size(128, 20);
+            this.txt_nicno.TabIndex = 4;
+            this.txt_nicno.TextChanged += new System.EventHandler(this.txt_nicno_TextChanged);
+            // 
+            // lblempname
+            // 
+            this.lblempname.AutoSize = true;
+            this.lblempname.Location = new System.Drawing.Point(13, 45);
+            this.lblempname.Name = "lblempname";
+            this.lblempname.Size = new System.Drawing.Size(58, 14);
+            this.lblempname.TabIndex = 20;
+            this.lblempname.Text = "First Name";
+            // 
+            // txt_empid
+            // 
+            this.txt_empid.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txt_empid.Location = new System.Drawing.Point(108, 15);
+            this.txt_empid.MaxLength = 12;
+            this.txt_empid.Name = "txt_empid";
+            this.txt_empid.Size = new System.Drawing.Size(128, 20);
+            this.txt_empid.TabIndex = 0;
+            this.txt_empid.Leave += new System.EventHandler(this.txt_empid_Leave);
+            // 
+            // txt_address3
+            // 
+            this.txt_address3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txt_address3.Location = new System.Drawing.Point(105, 269);
+            this.txt_address3.MaxLength = 50;
+            this.txt_address3.Name = "txt_address3";
+            this.txt_address3.Size = new System.Drawing.Size(282, 20);
+            this.txt_address3.TabIndex = 10;
+            // 
+            // txt_email
+            // 
+            this.txt_email.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txt_email.Location = new System.Drawing.Point(106, 321);
+            this.txt_email.MaxLength = 50;
+            this.txt_email.Name = "txt_email";
+            this.txt_email.Size = new System.Drawing.Size(281, 20);
+            this.txt_email.TabIndex = 12;
+            // 
+            // txt_address4
+            // 
+            this.txt_address4.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txt_address4.Location = new System.Drawing.Point(106, 295);
+            this.txt_address4.MaxLength = 50;
+            this.txt_address4.Name = "txt_address4";
+            this.txt_address4.Size = new System.Drawing.Size(282, 20);
+            this.txt_address4.TabIndex = 11;
+            // 
+            // label16
+            // 
+            this.label16.AutoSize = true;
+            this.label16.Location = new System.Drawing.Point(96, 348);
+            this.label16.Name = "label16";
+            this.label16.Size = new System.Drawing.Size(10, 14);
+            this.label16.TabIndex = 73;
+            this.label16.Text = ":";
+            // 
+            // lbltelno
+            // 
+            this.lbltelno.AutoSize = true;
+            this.lbltelno.Location = new System.Drawing.Point(14, 349);
+            this.lbltelno.Name = "lbltelno";
+            this.lbltelno.Size = new System.Drawing.Size(66, 14);
+            this.lbltelno.TabIndex = 43;
+            this.lbltelno.Text = "Contact / Tel";
+            // 
+            // label15
+            // 
+            this.label15.AutoSize = true;
+            this.label15.Location = new System.Drawing.Point(96, 323);
+            this.label15.Name = "label15";
+            this.label15.Size = new System.Drawing.Size(10, 14);
+            this.label15.TabIndex = 72;
+            this.label15.Text = ":";
+            // 
+            // txt_empname
+            // 
+            this.txt_empname.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txt_empname.Location = new System.Drawing.Point(108, 43);
+            this.txt_empname.MaxLength = 50;
+            this.txt_empname.Name = "txt_empname";
+            this.txt_empname.Size = new System.Drawing.Size(248, 20);
+            this.txt_empname.TabIndex = 1;
+            // 
+            // label14
+            // 
+            this.label14.AutoSize = true;
+            this.label14.Location = new System.Drawing.Point(96, 221);
+            this.label14.Name = "label14";
+            this.label14.Size = new System.Drawing.Size(10, 14);
+            this.label14.TabIndex = 71;
+            this.label14.Text = ":";
+            // 
+            // txt_address1
+            // 
+            this.txt_address1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txt_address1.Location = new System.Drawing.Point(106, 219);
+            this.txt_address1.MaxLength = 50;
+            this.txt_address1.Name = "txt_address1";
+            this.txt_address1.Size = new System.Drawing.Size(282, 20);
+            this.txt_address1.TabIndex = 8;
+            // 
+            // label13
+            // 
+            this.label13.AutoSize = true;
+            this.label13.Location = new System.Drawing.Point(96, 132);
+            this.label13.Name = "label13";
+            this.label13.Size = new System.Drawing.Size(10, 14);
+            this.label13.TabIndex = 70;
+            this.label13.Text = ":";
+            // 
+            // txtFilepath
+            // 
+            this.txtFilepath.BackColor = System.Drawing.SystemColors.MenuBar;
+            this.txtFilepath.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtFilepath.Location = new System.Drawing.Point(125, 389);
+            this.txtFilepath.MaxLength = 50;
+            this.txtFilepath.Name = "txtFilepath";
+            this.txtFilepath.ReadOnly = true;
+            this.txtFilepath.Size = new System.Drawing.Size(111, 20);
+            this.txtFilepath.TabIndex = 55;
+            this.txtFilepath.Visible = false;
+            // 
+            // lblemail
+            // 
+            this.lblemail.AutoSize = true;
+            this.lblemail.Location = new System.Drawing.Point(15, 323);
+            this.lblemail.Name = "lblemail";
+            this.lblemail.Size = new System.Drawing.Size(38, 14);
+            this.lblemail.TabIndex = 44;
+            this.lblemail.Text = "E-mail ";
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Location = new System.Drawing.Point(14, 389);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(86, 14);
+            this.label1.TabIndex = 54;
+            this.label1.Text = "Employee Photo ";
+            // 
+            // txt_telno
+            // 
+            this.txt_telno.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txt_telno.Location = new System.Drawing.Point(106, 347);
+            this.txt_telno.MaxLength = 10;
+            this.txt_telno.Name = "txt_telno";
+            this.txt_telno.Size = new System.Drawing.Size(129, 20);
+            this.txt_telno.TabIndex = 13;
+            // 
+            // btnBrowse
+            // 
+            this.btnBrowse.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnBrowse.Location = new System.Drawing.Point(291, 389);
+            this.btnBrowse.Name = "btnBrowse";
+            this.btnBrowse.Size = new System.Drawing.Size(96, 23);
+            this.btnBrowse.TabIndex = 14;
+            this.btnBrowse.Text = "&Browse...";
+            this.btnBrowse.UseVisualStyleBackColor = true;
+            this.btnBrowse.Click += new System.EventHandler(this.btnBrowse_Click);
+            // 
+            // txt_address2
+            // 
+            this.txt_address2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txt_address2.Location = new System.Drawing.Point(106, 243);
+            this.txt_address2.MaxLength = 50;
+            this.txt_address2.Name = "txt_address2";
+            this.txt_address2.Size = new System.Drawing.Size(282, 20);
+            this.txt_address2.TabIndex = 9;
+            // 
+            // lblepfno
+            // 
+            this.lblepfno.AutoSize = true;
+            this.lblepfno.Location = new System.Drawing.Point(14, 132);
+            this.lblepfno.Name = "lblepfno";
+            this.lblepfno.Size = new System.Drawing.Size(39, 14);
+            this.lblepfno.TabIndex = 29;
+            this.lblepfno.Text = "NIC No";
+            // 
+            // label12
+            // 
+            this.label12.AutoSize = true;
+            this.label12.Location = new System.Drawing.Point(96, 45);
+            this.label12.Name = "label12";
+            this.label12.Size = new System.Drawing.Size(10, 14);
+            this.label12.TabIndex = 69;
+            this.label12.Text = ":";
+            // 
+            // rdo_male
+            // 
+            this.rdo_male.AutoSize = true;
+            this.rdo_male.Location = new System.Drawing.Point(106, 156);
+            this.rdo_male.Name = "rdo_male";
+            this.rdo_male.Size = new System.Drawing.Size(47, 18);
+            this.rdo_male.TabIndex = 5;
+            this.rdo_male.TabStop = true;
+            this.rdo_male.Text = "Male";
+            this.rdo_male.UseVisualStyleBackColor = true;
+            this.rdo_male.CheckedChanged += new System.EventHandler(this.rdo_male_CheckedChanged);
+            // 
+            // label11
+            // 
+            this.label11.AutoSize = true;
+            this.label11.Location = new System.Drawing.Point(96, 17);
+            this.label11.Name = "label11";
+            this.label11.Size = new System.Drawing.Size(10, 14);
+            this.label11.TabIndex = 68;
+            this.label11.Text = ":";
+            // 
+            // rdo_female
+            // 
+            this.rdo_female.AutoSize = true;
+            this.rdo_female.Location = new System.Drawing.Point(159, 156);
+            this.rdo_female.Name = "rdo_female";
+            this.rdo_female.Size = new System.Drawing.Size(59, 18);
+            this.rdo_female.TabIndex = 6;
+            this.rdo_female.TabStop = true;
+            this.rdo_female.Text = "Female";
+            this.rdo_female.UseVisualStyleBackColor = true;
+            this.rdo_female.CheckedChanged += new System.EventHandler(this.rdo_female_CheckedChanged);
+            // 
             // groupBox6
             // 
             this.groupBox6.Controls.Add(this.chkAllowance);
             this.groupBox6.Controls.Add(this.chk_active);
             this.groupBox6.Controls.Add(this.chkPer);
-            this.groupBox6.Location = new System.Drawing.Point(417, 391);
+            this.groupBox6.Location = new System.Drawing.Point(417, 172);
             this.groupBox6.Name = "groupBox6";
             this.groupBox6.Size = new System.Drawing.Size(386, 99);
             this.groupBox6.TabIndex = 82;
@@ -1075,7 +1143,7 @@ namespace cc_attendance.att_frm_master
             this.chkAllowance.Location = new System.Drawing.Point(21, 45);
             this.chkAllowance.Name = "chkAllowance";
             this.chkAllowance.Size = new System.Drawing.Size(138, 19);
-            this.chkAllowance.TabIndex = 59;
+            this.chkAllowance.TabIndex = 1;
             this.chkAllowance.Text = "Standard Allowances";
             this.chkAllowance.UseVisualStyleBackColor = true;
             // 
@@ -1087,7 +1155,7 @@ namespace cc_attendance.att_frm_master
             this.chk_active.Location = new System.Drawing.Point(21, 21);
             this.chk_active.Name = "chk_active";
             this.chk_active.Size = new System.Drawing.Size(54, 19);
-            this.chk_active.TabIndex = 49;
+            this.chk_active.TabIndex = 0;
             this.chk_active.Text = "Active";
             this.chk_active.UseVisualStyleBackColor = true;
             // 
@@ -1099,7 +1167,7 @@ namespace cc_attendance.att_frm_master
             this.chkPer.Location = new System.Drawing.Point(21, 70);
             this.chkPer.Name = "chkPer";
             this.chkPer.Size = new System.Drawing.Size(84, 19);
-            this.chkPer.TabIndex = 58;
+            this.chkPer.TabIndex = 2;
             this.chkPer.Text = "Permanent";
             this.chkPer.UseVisualStyleBackColor = true;
             // 
@@ -1109,7 +1177,7 @@ namespace cc_attendance.att_frm_master
             this.tbp_other.Location = new System.Drawing.Point(4, 23);
             this.tbp_other.Name = "tbp_other";
             this.tbp_other.Padding = new System.Windows.Forms.Padding(3);
-            this.tbp_other.Size = new System.Drawing.Size(814, 502);
+            this.tbp_other.Size = new System.Drawing.Size(814, 565);
             this.tbp_other.TabIndex = 1;
             this.tbp_other.Text = "Other Info";
             this.tbp_other.UseVisualStyleBackColor = true;
@@ -1135,7 +1203,7 @@ namespace cc_attendance.att_frm_master
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 14F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(846, 690);
+            this.ClientSize = new System.Drawing.Size(846, 753);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "FrmMast_01Employee";
             this.Text = "Employee";
@@ -1146,13 +1214,13 @@ namespace cc_attendance.att_frm_master
             this.panel1.ResumeLayout(false);
             this.tbc_employee.ResumeLayout(false);
             this.tbp_general.ResumeLayout(false);
+            this.groupBox5.ResumeLayout(false);
+            this.groupBox5.PerformLayout();
             this.groupBox3.ResumeLayout(false);
             this.groupBox3.PerformLayout();
             this.groupBox4.ResumeLayout(false);
             this.groupBox4.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
-            this.groupBox5.ResumeLayout(false);
-            this.groupBox5.PerformLayout();
             this.groupBox6.ResumeLayout(false);
             this.groupBox6.PerformLayout();
             this.tbp_other.ResumeLayout(false);
@@ -1258,6 +1326,12 @@ namespace cc_attendance.att_frm_master
         private System.Windows.Forms.TabPage tbp_other;
         private System.Windows.Forms.Panel pnl_other_controls;
         private System.Windows.Forms.GroupBox groupBox2;
+        private System.Windows.Forms.Label label38;
+        private System.Windows.Forms.Label label37;
+        private System.Windows.Forms.TextBox txtInitials;
+        private System.Windows.Forms.TextBox txtLname;
+        private System.Windows.Forms.Label label36;
+        private System.Windows.Forms.Label label35;
 
     }
 }

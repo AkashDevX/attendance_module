@@ -110,6 +110,8 @@ namespace cc_attendance.att_frm_master
             txt_cursal.Enabled = unLock && allow_sal_edit;
             txt_email.Enabled = unLock;
             txt_empname.Enabled = unLock;
+            txtInitials.Enabled = unLock;
+            txtLname.Enabled = unLock;
             txt_epfno.Enabled = unLock;
             txt_nicno.Enabled = unLock;
             txt_telno.Enabled = unLock;
@@ -167,6 +169,8 @@ namespace cc_attendance.att_frm_master
             txt_email.Clear();
             txt_empid.Clear();
             txt_empname.Clear();
+            txtLname.Clear();
+            txtInitials.Clear();
             txt_epfno.Clear();
             txt_nicno.Clear();
             txt_telno.Clear();
@@ -235,13 +239,16 @@ namespace cc_attendance.att_frm_master
             if (cmb_category.SelectedIndex != -1)
             { obj_frm._Category = ((Cls_JobCategory)cmb_category.SelectedItem)._Code.Trim(); }
             obj_frm._Code = txt_empid.Text.Trim();
-            obj_frm._Company = txt_empname.Text.Trim();
+           // obj_frm._Company = textBox2.Text+" "+txt_empname.Text + " " + textBox1.Text;
+            obj_frm._Lname = txtLname.Text;
+            obj_frm._Fname = txt_empname.Text;
+            obj_frm._Initials = txtInitials.Text;
             obj_frm._CurrentSalary = decimal.Parse("0" + txt_cursal.Text);
             obj_frm._DailyRate = decimal.Parse("0" + txt_dailyrate.Text);
             obj_frm._DateRecruited = dtp_daterecruited.Value;
             if (cmb_department.SelectedIndex != -1)
             { obj_frm._Department = ((Cls_Department)cmb_department.SelectedItem)._Code.Trim(); }
-            obj_frm._Description = txt_empname.Text.Trim();
+            obj_frm._Description = txtInitials.Text + " " + txt_empname.Text + " " + txtLname.Text;
             if (cmb_designation.SelectedIndex != -1)
             { obj_frm._Designation = ((Cls_Designation)cmb_designation.SelectedItem)._Code.Trim(); }
             if (cmb_default_shift.SelectedIndex != -1)
@@ -399,7 +406,7 @@ namespace cc_attendance.att_frm_master
                         + ", gender='" + obj_frm._Gender + "'"
                         + ", imagePath='" + obj_frm._iamegPath + "',prmState='" + obj_frm.EmpState + "', obEPF8P ='"
                         + obj_frm._ObEpf8 + "', obEPF12P ='" + obj_frm._ObEpf12 + "', obETF ='" + obj_frm._ObEtf + "', acc_code = '"
-                        + obj_frm._Acc_Code + "', bank_code ='" + obj_frm._Bank_Code + "', branch_name ='" + obj_frm._Branch_Name + "', pymt_mode ='" + obj_frm._PaymentMode + "'"
+                        + obj_frm._Acc_Code + "', bank_code ='" + obj_frm._Bank_Code + "', branch_name ='" + obj_frm._Branch_Name + "', pymt_mode ='" + obj_frm._PaymentMode + "',initials='"+obj_frm._Initials+"',first_name='"+obj_frm._Fname+"',last_name='"+obj_frm._Lname+"'"
                         + "WHERE emp_id='" + obj_frm._Code + "'";
                     Console.WriteLine(sql);
                     obj_frm.Update(sql, Trnxn);
@@ -632,7 +639,9 @@ namespace cc_attendance.att_frm_master
                     }
                 }
                 txt_empid.Text = obj_frm._Code;
-                txt_empname.Text = obj_frm._Company;
+                txt_empname.Text = obj_frm._Fname;
+                txtLname.Text = obj_frm._Lname;
+                txtInitials.Text = obj_frm._Initials;
                 txt_cursal.Text = obj_frm._CurrentSalary.ToString();
                 txt_dailyrate.Text = obj_frm._DailyRate.ToString();
                 dtp_daterecruited.Text = obj_frm._DateRecruited.ToString();
@@ -646,7 +655,8 @@ namespace cc_attendance.att_frm_master
                         cmb_department.SelectedValue = obj_frm._Department;
                     }
                 }
-                txt_empname.Text = obj_frm._Description;
+               // txt_empname.Text = obj_frm._Description;
+                txt_empname.Text = obj_frm._Fname;
                 foreach (Cls_Designation de in cmb_designation.Items)
                 {
                     if (de._Code == obj_frm._Designation)
