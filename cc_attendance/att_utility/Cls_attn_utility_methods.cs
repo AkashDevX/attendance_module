@@ -143,5 +143,13 @@ namespace cc_attendance.att_utility
             s_empid = pemp_id.Trim().PadLeft(emp_id_len, '0');
             return s_empid;
         }
+        ////
+        public  static bool ValueEquals(string ptblname, string pvalue1, string pfield1, string pvalue2, string pfield2)
+        {
+            string sql = "SELECT *  FROM " + ptblname + " WHERE " + pfield1 + "='" + pvalue1 + "' AND " + pfield2 +" ='"+pvalue2+"'";
+            Console.WriteLine(sql);
+            DataSet ds = LogIn.HR_Connection.GetDataSet(sql);
+            return ds.Tables[0].Rows.Count > 0;
+        }
     }
 }

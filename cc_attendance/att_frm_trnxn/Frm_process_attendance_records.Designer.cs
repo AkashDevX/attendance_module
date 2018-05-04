@@ -34,6 +34,7 @@ namespace cc_attendance.att_frm_trnxn
             this.prg_bar = new System.Windows.Forms.ProgressBar();
             this.lbl_progress = new System.Windows.Forms.Label();
             this.lbl_des = new System.Windows.Forms.Label();
+            this.backgroundWorker1 = new System.ComponentModel.BackgroundWorker();
             this.SuspendLayout();
             // 
             // btn_process
@@ -84,6 +85,12 @@ namespace cc_attendance.att_frm_trnxn
             this.lbl_des.TabIndex = 8;
             this.lbl_des.Text = "from prog";
             // 
+            // backgroundWorker1
+            // 
+            this.backgroundWorker1.DoWork += new System.ComponentModel.DoWorkEventHandler(this.backgroundWorker1_DoWork);
+            this.backgroundWorker1.RunWorkerCompleted += new System.ComponentModel.RunWorkerCompletedEventHandler(this.backgroundWorker1_RunWorkerCompleted);
+            this.backgroundWorker1.ProgressChanged += new System.ComponentModel.ProgressChangedEventHandler(this.backgroundWorker1_ProgressChanged);
+            // 
             // Frm_process_attendance_records
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -100,6 +107,7 @@ namespace cc_attendance.att_frm_trnxn
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Process Attendance Records";
             this.Load += new System.EventHandler(this.Frm_process_attendance_records_Load);
+            this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.Frm_process_attendance_records_FormClosing);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -112,5 +120,6 @@ namespace cc_attendance.att_frm_trnxn
         private System.Windows.Forms.ProgressBar prg_bar;
         private System.Windows.Forms.Label lbl_progress;
         private System.Windows.Forms.Label lbl_des;
+        private System.ComponentModel.BackgroundWorker backgroundWorker1;
     }
 }

@@ -21,12 +21,15 @@ namespace cc_attendance.att_frm_trnxn
             this.MaximizeBox = false;
             mstr_trnxn = new DBTransaction(LogIn.HR_Connection);
             lbl_des.Text = "This operation calculates the late and Early hours \n"
-          + "for the downloaded and confirmed records\n";
+             + "for the downloaded and confirmed records\n";
            //+ "Please note that this could be performed only once for a month.";
             lbl_progress.Text = "";
 
             //set the time out of sql command object in dbtransaction class 
             this.mstr_trnxn.TrnxnTimeOut = int.Parse(Cls_attn_utility_methods.Get_config_setting("dbtraxn_timeout"));
+            backgroundWorker1.WorkerReportsProgress = true;
+            backgroundWorker1.ProgressChanged += new ProgressChangedEventHandler(backgroundWorker1_ProgressChanged);
+
 
         }
         #region Private Variables
@@ -234,7 +237,8 @@ namespace cc_attendance.att_frm_trnxn
                 MessageBox.Show(ex.Message);
                 return;
             }
-
+            backgroundWorker1.RunWorkerAsync();
+            /*
             this._Cls_att_transit = Cls_Att_Rec_Transit.get_records_to_process();
             if (this._Cls_att_transit.Length > 0)
             {
@@ -291,7 +295,9 @@ namespace cc_attendance.att_frm_trnxn
                 btn_exit.Enabled = true;
             }
             else
-            { MessageBox.Show("No confirmed records found for processing"); }
+            { MessageBox.Show("No confirmed records found for processing"); } 
+            */
+            
         }
 
 
@@ -327,6 +333,92 @@ namespace cc_attendance.att_frm_trnxn
         private void Frm_process_attendance_records_Load(object sender, EventArgs e)
         {
             btn_exit.Enabled = false;
+            CheckForIllegalCrossThreadCalls = false;
+
         }
+
+        private void backgroundWorker1_DoWork(object sender, DoWorkEventArgs e)
+        {
+            btn_process.Enabled = false;
+            this._Cls_att_transit = Cls_Att_Rec_Transit.get_records_to_process();
+            if (this._Cls_att_transit.Length > 0)
+            {
+                int totrows = this._Cls_att_transit.Length;
+                prg_bar.Maximum = totrows;
+                int i = 1;
+                foreach (Cls_Att_Rec_Transit c_at in this._Cls_att_transit)
+                {
+                    Application.DoEvents();
+                    if (i == 1098)
+                    {
+                        Application.DoEvents();
+                    }
+                    mstr_start_time = ""; mstr_hrs_worked = 0;
+                    lbl_progress.Text = "Processing..." + i.ToString() + " of " + totrows.ToString() + " Records";
+                    lbl_progress.Refresh();
+                    CalculateWorkedHours(c_at);
+                    if (procsd_rec_exists(c_at))
+                    {
+                        update_processedData(c_at);
+                    }
+                    else
+                    {
+                        InsertProcessedData(c_at);
+                    }
+
+                    c_at._RowRecord._Dbtrnx = this._Trnxn;
+                    c_at._RowRecord.Processed();
+                    c_at.update_raw_work_rule(this._Trnxn);
+                    c_at.deleteTransitRec(this._Trnxn); //Then the attendnace register will have a problem
+                    prg_bar.PerformStep();
+                    i++;
+                }
+                string msql = " UPDATE t03_01_processed_clock_in  " +
+                              " SET desig_id = emp.desig_id, cat_id = emp.cat_id, dept_id = emp.dept_id," +
+                              " prmState = emp.prmState " +
+                              " FROM t03_01_processed_clock_in newtb, m01_00employee emp  " +
+                              " WHERE emp.emp_id = newtb.emp_id " +
+                              " AND calc_done = '0' ";
+                this._Trnxn.addSqlstmt(msql);
+                bool updated = this._Trnxn.executeTrnxn();
+                if (updated)
+                {
+                    i--;
+                    lbl_progress.Text = "Processed " + i.ToString() + " of " + totrows.ToString() + " Records";
+                    lbl_progress.Refresh();
+                    cls_Error.ErrorMrssageBox("TRTSS", "Successful", MessageBoxButtons.OK, MessageBoxIcon.Information, LogIn.HR_Connection);
+                    calculat_OT();
+                }
+                else
+                {
+                    cls_Error.ErrorMrssageBox("TRSU", "Unsuccessful", MessageBoxButtons.OK, MessageBoxIcon.Error, LogIn.HR_Connection, this._Trnxn.TrnxnError);
+                }
+                btn_exit.Enabled = true;
+            }
+            else
+            { MessageBox.Show("No confirmed records found for processing"); }
+            btn_process.Enabled = true;
+
+        }
+
+        private void backgroundWorker1_ProgressChanged(object sender, ProgressChangedEventArgs e)
+        {
+            
+        }
+
+        private void Frm_process_attendance_records_FormClosing(object sender, FormClosingEventArgs e)
+        {
+            if (backgroundWorker1.IsBusy)
+            {
+                e.Cancel = true;
+            }
+        }
+
+        private void backgroundWorker1_RunWorkerCompleted(object sender, RunWorkerCompletedEventArgs e)
+        {
+            
+        }
+
+
     }
 }

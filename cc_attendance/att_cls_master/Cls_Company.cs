@@ -4,6 +4,7 @@ using SSLib.Classes;
 using System.Data;
 using System.Data.SqlClient;
 using cc_attendance.att_utility;
+using System.Text.RegularExpressions;
 
 namespace cc_attendance.att_cls_master
 {
@@ -26,6 +27,8 @@ namespace cc_attendance.att_cls_master
         private string mstr_tel_no = "";
         private string mstr_fax_no = "";
         private string mstr_email_addr = "";
+        private int mstr_processDate;
+        private string mstr_DOC = "";
         
         #endregion
 
@@ -35,7 +38,7 @@ namespace cc_attendance.att_cls_master
 
         public Cls_Company(string pcode, string pname, string padd1,
             string padd2, string padd3, string padd4, string comp_bankcode, string comp_branch,
-            string comp_accno, string comp_reg_no, string tel_no, string fax_no, string email_addr)
+            string comp_accno, string comp_reg_no, string tel_no, string fax_no, string email_addr,string procDate,string doc)
         {
             this._Code = pcode;
             this._Description = pname;
@@ -50,10 +53,23 @@ namespace cc_attendance.att_cls_master
             this._TelephoneNo = tel_no;
             this._FaxNo = fax_no;
             this._EmailAddress = email_addr;
+            this._DOC = doc;
+            if(procDate.ToString().Trim().Length>0)
+            this._ProcessDate = Convert.ToInt32(procDate);
 
         }
 
         #region Properties in class
+        public string _DOC
+        {
+            get { return mstr_DOC; }
+            set { mstr_DOC = value; }
+        }
+        public int _ProcessDate
+        {
+            get { return mstr_processDate; }
+            set { mstr_processDate = value; }
+        }
         public string _CompanyBankBranch
         {
             get { return mstr_comp_branch; }
@@ -125,7 +141,7 @@ namespace cc_attendance.att_cls_master
         {
             bool valid = true;
             int i = 1;
-            while (i < 12 && valid)
+            while (i < 15 && valid)
             {
                 valid = isvalid(ToInsert, i);
                 i++;
@@ -169,6 +185,7 @@ namespace cc_attendance.att_cls_master
                     mstr_errorcode = "CCBNV";
                     mstr_errorstring = "Please Enter Company name";
                     break;
+                    
                 case 4:
                     valid = Cls_attn_utility_methods.IsValueUnique("m00_00comp", this._Code,
                         "comp_id", this._Description, "comp_name");
@@ -180,12 +197,17 @@ namespace cc_attendance.att_cls_master
                     mstr_errorcode = "CCBNV";
                     mstr_errorstring = "Please Enter Company Register Number";
                     break;
+               /* case 6:
+                    valid = Regex.Match( this._CompanyRegNo.Trim(),"[A-Za-z]{2}[0-9]{2}" , RegexOptions.IgnoreCase ).Success;
+                    mstr_errorcode = "CCBNV";
+                    mstr_errorstring = "Please Enter Valid Company Register Number";
+                    break;
                 //case 6:
                 //    valid = Cls_attn_utility_methods.IsValueUnique("m00_00comp", this._Code,
                 //        "comp_id", this._CompanyRegNo, "comp_reg_no");
                 //    mstr_errorcode = "DSBUV";
                 //    mstr_errorstring = "this Company Register Number already exists";
-                //    break;
+                //    break;*/
                 case 6:
                     valid = this._CompnayBankCode.Trim().Length != 0;
                     mstr_errorcode = "CCBNV";
@@ -197,6 +219,7 @@ namespace cc_attendance.att_cls_master
                 //    mstr_errorcode = "DSBUV";
                 //    mstr_errorstring = "this Company Bank Code exists";
                 //    break;
+                
                 case 7:
                     valid = this._CompanyBankBranch.Trim().Length != 0;
                     mstr_errorcode = "CCBNV";
@@ -222,8 +245,30 @@ namespace cc_attendance.att_cls_master
                     mstr_errorcode = "CCBNV";
                     mstr_errorstring = "Please Enter Company E-Mail Address";
                     break;
-
-
+                case 12:
+                    if (Cls_attn_utility_methods.ValueEquals("ss_settings", "ERETURNS", "set_id", "1", "set_name"))
+                    {
+                        valid = this._ProcessDate>0 && this._ProcessDate<32;
+                        mstr_errorcode = "CCBNV";
+                        mstr_errorstring = "Please Enter Valid Date";
+                    }
+                    break;
+                case 13:
+                    if (this._ProcessDate.ToString().Trim().Length > 0)
+                    {
+                        valid = this._ProcessDate > 0 && this._ProcessDate < 32;
+                        mstr_errorcode = "CCBNV";
+                        mstr_errorstring = "Please Enter Valid Date";
+                    }
+                    break;
+                case 14:
+                    if (Cls_attn_utility_methods.ValueEquals("ss_settings", "ERETURNS", "set_id", "1", "set_name"))
+                    {
+                        valid = this._DOC.Trim().Length != 0;
+                        mstr_errorcode = "CCBNV";
+                        mstr_errorstring = "Please Enter DOC Code";
+                    }
+                    break;
             }
             return valid;
         }
@@ -325,7 +370,9 @@ namespace cc_attendance.att_cls_master
                     dr["comp_reg_no"].ToString(),
                     dr["tel_no"].ToString(),
                     dr["fax_no"].ToString(),
-                    dr["email_addr"].ToString());
+                    dr["email_addr"].ToString(),
+                    dr["process_date"].ToString(),
+                    dr["doc"].ToString());
 
             }
             return objcomp;
@@ -375,7 +422,9 @@ namespace cc_attendance.att_cls_master
             sql = cls_CreateInsert.InsertFldNameinSQL(sql, "comp_accno", this._CompnayAccountNo);
             sql = cls_CreateInsert.InsertFldNameinSQL(sql, "tel_no", this._TelephoneNo);
             sql = cls_CreateInsert.InsertFldNameinSQL(sql, "fax_no", this._FaxNo);
-            sql = cls_CreateInsert.InsertFldNameinSQL(sql, "email_addr", this._EmailAddress);           
+            sql = cls_CreateInsert.InsertFldNameinSQL(sql, "email_addr", this._EmailAddress);
+            sql = cls_CreateInsert.InsertFldNameinSQL(sql, "process_date", this._ProcessDate);
+            sql = cls_CreateInsert.InsertFldNameinSQL(sql, "doc", this._DOC);
             sql += ")values('" + this._Code + "'";
             #endregion
             #region Set Values to Fields
@@ -390,7 +439,9 @@ namespace cc_attendance.att_cls_master
             sql = cls_CreateInsert.InsertValueinSQL(sql, this._CompnayAccountNo , true);
             sql = cls_CreateInsert.InsertValueinSQL(sql, this._TelephoneNo , true);
             sql = cls_CreateInsert.InsertValueinSQL(sql, this._FaxNo , true);
-            sql = cls_CreateInsert.InsertValueinSQL(sql, this._EmailAddress , true);          
+            sql = cls_CreateInsert.InsertValueinSQL(sql, this._EmailAddress , true);
+            sql = cls_CreateInsert.InsertValueinSQL(sql, this._ProcessDate, true);
+            sql = cls_CreateInsert.InsertValueinSQL(sql, this._DOC, true);
             sql += ")";
             #endregion
             return sql;

@@ -8,6 +8,7 @@ using System.Windows.Forms;
 using SSLib;
 using SSLib.Classes;
 using cc_attendance.att_cls_master;
+using System.Text.RegularExpressions;
 
 namespace cc_attendance.att_frm_master
 {
@@ -78,6 +79,8 @@ namespace cc_attendance.att_frm_master
             Tptxt.Clear ();
             faxtxt.Clear ();
             mailtxt.Clear ();
+            txtPrcsdt.Clear();
+            txtDOC.Clear();
 
         }
 
@@ -97,7 +100,10 @@ namespace cc_attendance.att_frm_master
             Acctxt.Enabled = unLock;
             Tptxt.Enabled = unLock;
             faxtxt.Enabled = unLock;
-            mailtxt.Enabled = unLock;      
+            mailtxt.Enabled = unLock;
+            txtDOC.Enabled = unLock;
+            txtPrcsdt.Enabled = unLock;
+
         }
 
         protected override string GetListsqlstmt()
@@ -116,6 +122,7 @@ namespace cc_attendance.att_frm_master
 
         protected virtual void PassVariables()
         {
+            obj_frm._ProcessDate = 0;
             obj_frm._Address1 = txt_add1.Text.Trim();
             obj_frm._Address2 = txt_add2.Text.Trim();
             obj_frm._Address3 = txt_add3.Text.Trim();
@@ -129,7 +136,11 @@ namespace cc_attendance.att_frm_master
             obj_frm._TelephoneNo = Tptxt.Text.Trim();
             obj_frm._FaxNo = faxtxt.Text.Trim();
             obj_frm._EmailAddress = mailtxt.Text.Trim();
-
+            if (txtPrcsdt.Text.Trim().Length > 0)
+                obj_frm._ProcessDate = Convert.ToInt32(txtPrcsdt.Text.Trim());
+            else
+                obj_frm._ProcessDate = 0;
+            obj_frm._DOC = txtDOC.Text.Trim();
 
         }
   
@@ -150,7 +161,8 @@ namespace cc_attendance.att_frm_master
             state = state && (Tptxt.Text.Trim().Length == 0);
             state = state && (faxtxt.Text.Trim().Length == 0);
             state = state && (mailtxt.Text.Trim().Length == 0);
- 
+            state = state && (txtPrcsdt.Text.Trim().Length == 0);
+            state = state && (txtDOC.Text.Trim().Length == 0);
             return state;
         }
 
@@ -203,6 +215,8 @@ namespace cc_attendance.att_frm_master
                 + "', tel_no= '" + obj_frm._TelephoneNo
                 + "', fax_no = '" + obj_frm._FaxNo
                 + "', email_addr= '" + obj_frm._EmailAddress
+                + "', process_date='"+obj_frm._ProcessDate.ToString()
+                + "', doc='"+obj_frm._DOC
                 +"' where comp_id='" + obj_ref._Code + "'";
               
             return sql;
@@ -232,6 +246,10 @@ namespace cc_attendance.att_frm_master
                 Tptxt.Text =obj_frm ._TelephoneNo ;
                 faxtxt.Text=obj_frm ._FaxNo ;
                 mailtxt.Text = obj_frm._EmailAddress;
+                txtDOC.Text = obj_frm._DOC;
+                if(obj_frm._ProcessDate>0)
+                txtPrcsdt.Text = obj_frm._ProcessDate.ToString();
+                
             
             }
         }
@@ -262,25 +280,7 @@ namespace cc_attendance.att_frm_master
             base.Print(sender, e);
         }
 
-        private void panel1_Paint(object sender, PaintEventArgs e)
-        {
-
-        }
-
-        private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void groupBox3_Enter(object sender, EventArgs e)
-        {
-
-        }
-
-        private void Tptxt_TextChanged(object sender, EventArgs e)
-        {
-          
-        }
+       
 
         private void Tptxt_KeyPress(object sender, KeyPressEventArgs e)
         {
@@ -299,6 +299,16 @@ namespace cc_attendance.att_frm_master
       //      {
       //          e.Handled = true;
       //      }
+        }
+
+        private void txtPrcsdt_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            cls_Events.AllowNumbers(e); 
+        }
+
+        private void txtPrcsdt_TextChanged(object sender, EventArgs e)
+        {
+
         }
 
         

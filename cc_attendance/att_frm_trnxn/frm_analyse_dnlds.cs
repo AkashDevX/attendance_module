@@ -31,6 +31,8 @@ namespace cc_attendance.att_frm_trnxn
                       + "and generates a report which indicates any abnormalities\n"
                        + "encountered";
             lbl_progress.Text = "";
+            backgroundWorker1.WorkerReportsProgress = true;
+            backgroundWorker1.ProgressChanged += new ProgressChangedEventHandler(backgroundWorker1_ProgressChanged);
         }
         protected override void btn_vwreport_Click(object sender, EventArgs e)
         {
@@ -38,11 +40,16 @@ namespace cc_attendance.att_frm_trnxn
             btn_exit.Enabled = false;
             sql = "select record_seq from t00_01attendance_raw_data where confirmed='0'";
             DataTable dt = LogIn.HR_Connection.GetDataTable(sql);
+            LogIn.HR_Connection.MyConnection.Close();
             int totrows = dt.Rows.Count;
             prg_bar.Maximum = totrows;
+            prg_bar.Step = 1;
+            prg_bar.Value = 0;
             if (dt.Rows.Count > 0)
             {
-                int i = 1;
+
+                Console.WriteLine(prg_bar.Maximum);
+              /*  int i = 1;
                 foreach (DataRow dr in dt.Rows)
                 {
                     lbl_progress.Text = "Processing..." + i.ToString() + " of " + totrows.ToString() + " Records";
@@ -62,16 +69,23 @@ namespace cc_attendance.att_frm_trnxn
                 }
                 i--;
                 lbl_progress.Text = "Processed " + i.ToString() + " of " + totrows.ToString() + " Records";
-                lbl_progress.Refresh();
+                lbl_progress.Refresh();*/
+                
+                backgroundWorker1.RunWorkerAsync();
+                //threadSleep();
+                
 
             }
-            else { MessageBox.Show("No new records found for analysing\nClick to view report"); }
+            else { MessageBox.Show("No new records found for analysing\nClick to view report");
             btn_exit.Enabled = true;
-
-
             Report_doc = new CrystalDecisions.CrystalReports.Engine.ReportDocument();
             base.btn_vwreport_Click(sender, e);
+            }
+
+            btn_vwreport.Enabled = true;
+            
         }
+       
         protected override string get_sql()
         {
             string sql = "SELECT transit.emp_id, transit.clock_in_date, transit.clock_in_time," +
@@ -88,8 +102,78 @@ namespace cc_attendance.att_frm_trnxn
 
         private void frm_analyse_dnlds_Load(object sender, EventArgs e)
         {
+            CheckForIllegalCrossThreadCalls = false;
             set_parameters();
         }
+
+        private void backgroundWorker1_DoWork(object sender, DoWorkEventArgs e)
+        {
+            btn_vwreport.Enabled = false;
+            btn_reset.Enabled = false;
+            sql = "select record_seq from t00_01attendance_raw_data where confirmed='0'";
+            DataTable dt = LogIn.HR_Connection.GetDataTable(sql);
+            int totrows = dt.Rows.Count;
+            prg_bar.Value = 0;
+            prg_bar.Step = 1;
+            prg_bar.Maximum = totrows;
+           
+            int i = 1;
+            foreach (DataRow dr in dt.Rows)
+            {
+                lbl_progress.Text = "Processing..." + i.ToString() + " of " + totrows.ToString() + " Records";
+               // lbl_progress.Refresh();
+                int rec_seq = int.Parse(dr["record_seq"].ToString());
+                obj_attrec_tran._RowRecord = Cls_Attendance_record.GetAttendanceRec(rec_seq);
+                obj_attrec_tran._RowRecord._Dbtrnx = mdb_tr;
+                obj_attrec_tran.Analyse();
+                obj_attrec_tran.deleteTransitRec(obj_attrec_tran._DBTrnxn);
+                obj_attrec_tran._DBTrnxn.executeTrnxn();
+                obj_attrec_tran.insert();
+                obj_attrec_tran._DBTrnxn.executeTrnxn();
+                obj_attrec_tran._RowRecord.SetTopending();
+                obj_attrec_tran._RowRecord._Dbtrnx.executeTrnxn();
+                //prg_bar.PerformStep();
+                this.backgroundWorker1.ReportProgress(1);
+                i++;
+            }
+            i--;
+            lbl_progress.Text = "Processed " + i.ToString() + " of " + totrows.ToString() + " Records";
+            lbl_progress.Refresh();
+            btn_vwreport.Enabled = false;
+
+            /*
+            btn_exit.Enabled = true;
+            btn_reset.Enabled = true;
+            Report_doc = new CrystalDecisions.CrystalReports.Engine.ReportDocument();
+            base.btn_vwreport_Click(sender, e);
+             */
+
+        }
+
+        private void backgroundWorker1_ProgressChanged(object sender, ProgressChangedEventArgs e)
+        {
+            prg_bar.PerformStep();
+        }
+
+        private void frm_analyse_dnlds_FormClosing(object sender, FormClosingEventArgs e)
+        {
+            if (backgroundWorker1.IsBusy)
+            {
+                e.Cancel = true;
+            }
+        }
+
+        private void backgroundWorker1_RunWorkerCompleted(object sender, RunWorkerCompletedEventArgs e)
+        {
+            btn_exit.Enabled = true;
+            btn_reset.Enabled = true;
+            Report_doc = new CrystalDecisions.CrystalReports.Engine.ReportDocument();
+            base.btn_vwreport_Click(sender, e);
+        }
+
+       
+
+     
 
        
     }

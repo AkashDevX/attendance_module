@@ -2314,3 +2314,27 @@ Error : Invalid object name 'Employee'.
 SQL Stmt : DELETE Employee WHERE emp_id='0000000500'
 
 
+3/14/2018  9:01 AM
+Error : Incorrect syntax near '4121'.
+Unclosed quotation mark after the character string ''.
+SQL Stmt : UPDATE s08_00occ SET  occ_description='Accounting and book keeping clerks ', parent_occ='WHERE occ='4121'
+
+
+3/14/2018  9:10 AM
+Error : Incorrect syntax near '4121'.
+Unclosed quotation mark after the character string ''.
+SQL Stmt : UPDATE s08_00occ SET  occ_description='Accounting and book keeping clerks ', parent_occ='WHERE occ='4121'
+
+
+3/14/2018  9:24 AM
+Error : Unclosed quotation mark after the character string 'WHERE occ=2121'.
+Incorrect syntax near 'WHERE occ=2121'.
+SQL Stmt : UPDATE s08_00occ SET  occ_description='Mathematicians, statisticians and related professionals ', parent_occ='WHERE occ=2121
+
+
+4/11/2018  12:18 PM
+Error : Violation of PRIMARY KEY constraint 'employee_pk'. Cannot insert duplicate key in object 'dbo.m01_00employee'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m01_00employee (emp_id,emp_name,default_shift,dept_id,active,prmState) VALUES ('000803522952','Lankesh Harshana','ST_8.30 ','DEFDEP','1','0')
+
+

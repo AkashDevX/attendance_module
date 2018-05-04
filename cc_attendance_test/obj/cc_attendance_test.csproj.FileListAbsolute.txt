@@ -1619,7 +1619,6 @@ F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\obj\Debug\cc_attendan
 F:\sw_bitbucket\cc_attendance_bitbucket\cc_attendance_test\obj\Debug\cc_attendance_test.pdb
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\bin\Debug\cc_attendance_test.pdb
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\bin\Debug\cc_attendance.dll
-E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\bin\Debug\H5H6DOWNLOAD.dll
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\bin\Debug\ProgressBar.dll
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\bin\Debug\Riss.Devices.dll
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance_test\bin\Debug\Settings.dll

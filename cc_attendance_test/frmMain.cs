@@ -100,6 +100,7 @@ namespace cc_attendance_test
         private ToolStripSeparator toolStripSeparator4;
         private ToolStripSeparator toolStripSeparator8;
         private ToolStripMenuItem viewDashboardToolStripMenuItem1;
+        private ToolStripMenuItem checkToolStripMenuItem;
         private ToolStripMenuItem toolStripMenuItem5;
             
 		public frmMain()
@@ -180,6 +181,7 @@ namespace cc_attendance_test
             this.schemaDetailsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripSeparator8 = new System.Windows.Forms.ToolStripSeparator();
             this.viewDashboardToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.checkToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip1 = new System.Windows.Forms.MenuStrip();
             this.abnormalToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.synchronizToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -250,7 +252,8 @@ namespace cc_attendance_test
             this.toolStripSeparator4,
             this.schemaDetailsToolStripMenuItem,
             this.toolStripSeparator8,
-            this.viewDashboardToolStripMenuItem1});
+            this.viewDashboardToolStripMenuItem1,
+            this.checkToolStripMenuItem});
             this.frmCompanyToolStripMenuItem.Name = "frmCompanyToolStripMenuItem";
             this.frmCompanyToolStripMenuItem.Size = new System.Drawing.Size(121, 20);
             this.frmCompanyToolStripMenuItem.Text = "Master Information";
@@ -418,6 +421,13 @@ namespace cc_attendance_test
             this.viewDashboardToolStripMenuItem1.Text = "View Dashboard";
             this.viewDashboardToolStripMenuItem1.Click += new System.EventHandler(this.viewDashboardToolStripMenuItem1_Click);
             // 
+            // checkToolStripMenuItem
+            // 
+            this.checkToolStripMenuItem.Name = "checkToolStripMenuItem";
+            this.checkToolStripMenuItem.Size = new System.Drawing.Size(237, 22);
+            this.checkToolStripMenuItem.Text = "Check";
+            this.checkToolStripMenuItem.Click += new System.EventHandler(this.checkToolStripMenuItem_Click);
+            // 
             // menuStrip1
             // 
             this.menuStrip1.GripStyle = System.Windows.Forms.ToolStripGripStyle.Visible;
@@ -477,6 +487,7 @@ namespace cc_attendance_test
             this.attendanceRecordsToolStripMenuItem.Name = "attendanceRecordsToolStripMenuItem";
             this.attendanceRecordsToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.attendanceRecordsToolStripMenuItem.Text = "Attendance Records";
+            this.attendanceRecordsToolStripMenuItem.Click += new System.EventHandler(this.attendanceRecordsToolStripMenuItem_Click);
             // 
             // downloadToolStripMenuItem2
             // 
@@ -1574,6 +1585,18 @@ namespace cc_attendance_test
         }
 
         private void abnormalToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void checkToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frm_occ dashboard = new frm_occ();
+            dashboard.MdiParent = this;
+            dashboard.Show();
+        }
+
+        private void attendanceRecordsToolStripMenuItem_Click(object sender, EventArgs e)
         {
 
         }

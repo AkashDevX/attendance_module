@@ -126,11 +126,7 @@
     </Reference>
     <Reference Include="CrystalDecisions.Shared, Version=10.2.3600.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
     <Reference Include="CrystalDecisions.Windows.Forms, Version=10.2.3600.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
-    <Reference Include="LogData_Extractor, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
-      <SpecificVersion>False</SpecificVersion>
-      <ExecutableExtension>.exe</ExecutableExtension>
-      <HintPath>C:\Users\Tharindu\Desktop\missing_dll\LogData_Extractor.dll</HintPath>
-    </Reference>
+    <Reference Include="LogData_Extractor, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL" />
     <Reference Include="Microsoft.VisualBasic" />
     <Reference Include="Riss.Devices, Version=1.0.0.2075, Culture=neutral, processorArchitecture=MSIL" />
     <Reference Include="Settings, Version=1.0.3586.27909, Culture=neutral, processorArchitecture=MSIL">
@@ -185,6 +181,7 @@
     <Compile Include="att_cls_master\cls_holiday.cs" />
     <Compile Include="att_cls_master\Cls_HolidayType.cs" />
     <Compile Include="att_cls_master\Cls_JobCategory.cs" />
+    <Compile Include="att_cls_master\Cls_Occ.cs" />
     <Compile Include="att_cls_master\Cls_Roster.cs" />
     <Compile Include="att_cls_master\Cls_sch_m00_01schedule .cs" />
     <Compile Include="att_cls_master\Cls_settings.cs" />
@@ -231,6 +228,12 @@
     </Compile>
     <Compile Include="att_frm_master\Frm_EasyRosterSetup.Designer.cs">
       <DependentUpon>Frm_EasyRosterSetup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="att_frm_master\frm_occ.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_master\frm_occ.Designer.cs">
+      <DependentUpon>frm_occ.cs</DependentUpon>
     </Compile>
     <Compile Include="att_frm_master\Frm_Recipient.cs">
       <SubType>Form</SubType>
@@ -509,6 +512,10 @@
     <EmbeddedResource Include="att_frm_master\Frm_EasyRosterSetup.resx">
       <SubType>Designer</SubType>
       <DependentUpon>Frm_EasyRosterSetup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="att_frm_master\frm_occ.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frm_occ.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="att_frm_master\Frm_Recipient.resx">
       <DependentUpon>Frm_Recipient.cs</DependentUpon>

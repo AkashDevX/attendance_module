@@ -20,8 +20,7 @@
     <OutputType>WinExe</OutputType>
     <RootNamespace>cc_attendance_test</RootNamespace>
     <RunPostBuildEvent>OnBuildSuccess</RunPostBuildEvent>
-    <StartupObject>
-    </StartupObject>
+    <StartupObject>cc_attendance_test.Program</StartupObject>
     <FileUpgradeFlags>
     </FileUpgradeFlags>
     <UpgradeBackupLocation>
@@ -101,7 +100,7 @@
     <Reference Include="H5H6DOWNLOAD, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
       <SpecificVersion>False</SpecificVersion>
       <ExecutableExtension>.exe</ExecutableExtension>
-      <HintPath>C:\Users\Tharindu\Desktop\missing_dll\H5H6DOWNLOAD.dll</HintPath>
+      <HintPath>bin\Debug\H5H6DOWNLOAD.dll</HintPath>
     </Reference>
     <Reference Include="Riss.Devices, Version=1.0.0.2075, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
@@ -166,6 +165,7 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
+    <None Include="ClassDiagram1.cd" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>

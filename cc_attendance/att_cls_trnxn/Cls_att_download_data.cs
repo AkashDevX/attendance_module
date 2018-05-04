@@ -15,7 +15,7 @@ namespace cc_attendance.att_cls_trnxn
     {
         private bool _withReadMark = true;
         private int mint_eidlen = 10;
-
+        public DateTime Tofix;
         public bool WithReadMark
         {
             get { return _withReadMark; }
@@ -158,7 +158,19 @@ namespace cc_attendance.att_cls_trnxn
                             DateTime tmp_out_date   = dt_dnld_date.AddMinutes((double)tmp_clock_mins);
                             string sql = "";
                             if (dt_dnld_date == this._Att_rec_in_text._ClockInDate || tmp_out_date <= this._Att_rec_in_text.latest_out_time(emp_id, this._Att_rec_in_text._ClockInDate))
-                            {
+                            {  
+                             /*   //Edited 2018/03/16 Ruvin
+                                Cls_settings setting=null;
+                                setting=Cls_settings.Get_Setting("TMESPAN");
+                                TimeSpan one = Convert.ToDateTime(dt_dnld_date.ToShortDateString() + " " + clock_time) - Tofix;
+                                TimeSpan two = TimeSpan.Parse(setting._Setting_Value);
+                                if (two > one)
+                                {
+                                    clock_time = "00:00";
+                                }
+                                
+                                //End Edit */
+                                
                                 if (this._DnLoadMultiples)
                                 {
                                     sql = " UPDATE t00_01_multi_clockins "
@@ -175,10 +187,14 @@ namespace cc_attendance.att_cls_trnxn
                                 }
                                 Console.WriteLine(sql);
                                 Cls_Attendance_record.UpdateAttendanceRec(sql, this._Trnxn);
-
+                                
                             }
                             else
                             {
+
+                                //Edited 2018/03/16 Ruvin
+                               // Tofix = Convert.ToDateTime(dt_dnld_date.ToShortDateString() + " " + clock_time);
+                                //End Edit
                                 InsertTextData(emp_id, dt_dnld_date, clock_time, this._DnLoadMultiples);
                             }
                         }
@@ -205,7 +221,8 @@ namespace cc_attendance.att_cls_trnxn
             try
             {
               val =  int.Parse("0" + value.Substring(24, 1));
-            }catch(Exception e)
+            }
+            catch(Exception e)
             {
                 val = 0;
             }

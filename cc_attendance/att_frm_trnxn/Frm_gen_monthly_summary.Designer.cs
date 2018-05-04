@@ -35,6 +35,7 @@ namespace cc_attendance.att_frm_trnxn
             this.lbl_des = new System.Windows.Forms.Label();
             this.prg_bar = new System.Windows.Forms.ProgressBar();
             this.lbl_progress = new System.Windows.Forms.Label();
+            this.backgroundWorker1 = new System.ComponentModel.BackgroundWorker();
             this.SuspendLayout();
             // 
             // dtp_month
@@ -94,6 +95,10 @@ namespace cc_attendance.att_frm_trnxn
             this.lbl_progress.TabIndex = 10;
             this.lbl_progress.Text = "label1";
             // 
+            // backgroundWorker1
+            // 
+            this.backgroundWorker1.DoWork += new System.ComponentModel.DoWorkEventHandler(this.backgroundWorker1_DoWork);
+            // 
             // Frm_gen_monthly_summary
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -110,6 +115,7 @@ namespace cc_attendance.att_frm_trnxn
             this.Name = "Frm_gen_monthly_summary";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Generate Monthly Summary";
+            this.Load += new System.EventHandler(this.Frm_gen_monthly_summary_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -123,5 +129,6 @@ namespace cc_attendance.att_frm_trnxn
         private System.Windows.Forms.Label lbl_des;
         private System.Windows.Forms.ProgressBar prg_bar;
         private System.Windows.Forms.Label lbl_progress;
+        private System.ComponentModel.BackgroundWorker backgroundWorker1;
     }
 }

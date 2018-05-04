@@ -32,6 +32,7 @@ namespace cc_attendance.att_frm_trnxn
             this.lbl_des = new System.Windows.Forms.Label();
             this.lbl_progress = new System.Windows.Forms.Label();
             this.prg_bar = new System.Windows.Forms.ProgressBar();
+            this.backgroundWorker1 = new System.ComponentModel.BackgroundWorker();
             this.SuspendLayout();
             // 
             // btn_vwreport
@@ -73,7 +74,14 @@ namespace cc_attendance.att_frm_trnxn
             this.prg_bar.Name = "prg_bar";
             this.prg_bar.Size = new System.Drawing.Size(385, 13);
             this.prg_bar.Step = 1;
+            this.prg_bar.Style = System.Windows.Forms.ProgressBarStyle.Continuous;
             this.prg_bar.TabIndex = 5;
+            // 
+            // backgroundWorker1
+            // 
+            this.backgroundWorker1.DoWork += new System.ComponentModel.DoWorkEventHandler(this.backgroundWorker1_DoWork);
+            this.backgroundWorker1.RunWorkerCompleted += new System.ComponentModel.RunWorkerCompletedEventHandler(this.backgroundWorker1_RunWorkerCompleted);
+            this.backgroundWorker1.ProgressChanged += new System.ComponentModel.ProgressChangedEventHandler(this.backgroundWorker1_ProgressChanged);
             // 
             // frm_analyse_dnlds
             // 
@@ -87,6 +95,7 @@ namespace cc_attendance.att_frm_trnxn
             this.Name = "frm_analyse_dnlds";
             this.Text = "frm_analyse_dnlds";
             this.Load += new System.EventHandler(this.frm_analyse_dnlds_Load);
+            this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.frm_analyse_dnlds_FormClosing);
             this.Controls.SetChildIndex(this.lbl_des, 0);
             this.Controls.SetChildIndex(this.btn_vwreport, 0);
             this.Controls.SetChildIndex(this.btn_reset, 0);
@@ -103,5 +112,6 @@ namespace cc_attendance.att_frm_trnxn
         private System.Windows.Forms.Label lbl_des;
         private System.Windows.Forms.Label lbl_progress;
         private System.Windows.Forms.ProgressBar prg_bar;
+        private System.ComponentModel.BackgroundWorker backgroundWorker1;
     }
 }

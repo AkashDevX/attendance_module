@@ -53,8 +53,6 @@ namespace cc_attendance.att_frm_master
             Trnxn = new DBTransaction(LogIn.HR_Connection);
             s = new Cls_Salary();
             allow_sal_edit = s.allow_sal_edit();
-
-
             init();
         }
 
