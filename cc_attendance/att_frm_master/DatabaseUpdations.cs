@@ -23,15 +23,11 @@ namespace cc_attendance.att_frm_master
             updateObj=new Cls_EmpIdUpdation();
         }
 
-        private void button2_Click(object sender, EventArgs e)
-        {
-            Trnxn.addSqlstmt(" ");
-            Console.WriteLine();
-  
-        }
+        
         public void clearContent()
         {
             txtSig.Text = "";
+            txtPwd.Text = "";
         }
        
 
@@ -42,17 +38,35 @@ namespace cc_attendance.att_frm_master
 
         private void btn_Update_Click(object sender, EventArgs e)
         {
-            if (updateObj.updateSignature(txtSig.Text))
+            if (txtPwd.Text.Trim().Equals("cc"))
             {
-             clearContent();
-             MessageBox.Show("Signature Updated!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                if (txtSig.Text.Trim().Length>0)
+                {
+                    if (updateObj.updateSignature(txtSig.Text))
+                    {
+                        clearContent();
+                        MessageBox.Show("Signature Updated!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    }
+                    else
+                    {
+                        MessageBox.Show("Signature Updation Error Occured!", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    }
+                }
+                else
+                {
+                    MessageBox.Show("Enter A Valid Key !", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
+                }
             }
             else
             {
-             MessageBox.Show("Signature Updation Error Occured!", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Password Wrong!", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
             }
 
         }
+
+      
 
        
        
