@@ -50,11 +50,12 @@ namespace cc_attendance.att_frm_trnxn
             btn_search_Click(sender, e);
         }
         private void load_data_togrid()
-        {
-            string sql = "EXEC sp_att_conf_select '" + dtp_from.Value.ToShortDateString() + "', '" + dtp_to.Value.ToShortDateString() + "', '" + mary_sel[cmb_srchfr.SelectedIndex] + "'";
+        {   string sql = "EXEC sp_att_conf_select '" + dtp_from.Value.ToShortDateString() + "', '" + dtp_to.Value.ToShortDateString() + "', '" + mary_sel[cmb_srchfr.SelectedIndex] + "'";
             Console.WriteLine(sql);
             DataTable dt = LogIn.HR_Connection.GetDataTable(sql);
-
+            //
+            Console.WriteLine(dt.Rows.Count.ToString());
+            //
             dt.Columns.Add("Select", typeof(bool));
             dt.Columns["Select"].SetOrdinal(0);
             dt.Columns.Add("Comments", typeof(string));

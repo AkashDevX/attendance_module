@@ -165,6 +165,7 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="att_cls_adm_setting\Cls_EmpIdUpdation .cs" />
     <Compile Include="att_cls_audit_trail\Cls_AuditAllowances.cs" />
     <Compile Include="att_cls_audit_trail\Cls_AuditAttendance.cs" />
     <Compile Include="att_cls_audit_trail\Cls_AuditEmpMstr.cs" />
@@ -199,6 +200,12 @@
     <Compile Include="att_cls_trnxn\Cls_Att_Rec_Transit.cs" />
     <Compile Include="att_cls_trnxn\Cls_Summerize_Data.cs" />
     <Compile Include="att_cls_trnxn\Cls_upload_IO_records_CSV.cs" />
+    <Compile Include="att_frm_master\DatabaseUpdations.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="att_frm_master\DatabaseUpdations.Designer.cs">
+      <DependentUpon>DatabaseUpdations.cs</DependentUpon>
+    </Compile>
     <Compile Include="att_frm_master\example1.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -493,6 +500,10 @@
       <DesignTime>True</DesignTime>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="att_frm_master\DatabaseUpdations.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>DatabaseUpdations.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="att_frm_master\example1.resx">
       <SubType>Designer</SubType>
       <DependentUpon>example1.cs</DependentUpon>

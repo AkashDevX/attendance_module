@@ -4320,3 +4320,4 @@ E:\Tharindu\Bitbucket\attendance_module\cc_attendance\obj\x86\Debug\cc_attendanc
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance\obj\x86\Debug\cc_attendance.Properties.Resources.resources
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance\obj\x86\Debug\cc_attendance.csproj.GenerateResource.Cache
 E:\Tharindu\Bitbucket\attendance_module\cc_attendance\obj\Debug\cc_attendance.att_frm_master.frm_occ.resources
+E:\Tharindu\Bitbucket\attendance_module\cc_attendance\obj\Debug\cc_attendance.att_frm_master.DatabaseUpdations.resources

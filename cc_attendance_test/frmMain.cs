@@ -101,6 +101,7 @@ namespace cc_attendance_test
         private ToolStripSeparator toolStripSeparator8;
         private ToolStripMenuItem viewDashboardToolStripMenuItem1;
         private ToolStripMenuItem checkToolStripMenuItem;
+        private ToolStripMenuItem testToolStripMenuItem;
         private ToolStripMenuItem toolStripMenuItem5;
             
 		public frmMain()
@@ -222,6 +223,7 @@ namespace cc_attendance_test
             this.updateMultiToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.processAttendanceMulticlocksToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.helpProvider1 = new System.Windows.Forms.HelpProvider();
+            this.testToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -436,7 +438,8 @@ namespace cc_attendance_test
             this.abnormalToolStripMenuItem,
             this.versionToolStripMenuItem,
             this.toolStripMenuItem5,
-            this.trnxnToolStripMenuItem});
+            this.trnxnToolStripMenuItem,
+            this.testToolStripMenuItem});
             this.menuStrip1.Location = new System.Drawing.Point(0, 0);
             this.menuStrip1.Name = "menuStrip1";
             this.menuStrip1.Size = new System.Drawing.Size(834, 24);
@@ -744,6 +747,13 @@ namespace cc_attendance_test
             // helpProvider1
             // 
             this.helpProvider1.HelpNamespace = "";
+            // 
+            // testToolStripMenuItem
+            // 
+            this.testToolStripMenuItem.Name = "testToolStripMenuItem";
+            this.testToolStripMenuItem.Size = new System.Drawing.Size(41, 20);
+            this.testToolStripMenuItem.Text = "Test";
+            this.testToolStripMenuItem.Click += new System.EventHandler(this.testToolStripMenuItem_Click);
             // 
             // frmMain
             // 
@@ -1599,6 +1609,13 @@ namespace cc_attendance_test
         private void attendanceRecordsToolStripMenuItem_Click(object sender, EventArgs e)
         {
 
+        }
+
+        private void testToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            DatabaseUpdations update = new DatabaseUpdations();
+            update.MdiParent = this;
+            update.Show();
         }
     }
 }

@@ -1165,7 +1165,22 @@ namespace cc_attendance.att_frm_trnxn
                 cmb_wrkrule.Enabled = true;
             }
         }
-
+        // updated 2018/05/16
+        public bool acceptNCLKREC()
+        {
+            bool NCLKREC;
+            string sql = "Select set_name from ss_settings where set_id='NCLKREC'";
+            if (LogIn.HR_Connection.GetSingleValue(sql).Equals("1"))
+            {
+                NCLKREC = true;
+            }
+            else
+            {
+                NCLKREC = false;
+            }
+            return NCLKREC;
+        }
+        //
         private void btn_ch_in_Click(object sender, EventArgs e)
         {
             if (GetCurrentRow())
@@ -1191,7 +1206,8 @@ namespace cc_attendance.att_frm_trnxn
                     String abnom_type = ds.Tables["tbl_abm"].Rows[mstr_current_row]["abnormality"].ToString();
                     if (row["select"].ToString().Trim().Length > 0 && bool.Parse(row["select"].ToString()) == true)
                     {
-                        if (abnom_type.Equals("NOEMP") || abnom_type.Equals("NWRKRL") || abnom_type.Equals("NCLKREC"))
+                        //abnom_type.Equals("NCLKREC") removed replace with setting value check
+                        if (abnom_type.Equals("NOEMP") || abnom_type.Equals("NWRKRL") || acceptNCLKREC()==false)
                         {
                             if (abnom_type.Equals("NCLKREC"))
                             {

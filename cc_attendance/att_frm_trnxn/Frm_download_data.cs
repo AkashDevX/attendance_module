@@ -81,118 +81,7 @@ namespace cc_attendance.att_frm_trnxn
                     }
                     #region Continue Down loading
                     btn_exit.Enabled = false;
-                    
                     backgroundWorker1.RunWorkerAsync();
-                
-            /*   assign the task to background worker    
-            for (int i = 0; i < dgv_downdata.Rows.Count; i++)
-                    {
-                        #region download each row
-                        //try
-                        //{
-                        dgv_downdata.EndEdit();
-                        if (dgv_downdata.Rows[i].Cells[0].Value != null && dgv_downdata.Rows[i].Cells[0].Value.ToString() == "true")
-                        {
-                            // select the file with the name
-                            string dsk_file = dgv_downdata.Rows[i].Cells[3].Value.ToString() + "*.txt";
-                            string[] arr = Directory.GetFiles(obj_downloaddata._Path_To_Download, dsk_file);
-
-                            bool is_new_download = arr == null;
-                            obj_downloaddata._DnLoadMultiples = this.allowMulticlocking;
-
-                            if (!is_new_download)
-                            {
-                                #region down load from existing files
-                                int comp_files = 0;
-                                dgv_downdata.Rows[i].Cells[2].Value = "Downloading from " + arr.Length.ToString() + " previous file(s) ";
-                                for (int j = 0; j < arr.Length; j++) // you need to go through all the files 
-                                {
-                                    arr[j] = arr[j].Substring(arr[j].LastIndexOf('\\') + 1);
-                                    obj_downloadhdr._Download_id = arr[j].Remove(arr[j].LastIndexOf('.'));
-                                    obj_downloadhdr._Machine_id = dgv_downdata.Rows[i].Cells[3].Value.ToString();
-
-                                    obj_downloaddata._Download_Id = obj_downloadhdr._Download_id;
-                                    obj_downloaddata._Text_file_Name = arr[j];
-
-                                    dgv_downdata.Rows[i].Cells[1].Value = obj_downloadhdr._Download_id;
-                                    dgv_downdata.Refresh();
-                                    if (!obj_downloaddata.downloads_processed())
-                                    {
-                                        obj_downloadhdr.DeleteDownloadHdr();
-                                        obj_downloadhdr.insertDownloadHdr();
-                                        obj_downloaddata.Delete_previous_downloads();//multiClocking
-                                        if (obj_downloaddata.GetDataFromTextFile())
-                                        {
-                                            comp_files++;
-                                           //obj_downloadhdr.UpdateReadMark(obj_downloaddata.WithReadMark);//added by tharindu 2013/07/14
-                                            obj_downloaddata.Archive_text_file();
-                                        }
-                                    }
-                                    else 
-                                    {
-                                        obj_downloaddata.Archive_text_file();
-                                        MessageBox.Show("Data from " + obj_downloaddata._Text_file_Name + " has already been downloaded \n File was archived for ref", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information); 
-                                    }
-                                    dgv_downdata.Rows[i].Cells[2].Value = "Completed with " + comp_files.ToString() + " of " + arr.Length.ToString() + " downloaded file(s) ";
-                                }
-                                #endregion
-                            }
-                            else
-                            {
-                                #region download from the machine
-                                bool mdnerr = true;
-                                obj_downloadhdr._Machine_id = dgv_downdata.Rows[i].Cells[3].Value.ToString();
-                                obj_downloadhdr.CreateDownldProperties();
-                                obj_downloaddata._Download_Id = obj_downloadhdr._Download_id;
-                                obj_downloaddata._Text_file_Name = obj_downloadhdr._Download_id + ".txt";
-
-                                if (donwloadDataNow(dgv_downdata.Rows[i].Cells[3].Value.ToString())) // this method should be completed
-                                {
-                                    mdnerr = !obj_downloadhdr.validDownload(true);
-                                    if (!mdnerr)
-                                    {
-                                        if (!obj_downloaddata.downloads_processed())
-                                        {
-                                            obj_downloadhdr.insertDownloadHdr();
-                                            obj_downloaddata.Delete_previous_downloads();
-                                            if (obj_downloaddata.GetDataFromTextFile())
-                                            {
-                                                obj_downloaddata.Archive_text_file();
-                                                dgv_downdata.Rows[i].Cells[1].Value = obj_downloadhdr._Download_id;
-                                                dgv_downdata.Rows[i].Cells[2].Value = "Completed sucsessfuly";
-                                            }
-                                        }
-                                        else { mdnerr = true; }
-                                    }
-                                }
-                                if (mdnerr)
-                                {
-                                    dgv_downdata.Rows[i].Cells[2].Value = "Download Erorr";
-                                    MessageBox.Show("Download Error", "Error!", MessageBoxButtons.OK, MessageBoxIcon.Error);
-                                }
-                                #endregion
-                            }
-                            // modify the download date in the table.
-                            obj_downloadhdr.reset_download_period();
-                            if (this.allowMulticlocking)
-                            {
-                                Cls_ConfMltDownData.update_multi_downloads(this.trnxn);
-                            }
-                            dnload_success = true;
-                        }
-                        
-                        #endregion
-
-                    }   
-                    if (dnload_success)
-                    {
-                        MessageBox.Show("Downloading completed successfully", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                    }
-                    else
-                    {
-                        MessageBox.Show("Please select at least one Attendance Machine to download data", "Attendance Machine", MessageBoxButtons.OK, MessageBoxIcon.Stop);
-                    }
-                    btn_exit.Enabled = true;     */
                     #endregion
                 
             
@@ -219,6 +108,7 @@ namespace cc_attendance.att_frm_trnxn
         private void btn_exit_Click(object sender, EventArgs e)
         {
             this.Dispose();
+
         }
         private bool dbs_synchronised()
         {
