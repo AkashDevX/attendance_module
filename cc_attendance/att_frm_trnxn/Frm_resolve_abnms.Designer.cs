@@ -119,7 +119,7 @@ namespace cc_attendance.att_frm_trnxn
             this.dg_abnmgrid.AllowUserToDeleteRows = false;
             this.dg_abnmgrid.BackgroundColor = System.Drawing.Color.Ivory;
             this.dg_abnmgrid.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dg_abnmgrid.Location = new System.Drawing.Point(28, 133);
+            this.dg_abnmgrid.Location = new System.Drawing.Point(34, 130);
             this.dg_abnmgrid.Name = "dg_abnmgrid";
             this.dg_abnmgrid.Size = new System.Drawing.Size(865, 394);
             this.dg_abnmgrid.TabIndex = 4;

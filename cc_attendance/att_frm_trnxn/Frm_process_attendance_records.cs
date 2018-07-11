@@ -150,6 +150,7 @@ namespace cc_attendance.att_frm_trnxn
                 string sql_hrs = "SELECT hrs_in_shift FROM  t00_01attendance_raw_data  "
                              + " WHERE record_seq = " + pc_atr._RowRecord._RecordSeq.ToString();
                 string hrs = LogIn.HR_Connection.GetSingleValue(sql_hrs);
+                
                 mstr_hrs_worked = decimal.Parse(hrs);
             }
             

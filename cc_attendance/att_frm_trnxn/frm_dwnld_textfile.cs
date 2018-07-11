@@ -232,8 +232,6 @@ namespace cc_attendance.att_frm_trnxn
                             }
                             else
                             { MessageBox.Show("File not exists", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error); }
-            
-                            
                         }
                     }
                 
@@ -253,7 +251,7 @@ namespace cc_attendance.att_frm_trnxn
         }
         #endregion 
 
-        public void GetDataFromBrowseTextFileAny(string path)
+        public void GetDataFromBrowseTextFileAny(string path)                                         
         {
             //wait cursor for notify that somthing is happening
             this.Cursor = Cursors.WaitCursor;
@@ -287,7 +285,7 @@ namespace cc_attendance.att_frm_trnxn
                         objWriter = new StreamWriter(fileName);
 
                         //reading text file untile the end
-                        while ((mstr_current_line = st_rdr.ReadLine()) != null)//while start
+                        while ((mstr_current_line = st_rdr.ReadLine()) != null )//while start
                         {
                             //for readuce the cpu usage
                             Application.DoEvents();
@@ -313,6 +311,7 @@ namespace cc_attendance.att_frm_trnxn
                                     mstr_current_line = mstr_current_line.Trim();
                                     mstr_current_line = mstr_current_line.Replace(" ", "");
                                     mstr_current_line = mstr_current_line.Replace("\t", "");
+                                    Console.WriteLine(mstr_current_line);
 
                                    // mstr_current_line = GetOnlyNumbers(mstr_current_line, isnotStable);
 
@@ -328,7 +327,7 @@ namespace cc_attendance.att_frm_trnxn
                                             emp_id = emp_id.PadLeft(10, '0');//des
                                         }
 
-                                        tmp_start = ((Cls_TxtDwonSett)cmb_settings.SelectedItem)._Date_StartPos;
+                                        tmp_start  = ((Cls_TxtDwonSett)cmb_settings.SelectedItem)._Date_StartPos;
                                         tmp_length = ((Cls_TxtDwonSett)cmb_settings.SelectedItem)._Date_Legnth;
                                         clock_date = mstr_current_line.Substring(tmp_start, tmp_length);
 
@@ -422,7 +421,6 @@ namespace cc_attendance.att_frm_trnxn
 
         private string GetOnlyNumbers(string mstr_current_line, bool idis_NotStable)
         {
-           
             char[] num_chars = "0123456789".ToCharArray();
             mstr_rtn_Str_val.Clear();
             new_mstr_current_line = "";
@@ -515,33 +513,35 @@ namespace cc_attendance.att_frm_trnxn
             
             mstr_current_line = mstr_current_line.Trim();
             sp_empdata = mstr_current_line.Split(new char[] { '\t'});
-            try
+            if (mstr_current_line.Trim().Length > 0)   // updated at 02 july 2018 by ruvin... if need lesss remove if condition and else part
             {
-                if (!isNotNumberSet(mstr_current_line))
+                try
                 {
-   
-                    int id_pos = ((Cls_TxtDwonSett)cmb_settings.SelectedItem)._EmpID_Pos;
-                    int date_pos = ((Cls_TxtDwonSett)cmb_settings.SelectedItem)._Date_Pos;
-                    int time_pos = ((Cls_TxtDwonSett)cmb_settings.SelectedItem). _Time_Pos;
-                  
+                    if (!isNotNumberSet(mstr_current_line))
+                    {
 
-                    if (date_pos == time_pos)
-                    {//des
-                        rtn_val = string.Join("", new string[] { sp_empdata[id_pos].PadLeft(mint_empidlen, '0') + string.Join("", sp_empdata[date_pos].Split(str_split)) });
+                        int id_pos = ((Cls_TxtDwonSett)cmb_settings.SelectedItem)._EmpID_Pos;
+                        int date_pos = ((Cls_TxtDwonSett)cmb_settings.SelectedItem)._Date_Pos;
+                        int time_pos = ((Cls_TxtDwonSett)cmb_settings.SelectedItem)._Time_Pos;
+
+
+                        if (date_pos == time_pos)
+                        {//des
+                            rtn_val = string.Join("", new string[] { sp_empdata[id_pos].PadLeft(mint_empidlen, '0') + string.Join("", sp_empdata[date_pos].Split(str_split)) });
+                            Console.WriteLine(rtn_val);
+                            return string.Join("", rtn_val.Split(split_chars));
+                        }
+                        rtn_val = string.Join("", new string[] { sp_empdata[id_pos].PadLeft(mint_empidlen, '0') + string.Join("", sp_empdata[date_pos].Split(str_split)) + string.Join("", sp_empdata[time_pos].Split(str_split)) });
                         Console.WriteLine(rtn_val);
-                        return string.Join("", rtn_val.Split(split_chars));
+                        return rtn_val;
                     }
-                    rtn_val = string.Join("", new string[] { sp_empdata[id_pos].PadLeft(mint_empidlen, '0') + string.Join("", sp_empdata[date_pos].Split(str_split)) + string.Join("", sp_empdata[time_pos].Split(str_split)) });
-                    Console.WriteLine(rtn_val);
-                    return rtn_val;
                 }
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show(ex.Message);
+                catch (Exception ex)
+                {
+                    MessageBox.Show(ex.Message);
 
-            
-                    if ((((Cls_TxtDwonSett)cmb_settings.SelectedItem)._Write_Pos_text)==1)
+
+                    if ((((Cls_TxtDwonSett)cmb_settings.SelectedItem)._Write_Pos_text) == 1)
                     {
                         StreamWriter st_wrter = new StreamWriter(((Cls_TxtDwonSett)cmb_settings.SelectedItem)._Pos_TextPath);
                         st_wrter.WriteLine("postions".PadRight(10, ' ') + "values");
@@ -552,10 +552,27 @@ namespace cc_attendance.att_frm_trnxn
                         }
                         st_wrter.Close();
                     }
-                    
-                
-                
-                return "" ;
+
+
+
+                    return "";
+                }
+            }
+            else
+            {
+                if ((((Cls_TxtDwonSett)cmb_settings.SelectedItem)._Write_Pos_text) == 1)
+                {
+                    StreamWriter st_wrter = new StreamWriter(((Cls_TxtDwonSett)cmb_settings.SelectedItem)._Pos_TextPath);
+                    st_wrter.WriteLine("postions".PadRight(10, ' ') + "values");
+                    for (int i = 0; i < sp_empdata.Length; i++)
+                    {
+                        st_wrter.WriteLine(i.ToString().PadRight(10, ' ') + sp_empdata[i]);
+                        wrtn_intxt = true;
+                    }
+                    st_wrter.Close();
+                }
+
+                return "";
             }
             return rtn_val;
         }

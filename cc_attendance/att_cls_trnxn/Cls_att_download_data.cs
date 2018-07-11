@@ -125,7 +125,7 @@ namespace cc_attendance.att_cls_trnxn
             
             if (File.Exists(text_path))
             {
-                StreamReader st_rdr = new StreamReader(text_path);
+                StreamReader st_rdr = new StreamReader(text_path, Encoding.Default);
                 while((mstr_current_line=st_rdr.ReadLine())!=null)
                 {
                     if (mstr_current_line.Trim().Length > 0 && mstr_current_line.Trim().Length >=22)

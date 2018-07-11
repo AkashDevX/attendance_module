@@ -1059,34 +1059,34 @@ namespace cc_attendance.att_frm_master
         private void txt_nicno_TextChanged(object sender, EventArgs e)
         {
             #region Old
-            //try
-            //{
-            //    if (txt_nicno.Text.Length == 10)
-            //    {
-            //        String[] rs = NIC.Check_NIC(txt_nicno.Text);
-            //        DateTime birth = DateTime.Parse(rs[0]);
-            //        dt_birth.Value = birth;
+            /* try
+                {
+                if (txt_nicno.Text.Length == 10)
+                {
+                    String[] rs = NIC.Check_NIC(txt_nicno.Text);
+                    DateTime birth = DateTime.Parse(rs[0]);
+                   dt_birth.Value = birth;
 
-            //        if (rs[1].ToString() == "Male")
-            //        {
-            //            rdo_male.Checked = true;
-            //        }
-            //        else
-            //        {
-            //            rdo_female.Checked = true;
-            //        }
-            //    }
-            //    else
-            //    {
-            //        DateTime birth = DateTime.Parse("1/1/1999");
-            //        rdo_male.Checked = false;
-            //        rdo_female.Checked = false;
-            //        dt_birth.Value = birth;
-            //    }
-            //}
-            //catch (Exception)
-            //{
-            //}
+                    if (rs[1].ToString() == "Male")
+                   {
+                        rdo_male.Checked = true;
+                   }
+                  else
+                   {
+                        rdo_female.Checked = true;
+                    }
+                }
+               else
+                {
+                    DateTime birth = DateTime.Parse("1/1/1999");
+                   rdo_male.Checked = false;
+                    rdo_female.Checked = false;
+                    dt_birth.Value = birth;
+               }
+            }
+            catch (Exception)
+            {
+            } */
             #endregion
 
             if (txt_nicno.Text.Length == 10 && Char.IsLetter(txt_nicno.Text[9]))
