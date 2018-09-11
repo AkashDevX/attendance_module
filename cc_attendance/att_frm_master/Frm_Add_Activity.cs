@@ -221,6 +221,8 @@ namespace cc_attendance.att_frm_master
         {
             if (e.KeyChar.ToString() != ".") { cls_Events.AllowNumbers(e); }
         }
+
+        
     }
 }
  
