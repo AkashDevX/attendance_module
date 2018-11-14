@@ -1613,9 +1613,10 @@ namespace cc_attendance_test
 
         private void testToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            DatabaseUpdations update = new DatabaseUpdations();
-            update.MdiParent = this;
-            update.Show();
+            
+            string sql = "DECLARE @vvv int EXEC sp_dnld_GetMatchingIn" + "'0000000005'," + "'2016-07-18'," + "'14:00',@vvv OUTPUT";
+            string x = LogIn.HR_Connection.GetSingleValue(sql);
+            Console.WriteLine("output is "+x);
         }
     }
 }

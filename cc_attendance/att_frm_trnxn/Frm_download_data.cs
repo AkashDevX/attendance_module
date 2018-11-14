@@ -66,7 +66,7 @@ namespace cc_attendance.att_frm_trnxn
        
         private void btn_download_Click(object sender, EventArgs e)
         {
-                    Application.DoEvents();
+                    Application.DoEvents(); 
                     
                     //bool dnload_success = false;
                    if (!dbs_synchronised())

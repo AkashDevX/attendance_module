@@ -118,9 +118,20 @@ namespace cc_attendance.att_cls_trnxn
             bool getdata = false;
             int emp_id_length = Cls_settings.GetEmpIDDBLen();
             int next_pos = 0;
-         
+            /*2018 NOV KR: Mods to check the inout, 
+             * if available in the downloaded file. This is available for
+             * 3000TC 0 - IN, 1 - OUT, 4 OT - IN, 5 - OT out
+             */
+            bool mb_inoutchecked = Cls_settings.Get_Setting("INOUTMKD")._Setting_Value=="1";
+            bool m_inmode = false; bool m_outmode = false; bool mbl_ignore = false;
+            string[] m_inchars = Cls_settings.Get_Setting("INCHARS")._Setting_Value.Split(',');
+            string[] m_outchars = Cls_settings.Get_Setting("OUTCHARS")._Setting_Value.Split(',');
+            
 
-            string emp_id = "", clock_time = "", clock_date = "",temp_clock_time1="",temp_clock_time2="";
+            string m_inoutmode = "";
+
+            string emp_id = "", clock_time = "", clock_date = "", temp_clock_time1 = "", temp_clock_time2 = ""; 
+            string temp_clock_time3 = "";
             string text_path = this._Path_To_Download + this._Text_file_Name;
             
             if (File.Exists(text_path))
@@ -128,6 +139,7 @@ namespace cc_attendance.att_cls_trnxn
                 StreamReader st_rdr = new StreamReader(text_path, Encoding.Default);
                 while((mstr_current_line=st_rdr.ReadLine())!=null)
                 {
+                    mbl_ignore = false;
                     if (mstr_current_line.Trim().Length > 0 && mstr_current_line.Trim().Length >=22)
                     {
                         //
@@ -135,75 +147,143 @@ namespace cc_attendance.att_cls_trnxn
                         int tmp_yr = int.Parse("0" + mstr_current_line.Substring(next_pos, 4)); next_pos += 4; //16
                         int tmp_mon = int.Parse("0" + mstr_current_line.Substring(next_pos, 2));next_pos += 2; //18
                         int tmp_day = int.Parse("0" + mstr_current_line.Substring(next_pos, 2)); next_pos += 2; //20 
-               
+                        
                      
                         DateTime dt_dnld_date = new DateTime(tmp_yr, tmp_mon, tmp_day);
-                        //clock_date = mstr_current_line.Substring(10, 8);
                         clock_date = dt_dnld_date.ToShortDateString();
 
                         temp_clock_time1 = mstr_current_line.Substring(next_pos, 2); next_pos += 2;// hr
                         temp_clock_time2 = mstr_current_line.Substring(next_pos, 2); next_pos += 2;// min
+                        temp_clock_time3 = mstr_current_line.Substring(next_pos, 2); next_pos += 2;// seconds
                         clock_time = temp_clock_time1 + ":" + temp_clock_time2;
-
-                        int readMark = GetReadMark(mstr_current_line);
-                        if (readMark == 0) { WithReadMark = false; }
-
-                        //multiclocking
-                        this._Att_rec_in_text = Cls_Attendance_record.GetAttendanceWoClockout(emp_id, this._DnLoadMultiples);
-                        if (this._Att_rec_in_text != null)
+                        // inout mode
+                        if (mb_inoutchecked)
                         {
-                            // update the table if the data new time is within the latest end.
-                            // else insert the record.
-                            int tmp_clock_mins      = int.Parse(temp_clock_time1) * 60 + int.Parse(temp_clock_time2);
-                            DateTime tmp_out_date   = dt_dnld_date.AddMinutes((double)tmp_clock_mins);
-                            string sql = "";
-                            if (dt_dnld_date == this._Att_rec_in_text._ClockInDate || tmp_out_date <= this._Att_rec_in_text.latest_out_time(emp_id, this._Att_rec_in_text._ClockInDate))
-                            {  
-                             /*   //Edited 2018/03/16 Ruvin
-                                Cls_settings setting=null;
-                                setting=Cls_settings.Get_Setting("TMESPAN");
-                                TimeSpan one = Convert.ToDateTime(dt_dnld_date.ToShortDateString() + " " + clock_time) - Tofix;
-                                TimeSpan two = TimeSpan.Parse(setting._Setting_Value);
-                                if (two > one)
+                            m_inmode = false; m_outmode = false;
+                            try{
+                                m_inoutmode = mstr_current_line.Substring(next_pos, 1); next_pos += 1;
+                                foreach (string inc in m_inchars) 
                                 {
-                                    clock_time = "00:00";
+                                    if (m_inoutmode == inc) { m_inmode = true; break; }
                                 }
-                                
-                                //End Edit */
-                                
-                                if (this._DnLoadMultiples)
+                                if (!m_inmode)
                                 {
-                                    sql = " UPDATE t00_01_multi_clockins "
-                                            + "SET  clock_out_time='" + clock_time + "', clock_out_date=convert(datetime,'" + dt_dnld_date.ToShortDateString() + "',102) "
-                                            + " confirmed = '0'" // because, the next days out and prev day would have been extracted abnms
-                                            + "WHERE row_no='" + this._Att_rec_in_text._MultiClockRow + "'";
+                                    foreach (string oc in m_outchars)
+                                    { if (m_inoutmode == oc) { m_outmode = true; break; } }
                                 }
-                                else
-                                {
-                                    sql = " UPDATE t00_01attendance_raw_data "
-                                            + "SET  clock_out_time='" + clock_time + "', clock_out_date=convert(datetime,'" + dt_dnld_date.ToShortDateString() + "',102) "
-                                            + ", confirmed = '0'" // because, the next days out and prev day would have been extracted abnms
-                                           + "  WHERE record_seq='" + this._Att_rec_in_text._RecordSeq + "'";
-                                }
-                                Console.WriteLine(sql);
-                                Cls_Attendance_record.UpdateAttendanceRec(sql, this._Trnxn);
-                                
                             }
-                            else
-                            {
-
-                                //Edited 2018/03/16 Ruvin
-                               // Tofix = Convert.ToDateTime(dt_dnld_date.ToShortDateString() + " " + clock_time);
-                                //End Edit
-                                InsertTextData(emp_id, dt_dnld_date, clock_time, this._DnLoadMultiples);
-                            }
+                            catch (Exception ex) { Console.WriteLine(ex.Message); m_inoutmode = ""; mb_inoutchecked = false; }
                         }
-                        else
+                        // Read Mark
+                        try
+                        {
+                            string readMark = mstr_current_line.Substring(next_pos, 1); next_pos += 1;
+                            WithReadMark = true;
+                        }
+                        catch (Exception ee) { Console.WriteLine(ee.Message); WithReadMark = false; }
+
+                        // check if to be ignored
+                        mbl_ignore = is_duplicate(emp_id, dt_dnld_date, clock_time);
+                        if (!mbl_ignore && !mb_inoutchecked)
+                        {
+                            /* This is the original method
+                             * In this way, the record gets inserted to the latest in without out, and its a nuicense
+                             * this._Att_rec_in_text = Cls_Attendance_record.GetAttendanceWoClockout(emp_id, this._DnLoadMultiples);
+                            if (this._Att_rec_in_text != null) { m_outmode = true; }
+                            else { m_inmode = true; }
+                             */
+                            /* NOV 2018: KR
+                             * check if there is an in record which is less than the max duration in this shift for this clockin.
+                             * if in rec found, then out = true and update 
+                             * if not found, then it is definitely an in record
+                             */
+                            m_inmode = false; m_outmode = false;
+                            int matchingrecseq = getMatchingInrec(emp_id, dt_dnld_date, clock_time);
+                            if (matchingrecseq != 0)
+                            {
+                                m_outmode = true;
+                                update_inrecord(clock_time, dt_dnld_date, matchingrecseq);
+                            }
+                            else { m_inmode = true; }
+                        }
+                        if (!mbl_ignore && m_inmode)
                         {
                             //insert the record for the first time to t00_01attendance_raw_data or multi clockins
                             InsertTextData(emp_id, dt_dnld_date, clock_time, this._DnLoadMultiples);
                         }
+                        if (!mbl_ignore && m_outmode && mb_inoutchecked) // if inout not checked, its already handled
+                        { 
+                            // getmatching in. If found, update, else insert the out
+                            Console.WriteLine("outmode");
+                            int matchingrecseq = getMatchingInrec(emp_id, dt_dnld_date, clock_time);
+                            if (matchingrecseq != 0)
+                            {
+                                update_inrecord(clock_time, dt_dnld_date, matchingrecseq);
+                            }
+                            else { 
+                                // insert outrecord
+                                InsertOutRec(emp_id, dt_dnld_date, clock_time, this._DnLoadMultiples);
+                                
+                            }
+                        }
+                        #region version upto NOV 2018 - delete after 2019
+                        //multiclocking
+                        //this._Att_rec_in_text = Cls_Attendance_record.GetAttendanceWoClockout(emp_id, this._DnLoadMultiples);
+                        //if (this._Att_rec_in_text != null)
+                        //{
+                        //    // update the table if the data new time is within the latest end.
+                        //    // else insert the record.
+                        //    int tmp_clock_mins      = int.Parse(temp_clock_time1) * 60 + int.Parse(temp_clock_time2);
+                        //    DateTime tmp_out_date   = dt_dnld_date.AddMinutes((double)tmp_clock_mins);
+                        //    string sql = "";
+                        //    if (dt_dnld_date == this._Att_rec_in_text._ClockInDate || tmp_out_date <= this._Att_rec_in_text.latest_out_time(emp_id, this._Att_rec_in_text._ClockInDate))
+                        //    {  
+                        //     /*   //Edited 2018/03/16 Ruvin
+                        //        Cls_settings setting=null;
+                        //        setting=Cls_settings.Get_Setting("TMESPAN");
+                        //        TimeSpan one = Convert.ToDateTime(dt_dnld_date.ToShortDateString() + " " + clock_time) - Tofix;
+                        //        TimeSpan two = TimeSpan.Parse(setting._Setting_Value);
+                        //        if (two > one)
+                        //        {
+                        //            clock_time = "00:00";
+                        //        }
+                                
+                        //        //End Edit */
+                                
+                        //        if (this._DnLoadMultiples)
+                        //        {
+                        //            sql = " UPDATE t00_01_multi_clockins "
+                        //                    + "SET  clock_out_time='" + clock_time + "', clock_out_date=convert(datetime,'" + dt_dnld_date.ToShortDateString() + "',102) "
+                        //                    + " confirmed = '0'" // because, the next days out and prev day would have been extracted abnms
+                        //                    + "WHERE row_no='" + this._Att_rec_in_text._MultiClockRow + "'";
+                        //        }
+                        //        else
+                        //        {
+                        //            sql = " UPDATE t00_01attendance_raw_data "
+                        //                    + "SET  clock_out_time='" + clock_time + "', clock_out_date=convert(datetime,'" + dt_dnld_date.ToShortDateString() + "',102) "
+                        //                    + ", confirmed = '0'" // because, the next days out and prev day would have been extracted abnms
+                        //                   + "  WHERE record_seq='" + this._Att_rec_in_text._RecordSeq + "'";
+                        //        }
+                        //        Console.WriteLine(sql);
+                        //        Cls_Attendance_record.UpdateAttendanceRec(sql, this._Trnxn);
+                                
+                        //    }
+                        //    else
+                        //    {
+
+                        //        //Edited 2018/03/16 Ruvin
+                        //       // Tofix = Convert.ToDateTime(dt_dnld_date.ToShortDateString() + " " + clock_time);
+                        //        //End Edit
+                        //        InsertTextData(emp_id, dt_dnld_date, clock_time, this._DnLoadMultiples);
+                        //    }
+                        //}
+                        //else
+                        //{
+                        //    //insert the record for the first time to t00_01attendance_raw_data or multi clockins
+                        //    InsertTextData(emp_id, dt_dnld_date, clock_time, this._DnLoadMultiples);
+                        //}
                         //multi clocking
+                        #endregion
                         this._Trnxn.executeTrnxn();
                     }
                 }
@@ -213,21 +293,53 @@ namespace cc_attendance.att_cls_trnxn
             
             return getdata;
         }
-
-        private int GetReadMark(string value)
+        private bool is_duplicate(string pemp_id, DateTime ptxtdate, string ptxtouttime)
         {
-            int val = 0;
-
-            try
+            bool mdup = false;
+            string sql = "DECLARE @vvv int EXEC sp_dnld_DuplicateFPS" +
+                         "'" + pemp_id + "'," + "'" + ptxtdate + "'," + "'" + ptxtouttime + "',@vvv OUTPUT";
+            Console.WriteLine(sql);
+            string x = LogIn.HR_Connection.GetSingleValue(sql);
+            if (x != null && x.Length > 0)
             {
-              val =  int.Parse("0" + value.Substring(24, 1));
+                mdup = int.Parse(x) ==1;
             }
-            catch(Exception e)
+            return mdup; 
+        }
+        private  int getMatchingInrec(string pemp_id, DateTime poutdate, string pouttime)
+        {
+            int recseq = 0;
+            string sql = "DECLARE @vvv int EXEC sp_dnld_GetMatchingIn" +
+                         "'" + pemp_id + "'," + "'" + poutdate + "'," + "'" + pouttime + "',@vvv OUTPUT";
+            string x = LogIn.HR_Connection.GetSingleValue(sql);
+            if (x != null && x.Length > 0)
             {
-                val = 0;
+                recseq = int.Parse(x);
             }
+            return recseq;
 
-            return val;
+        }
+
+        private void update_inrecord(string pclock_time, DateTime pdt_dnld_date, int precseq)
+        {
+            string sql = "";
+            if (this._DnLoadMultiples)
+            {
+                sql = " UPDATE t00_01_multi_clockins "
+                        + "SET  clock_out_time='" + pclock_time + "', clock_out_date=convert(datetime,'" + pdt_dnld_date.ToShortDateString() + "',102) "
+                        + " confirmed = '0'" // because, the next days out and prev day would have been extracted abnms
+                        + "WHERE row_no='" + precseq + "'";
+            }
+            else
+            {
+                sql = " UPDATE t00_01attendance_raw_data "
+                        + "SET  clock_out_time='" + pclock_time + "', clock_out_date=convert(datetime,'" + pdt_dnld_date.ToShortDateString() + "',102) "
+                        + ", confirmed = '0'" // because, the next days out and prev day would have been extracted abnms
+                       + "  WHERE record_seq='" + precseq + "'";
+            }
+            Console.WriteLine(sql);
+            Cls_Attendance_record.UpdateAttendanceRec(sql, this._Trnxn);
+
         }
 
         public void Archive_text_file()
@@ -321,6 +433,27 @@ namespace cc_attendance.att_cls_trnxn
             this._Att_rec_in_text._EmployeeID = pempid;
             this._Att_rec_in_text._Dbtrnx = this._Trnxn;
             this._Att_rec_in_text.Insert(true, mltClkns,1);//multiclockins
+        }
+        private void InsertOutRec(string pempid, DateTime pclkdate, string pclktime, bool mltClkns)
+        {
+            this._Att_rec_in_text = null;
+            this._Att_rec_in_text = new Cls_Attendance_record();
+            this._Att_rec_in_text._ClockInDate = pclkdate;
+            this._Att_rec_in_text._ClockInTime = "00:00";
+            this._Att_rec_in_text._ClockOutTime = pclktime ;
+            this._Att_rec_in_text._ConfirmState = '0';
+            this._Att_rec_in_text._ClockOutDate = pclkdate;
+
+            mstr_dept_id = cls_employee.Get_EmployeeByID(pempid);
+            if (mstr_dept_id != null)
+            { this._Att_rec_in_text._DepartmentID = mstr_dept_id._Department; }
+            else
+            { this._Att_rec_in_text._DepartmentID = ""; }
+            this._Att_rec_in_text._DownloadId = this._Download_Id;
+            this._Att_rec_in_text._EmployeeID = pempid;
+            this._Att_rec_in_text._Dbtrnx = this._Trnxn;
+            this._Att_rec_in_text.Insert(true, mltClkns, 1);//multiclockins
+
         }
         #endregion
     }

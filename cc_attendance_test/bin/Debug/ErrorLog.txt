@@ -2338,3 +2338,33 @@ The statement has been terminated.
 SQL Stmt : INSERT INTO m01_00employee (emp_id,emp_name,default_shift,dept_id,active,prmState) VALUES ('000803522952','Lankesh Harshana','ST_8.30 ','DEFDEP','1','0')
 
 
+2018-11-14  2:46 AM
+Error : The conversion of a char data type to a datetime data type resulted in an out-of-range datetime value.
+The statement has been terminated.
+SQL Stmt : UPDATE t00_00download_hdr SET downl_date ='0001-01-01 00:00:00' WHERE downl_id ='DDMI20181112162352'
+
+
+2018-11-14  2:51 AM
+Error : The conversion of a char data type to a datetime data type resulted in an out-of-range datetime value.
+The statement has been terminated.
+SQL Stmt : UPDATE t00_00download_hdr SET downl_date ='0001-01-01 00:00:00' WHERE downl_id ='DDMI20181112162352'
+
+
+2018-11-14  2:52 AM
+Error : The conversion of a char data type to a datetime data type resulted in an out-of-range datetime value.
+The statement has been terminated.
+SQL Stmt : UPDATE t00_00download_hdr SET downl_date ='0001-01-01 00:00:00' WHERE downl_id ='DDMI20181112162352'
+
+
+2018-11-14  2:53 AM
+Error : The conversion of a char data type to a datetime data type resulted in an out-of-range datetime value.
+The statement has been terminated.
+SQL Stmt : UPDATE t00_00download_hdr SET downl_date ='0001-01-01 00:00:00' WHERE downl_id ='DDMI20181112162352'
+
+
+2018-11-14  3:47 AM
+Error : The conversion of a char data type to a datetime data type resulted in an out-of-range datetime value.
+The statement has been terminated.
+SQL Stmt : UPDATE t00_00download_hdr SET downl_date ='0001-01-01 00:00:00' WHERE downl_id ='DDMI20181112162352'
+
+
