@@ -204,8 +204,20 @@ namespace cc_attendance.att_cls_trnxn
                                 m_outmode = true;
                                 update_inrecord(clock_time, dt_dnld_date, matchingrecseq);
                             }
-                            else { m_inmode = true; }
-                        }
+                            else 
+                            {
+                                // takes the day's workruls, 
+                                //if the in time for the day-hour diff between shifts > this time, then it is an out without in
+                                // else this is an in record
+                                if (estimated_in(emp_id, dt_dnld_date, clock_time)) { m_inmode = true; }
+                                else 
+                                { 
+                                    // this is an out without an in
+                                    InsertOutRec(emp_id, dt_dnld_date, clock_time, this._DnLoadMultiples);  
+                                }
+                            } 
+
+                         }
                         if (!mbl_ignore && m_inmode)
                         {
                             //insert the record for the first time to t00_01attendance_raw_data or multi clockins
@@ -318,6 +330,18 @@ namespace cc_attendance.att_cls_trnxn
             }
             return recseq;
 
+        }
+        private bool estimated_in(string pemp_id, DateTime poutdate, string pouttime)
+        {
+            bool est_in = false;
+            string sql = "DECLARE @vvv int EXEC sp_dnld_GetMatchingIn" +
+                         "'" + pemp_id + "'," + "'" + poutdate + "'," + "'" + pouttime + "',@vvv OUTPUT";
+            string x = LogIn.HR_Connection.GetSingleValue(sql);
+            if (x != null && x.Length > 0)
+            {
+                est_in = int.Parse(x) == 0;
+            }
+            return est_in;
         }
 
         private void update_inrecord(string pclock_time, DateTime pdt_dnld_date, int precseq)
