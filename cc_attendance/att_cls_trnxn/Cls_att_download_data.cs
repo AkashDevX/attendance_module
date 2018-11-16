@@ -334,8 +334,9 @@ namespace cc_attendance.att_cls_trnxn
         private bool estimated_in(string pemp_id, DateTime poutdate, string pouttime)
         {
             bool est_in = false;
-            string sql = "DECLARE @vvv int EXEC sp_dnld_GetMatchingIn" +
-                         "'" + pemp_id + "'," + "'" + poutdate + "'," + "'" + pouttime + "',@vvv OUTPUT";
+            string sql = "DECLARE @vvv int EXEC sp_dnld_VerifyINOUTmode" +
+                         "'" + pemp_id + "'," + "'" + poutdate + "'," + "'" + pouttime + "',@vvv OUTPUT "+
+                         " SELECT @vvv";
             string x = LogIn.HR_Connection.GetSingleValue(sql);
             if (x != null && x.Length > 0)
             {
