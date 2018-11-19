@@ -135,7 +135,7 @@ namespace cc_attendance.att_frm_trnxn
                 {   bool formatTXT=true;
                     Console.WriteLine(file.FullName);
                     string[] lines = File.ReadAllLines(file.FullName);
-                   // Console.WriteLine(lines.ToString());
+                    Console.WriteLine(lines.ToString());
                     /*foreach (string str in lines)
                     {
                         if (str.Length - 14 >= EidLength )
@@ -155,7 +155,13 @@ namespace cc_attendance.att_frm_trnxn
                                     //formatTXT = false;
                                     writer.WriteLine(str.PadRight(EidLength + 14, '0')); // to allow seconds
                                     writer.Flush();
-                                }  
+                                }
+                                else
+                                {
+                                    writer.WriteLine(str); // to allow seconds
+                                    writer.Flush();
+
+                                }
                                 
                             }
                               writer.Close();
