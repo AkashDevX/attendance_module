@@ -135,14 +135,14 @@ namespace cc_attendance.att_frm_trnxn
                 {   bool formatTXT=true;
                     Console.WriteLine(file.FullName);
                     string[] lines = File.ReadAllLines(file.FullName);
-                    Console.WriteLine(lines.ToString());
-                    foreach (string str in lines)
+                   // Console.WriteLine(lines.ToString());
+                    /*foreach (string str in lines)
                     {
-                        if (str.Length - 14 == EidLength || str.Length - 14 > EidLength)
+                        if (str.Length - 14 >= EidLength )
                         {
                             formatTXT = false;
                         }
-                    }
+                    }*/
                     if (formatTXT)
                     {
                         using (StreamWriter writer = new StreamWriter(file.FullName))
@@ -150,8 +150,13 @@ namespace cc_attendance.att_frm_trnxn
 
                             foreach (string str in lines)
                             {
-                                  writer.WriteLine(str.PadLeft(EidLength + 14, '0'));
+                                if (str.Length - 14 < EidLength)
+                                {
+                                    //formatTXT = false;
+                                    writer.WriteLine(str.PadRight(EidLength + 14, '0')); // to allow seconds
                                     writer.Flush();
+                                }  
+                                
                             }
                               writer.Close();
                         }

@@ -2368,3 +2368,25 @@ The statement has been terminated.
 SQL Stmt : UPDATE t00_00download_hdr SET downl_date ='0001-01-01 00:00:00' WHERE downl_id ='DDMI20181112162352'
 
 
+2018-11-18  12:16 PM
+Error : The INSERT statement conflicted with the FOREIGN KEY constraint "FK__m04_01all__emp_i__2724C5F0". The conflict occurred in database "TimeAttendance", table "dbo.m01_00employee", column 'emp_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m04_01allowance_emp(emp_id,allownace_code,amount_applied,start_from,endby)VALUES('0000007052','BGTAL2011','1000.0000','201811','209912')
+
+
+2018-11-18  12:19 PM
+Error : The INSERT statement conflicted with the FOREIGN KEY constraint "FK__m04_01all__emp_i__2724C5F0". The conflict occurred in database "TimeAttendance", table "dbo.m01_00employee", column 'emp_id'.
+The statement has been terminated.
+SQL Stmt : INSERT INTO m04_01allowance_emp(emp_id,allownace_code,amount_applied,start_from,endby)VALUES('0000007052','BGTAL2011','1000.0000','201811','209912')
+
+
+2018-11-18  2:44 PM
+Error : Invalid object name 'Employee'.
+SQL Stmt : DELETE Employee WHERE emp_id='0000959220'
+
+
+2018-11-18  2:45 PM
+Error : Invalid object name 'Employee'.
+SQL Stmt : DELETE Employee WHERE emp_id='0000007052'
+
+

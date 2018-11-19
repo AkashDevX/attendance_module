@@ -753,6 +753,12 @@ namespace cc_attendance.att_frm_trnxn
                     sql = "INSERT INTO m01_00employee (emp_id,emp_name,default_shift,dept_id,active,prmState) VALUES ('" + temp_empid + "'" + ",'" + txt_emp_name.Text + "','" + ((Cls_Shift)cmb_wrkrule.SelectedItem)._Code + "','DEFDEP','1','0')";
                     c_rec._Dbtrnx.addSqlstmt(sql);
                     c_rec.setToDownload();
+
+                    // insert standard allowances
+                    cls_employee tmp_emp = new cls_employee();
+                    tmp_emp._Code = temp_empid;
+                    tmp_emp.insertallowances(c_rec._Dbtrnx);
+
                     //****updated query                                
                     // update all the records with that employee as unconfirmed and delete from transit table
                     sql = "UPDATE t00_01attendance_raw_data set confirmed='0',dept_id='DEFDEP' WHERE emp_id='" + ds.Tables["tbl_abm"].Rows[mstr_current_row]["emp_id"].ToString() + "'";
