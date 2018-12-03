@@ -72,6 +72,7 @@ namespace cc_attendance.att_frm_trnxn
             ds.Tables["tbl_abm"].Columns.Add("abnormality", typeof(string));
             ds.Tables["tbl_abm"].Columns.Add("wrk_ruleid", typeof(string));
             ds.Tables["tbl_abm"].Columns.Add("downloadid", typeof(string));
+            ds.Tables["tbl_abm"].Columns.Add("att_comment", typeof(string));
         }
 
         void InitializeGrid()
@@ -182,7 +183,7 @@ namespace cc_attendance.att_frm_trnxn
             dg_abnmgrid.Columns.Add(dg_text);
             seq++;
 
-            //work rule id
+            //Download ID
             dg_text = new DataGridViewTextBoxColumn();
             dg_text.HeaderText = "Download Id";
             dg_text.DataPropertyName = "downloadid";
@@ -190,6 +191,16 @@ namespace cc_attendance.att_frm_trnxn
             dg_text.ReadOnly = true;
             dg_abnmgrid.Columns.Add(dg_text);
             seq++;
+
+            //Comments
+            dg_text = new DataGridViewTextBoxColumn();
+            dg_text.HeaderText = "Comment";
+            dg_text.DataPropertyName = "att_comment";
+            dg_text.DisplayIndex = seq;
+            dg_text.ReadOnly = true;
+            dg_abnmgrid.Columns.Add(dg_text);
+            seq++;
+
 
             ds.Tables["tbl_abm"].Clear();
             dg_abnmgrid.DataSource = ds.Tables["tbl_abm"];
@@ -247,6 +258,7 @@ namespace cc_attendance.att_frm_trnxn
                         ds.Tables["tbl_abm"].Rows[row_no]["abnormality"] = att_rec._Abnormality;
                         ds.Tables["tbl_abm"].Rows[row_no]["wrk_ruleid"] = att_rec._Analysed_wkrule;
                         ds.Tables["tbl_abm"].Rows[row_no]["downloadid"] = att_rec._RowRecord._DownloadId;
+                        ds.Tables["tbl_abm"].Rows[row_no]["att_comment"] = att_rec._RowRecord._Comment;
                         if (att_rec._Analysed_wkrule != "")
                         {
                             ds.Tables["tbl_abm"].Rows[row_no]["wrk_rule"] = Cls_WorkRule.GetWorkRuleById(att_rec._Analysed_wkrule)._Description;
@@ -293,6 +305,7 @@ namespace cc_attendance.att_frm_trnxn
             txt_indate.Clear();
             txt_intime.Clear();
             txt_outdate.Clear();
+            txt_comments.Clear();
 
             dtp_indate.Value = DateTime.Today;
             dtp_out.Value = DateTime.Today;
@@ -424,12 +437,15 @@ namespace cc_attendance.att_frm_trnxn
         {
             txt_seq.Text = ds.Tables["tbl_abm"].Rows[mstr_current_row]["sequence"].ToString();
             txt_emp_name.Text = ds.Tables["tbl_abm"].Rows[mstr_current_row]["name"].ToString();
+            txt_comments.Text = ds.Tables["tbl_abm"].Rows[mstr_current_row]["att_comment"].ToString();
 
-            txt_indate.Text = DateTime.Parse(ds.Tables["tbl_abm"].Rows[mstr_current_row]["in_date"].ToString()).Date.ToLongDateString();
+            /*txt_indate.Text = DateTime.Parse(ds.Tables["tbl_abm"].Rows[mstr_current_row]["in_date"].ToString() +" "+ ds.Tables["tbl_abm"].Rows[mstr_current_row]["in_time"].ToString()).Date.ToLongDateString();
             txt_outdate.Text = DateTime.Parse(ds.Tables["tbl_abm"].Rows[mstr_current_row]["out_date"].ToString()).Date.ToLongDateString();
+            */
 
             dtp_indate.Value = DateTime.Parse(ds.Tables["tbl_abm"].Rows[mstr_current_row]["in_date"].ToString()).Date;
             txt_intime.Text = ds.Tables["tbl_abm"].Rows[mstr_current_row]["in_time"].ToString();
+            txt_indate.Text = dtp_indate.Value.Add(Cls_attn_utility_methods.spanduration(txt_intime.Text)).ToString();
 
             Console.WriteLine(ds.Tables["tbl_abm"].Rows[mstr_current_row]["out_date"].ToString());
             DateTime tmp_date = DateTime.Parse(ds.Tables["tbl_abm"].Rows[mstr_current_row]["out_date"].ToString()).Date;
@@ -439,8 +455,10 @@ namespace cc_attendance.att_frm_trnxn
             }
             dtp_out.Value = tmp_date.Date;
             txt_outtime.Text = ds.Tables["tbl_abm"].Rows[mstr_current_row]["out_time"].ToString();
+            
             if (mstr_active_button == "ch_out" && dtp_out.Value.Year < DateTime.Today.Year - 1)
             { dtp_out.Value = DateTime.Parse(ds.Tables["tbl_abm"].Rows[mstr_current_row]["in_date"].ToString()); }
+            txt_outdate.Text = dtp_out.Value.Add(Cls_attn_utility_methods.spanduration(txt_outtime.Text)).ToString();
 
             if (mstr_active_button == "ins_in")
             {
@@ -614,7 +632,7 @@ namespace cc_attendance.att_frm_trnxn
             mstr_active_button = "ch_out";
             if (GetCurrentRow())
             {
-                txt_outdate.ReadOnly = false;
+                //txt_outdate.ReadOnly = false;
                 txt_outtime.ReadOnly = false;
                 dtp_out.Enabled = true;
             }
@@ -628,7 +646,7 @@ namespace cc_attendance.att_frm_trnxn
                 if (mstr_current_row != dg_abnmgrid.Rows.Count - 1)
                 {
                     dtp_out.Enabled = true;
-                    txt_outdate.ReadOnly = false;
+                    //txt_outdate.ReadOnly = false;
                     txt_outtime.ReadOnly = false;
                 }
                 else
@@ -699,6 +717,7 @@ namespace cc_attendance.att_frm_trnxn
                     ds.Tables["tbl_abm"].Rows[mstr_current_row]["wrk_rule"] = ((Cls_WorkRule)cmb_wrkrule.SelectedItem)._Description;
                     ds.Tables["tbl_abm"].Rows[mstr_current_row]["wrk_ruleid"] = ((Cls_WorkRule)cmb_wrkrule.SelectedItem)._Code;
                     ds.Tables["tbl_abm"].Rows[mstr_current_row]["select"] = false;
+                    ds.Tables["tbl_abm"].Rows[mstr_current_row]["att_comment"] = txt_comments.Text;
 
                     ds.AcceptChanges();
 
@@ -727,27 +746,19 @@ namespace cc_attendance.att_frm_trnxn
                     ds.Tables["tbl_abm"].Rows[mstr_current_row]["in_date"] = dtp_indate.Value;
                     ds.Tables["tbl_abm"].Rows[mstr_current_row]["in_time"] = txt_intime.Text;
                     ds.Tables["tbl_abm"].Rows[mstr_current_row]["select"] = false;
+                    ds.Tables["tbl_abm"].Rows[mstr_current_row]["att_comment"] = txt_comments.Text;
                     ds.AcceptChanges();
                     addtotransaction(false, mstr_current_row, 1);
                     ExecuteTransaction(c_rec, "TRTSS", "TRSU");
                     #endregion
                 }
-                /*   else if (mstr_active_button == "ch_in")
-                   {
-                       #region ch_in
-                       ds.Tables["tbl_abm"].Rows[mstr_current_row]["in_date"] = dtp_indate.Value;
-                       ds.Tables["tbl_abm"].Rows[mstr_current_row]["in_time"] = txt_intime.Text;
-                       ds.Tables["tbl_abm"].Rows[mstr_current_row]["select"] = false;
-                       ds.AcceptChanges();
-                       addtotransaction(false, mstr_current_row, 1);
-                       ExecuteTransaction(c_rec, "TRTSS", "TRSU");
-                       #endregion
-                   }       */
+
                 else if (mstr_active_button == "quick_add")
                 {
                     #region     quick add employee
                     ds.Tables["tbl_abm"].Rows[mstr_current_row]["select"] = false;
                     string temp_empid = ds.Tables["tbl_abm"].Rows[mstr_current_row]["emp_id"].ToString();
+                    
                     temp_empid = Cls_attn_utility_methods.convert_empid_format(temp_empid);
                     // insert the record to the attendance db
                     sql = "INSERT INTO m01_00employee (emp_id,emp_name,default_shift,dept_id,active,prmState) VALUES ('" + temp_empid + "'" + ",'" + txt_emp_name.Text + "','" + ((Cls_Shift)cmb_wrkrule.SelectedItem)._Code + "','DEFDEP','1','0')";
@@ -761,7 +772,7 @@ namespace cc_attendance.att_frm_trnxn
 
                     //****updated query                                
                     // update all the records with that employee as unconfirmed and delete from transit table
-                    sql = "UPDATE t00_01attendance_raw_data set confirmed='0',dept_id='DEFDEP' WHERE emp_id='" + ds.Tables["tbl_abm"].Rows[mstr_current_row]["emp_id"].ToString() + "'";
+                    sql = "UPDATE t00_01attendance_raw_data set confirmed='0',dept_id='DEFDEP', att_comment='" + txt_comments.Text + "'  WHERE emp_id='" + ds.Tables["tbl_abm"].Rows[mstr_current_row]["emp_id"].ToString() + "'";
                     c_rec._Dbtrnx.addSqlstmt(sql);
 
                     sql = "DELETE t00_01attendance_transit WHERE emp_id='" + ds.Tables["tbl_abm"].Rows[mstr_current_row]["emp_id"].ToString() + "'";
@@ -801,6 +812,7 @@ namespace cc_attendance.att_frm_trnxn
                         ds.Tables["tbl_abm"].Rows[cur_row + 1]["wrk_ruleid"] = mstr_wrkruleid;
                         ds.Tables["tbl_abm"].Rows[cur_row + 1]["wrk_rule"] = Cls_WorkRule.GetWorkRuleById(mstr_wrkruleid)._Description;
                         ds.Tables["tbl_abm"].Rows[cur_row + 1]["downloadid"] = ds.Tables["tbl_abm"].Rows[cur_row]["downloadid"].ToString();
+                        ds.Tables["tbl_abm"].Rows[mstr_current_row]["att_comment"] = txt_comments.Text;
 
                         ds.Tables["tbl_abm"].AcceptChanges();
                     }
@@ -1016,12 +1028,14 @@ namespace cc_attendance.att_frm_trnxn
                     c_rec._ClockInTime = ds.Tables["tbl_abm"].Rows[cur_row]["in_time"].ToString();
                     c_rec._ClockOutDate = DateTime.Parse(ds.Tables["tbl_abm"].Rows[cur_row]["out_date"].ToString());
                     c_rec._ClockOutTime = ds.Tables["tbl_abm"].Rows[cur_row]["out_time"].ToString();
+                    c_rec._Comment = ds.Tables["tbl_abm"].Rows[cur_row]["att_comment"].ToString();
 
                     sql = "UPDATE t00_01attendance_raw_data "
                        + "SET clock_out_date='" + DateTime.Parse(ds.Tables["tbl_abm"].Rows[cur_row]["out_date"].ToString())
                        + "', clock_out_time='" + ds.Tables["tbl_abm"].Rows[cur_row]["out_time"].ToString()
                        + "', clock_in_time='" + ds.Tables["tbl_abm"].Rows[cur_row]["in_time"].ToString()
-                       + "' ,clock_in_date='" + DateTime.Parse(ds.Tables["tbl_abm"].Rows[cur_row]["in_date"].ToString()) + "'"
+                       + "' ,clock_in_date='" + DateTime.Parse(ds.Tables["tbl_abm"].Rows[cur_row]["in_date"].ToString())
+                       + "' ,att_comment='" + ds.Tables["tbl_abm"].Rows[cur_row]["att_comment"].ToString() + "'"
                        + " WHERE record_seq=" + c_rec._RecordSeq;
                     c_rec.Update(sql);
 
@@ -1324,7 +1338,7 @@ namespace cc_attendance.att_frm_trnxn
                 dtp_indate.Enabled = true;
                 dtp_out.Enabled = true;
                 txt_intime.ReadOnly = false;
-                txt_outdate.ReadOnly = false;
+                //txt_outdate.ReadOnly = false;
                 txt_outtime.ReadOnly = false;
             }
 

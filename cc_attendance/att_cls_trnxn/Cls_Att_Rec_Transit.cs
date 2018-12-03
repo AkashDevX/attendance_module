@@ -249,8 +249,8 @@ namespace cc_attendance.att_cls_trnxn
             //string sql = "Select record_seq,emp_id,work_rule,abnormality from t00_01attendance_transit "
             //            + "where abnormality='" + abnormility + "' GROUP by emp_id,abnormality,work_rule,record_seq";
 
-            string sql = "Select record_seq,emp_id,work_rule,abnormality from t00_01attendance_transit "
-                     + "where abnormality='" + abnormility + "' GROUP by emp_id,abnormality,work_rule,record_seq";         
+            string sql = "Select tr.record_seq,tr.emp_id,tr.work_rule,tr.abnormality from t00_01attendance_transit tr "   
+                     + "where tr.abnormality='" + abnormility + "' GROUP by tr.emp_id,tr.abnormality,tr.work_rule,tr.record_seq";         
             
             
             if (abnormility == "")

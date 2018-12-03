@@ -65,6 +65,7 @@ namespace cc_attendance.att_frm_trnxn
             this.label4 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
             this.txt_emp_ids = new System.Windows.Forms.TextBox();
+            this.txt_comments = new System.Windows.Forms.TextBox();
             ((System.ComponentModel.ISupportInitialize)(this.dg_abnmgrid)).BeginInit();
             this.groupBox1.SuspendLayout();
             this.groupBox2.SuspendLayout();
@@ -126,6 +127,7 @@ namespace cc_attendance.att_frm_trnxn
             // 
             // groupBox1
             // 
+            this.groupBox1.Controls.Add(this.txt_comments);
             this.groupBox1.Controls.Add(this.btn_clear);
             this.groupBox1.Controls.Add(this.dtp_indate);
             this.groupBox1.Controls.Add(this.dtp_out);
@@ -150,7 +152,7 @@ namespace cc_attendance.att_frm_trnxn
             // 
             this.btn_clear.Enabled = false;
             this.btn_clear.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btn_clear.Location = new System.Drawing.Point(632, 75);
+            this.btn_clear.Location = new System.Drawing.Point(700, 75);
             this.btn_clear.Name = "btn_clear";
             this.btn_clear.Size = new System.Drawing.Size(75, 23);
             this.btn_clear.TabIndex = 13;
@@ -177,7 +179,7 @@ namespace cc_attendance.att_frm_trnxn
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(734, 46);
+            this.label3.Location = new System.Drawing.Point(731, 46);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(36, 13);
             this.label3.TabIndex = 10;
@@ -186,7 +188,7 @@ namespace cc_attendance.att_frm_trnxn
             // btn_exit
             // 
             this.btn_exit.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btn_exit.Location = new System.Drawing.Point(713, 75);
+            this.btn_exit.Location = new System.Drawing.Point(781, 75);
             this.btn_exit.Name = "btn_exit";
             this.btn_exit.Size = new System.Drawing.Size(75, 23);
             this.btn_exit.TabIndex = 9;
@@ -198,7 +200,7 @@ namespace cc_attendance.att_frm_trnxn
             // 
             this.btn_cancel.Enabled = false;
             this.btn_cancel.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btn_cancel.Location = new System.Drawing.Point(551, 75);
+            this.btn_cancel.Location = new System.Drawing.Point(783, 44);
             this.btn_cancel.Name = "btn_cancel";
             this.btn_cancel.Size = new System.Drawing.Size(75, 23);
             this.btn_cancel.TabIndex = 8;
@@ -210,7 +212,7 @@ namespace cc_attendance.att_frm_trnxn
             // 
             this.btn_save.Enabled = false;
             this.btn_save.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btn_save.Location = new System.Drawing.Point(470, 75);
+            this.btn_save.Location = new System.Drawing.Point(619, 75);
             this.btn_save.Name = "btn_save";
             this.btn_save.Size = new System.Drawing.Size(75, 23);
             this.btn_save.TabIndex = 7;
@@ -232,7 +234,7 @@ namespace cc_attendance.att_frm_trnxn
             // txt_outdate
             // 
             this.txt_outdate.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txt_outdate.Location = new System.Drawing.Point(33, 75);
+            this.txt_outdate.Location = new System.Drawing.Point(168, 78);
             this.txt_outdate.Name = "txt_outdate";
             this.txt_outdate.ReadOnly = true;
             this.txt_outdate.Size = new System.Drawing.Size(168, 20);
@@ -253,12 +255,12 @@ namespace cc_attendance.att_frm_trnxn
             // txt_indate
             // 
             this.txt_indate.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txt_indate.Location = new System.Drawing.Point(207, 75);
+            this.txt_indate.Location = new System.Drawing.Point(33, 78);
             this.txt_indate.Name = "txt_indate";
             this.txt_indate.ReadOnly = true;
             this.txt_indate.Size = new System.Drawing.Size(129, 20);
             this.txt_indate.TabIndex = 3;
-            this.txt_indate.Text = "in date";
+            this.txt_indate.Text = "In Date";
             // 
             // cmb_wrkrule
             // 
@@ -474,6 +476,13 @@ namespace cc_attendance.att_frm_trnxn
             this.txt_emp_ids.TabIndex = 10;
             this.txt_emp_ids.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txt_emp_ids_KeyDown);
             // 
+            // txt_comments
+            // 
+            this.txt_comments.Location = new System.Drawing.Point(342, 78);
+            this.txt_comments.Name = "txt_comments";
+            this.txt_comments.Size = new System.Drawing.Size(271, 20);
+            this.txt_comments.TabIndex = 14;
+            // 
             // Frm_resolve_abnms
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -543,5 +552,6 @@ namespace cc_attendance.att_frm_trnxn
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.TextBox txt_emp_ids;
         private System.Windows.Forms.Button btn_Chn_InOut;
+        private System.Windows.Forms.TextBox txt_comments;
     }
 }
