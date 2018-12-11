@@ -9,10 +9,10 @@ namespace cc_attendance
         public cls_atver()
         {
         }
-        public string ver = "10.4.2";
+        public string ver = "10.4.2a";
         public string get_ver_des()
         {
-            string ver_des = ver + ": Released on 2018-11-14 -Data download with IN OUT mark and intelligent identification of int/out ";
+            string ver_des = ver + ": Released on 2018-12-11 -Abnormality Resolving to provide a comment ";
             return ver_des;
         }
         public string att_ver_history()
@@ -64,35 +64,37 @@ namespace cc_attendance
                                 " Abesenteeism report, Employee Allownaces reports through emp rec and allowance\n" +
                                 " Ability to change the un confirmed payroll with changing the variable allowance and dedxns" +
                                 " Roster\n" +
-                                " 5.0c Released in FEb 17 2012\n"+
-                                "ver + 5.0e 2012-02-23 New reports for taking counts of bnormalities and Master data\n"+
-                                "ver 5.0f - 2012-03-15  improvements to reports and the abnormality cecking\n"+
-                                "ver 5.0g - 2012-03-20  improvements to reports and the abnormality cecking"+
-                                "ver 5.0h - improvements to attendance confirmation\n"+
-                                "ver 5.1a - inclusion of OT hour calculation into processing\n"+
+                                " 5.0c Released in FEb 17 2012\n" +
+                                "ver + 5.0e 2012-02-23 New reports for taking counts of bnormalities and Master data\n" +
+                                "ver 5.0f - 2012-03-15  improvements to reports and the abnormality cecking\n" +
+                                "ver 5.0g - 2012-03-20  improvements to reports and the abnormality cecking" +
+                                "ver 5.0h - improvements to attendance confirmation\n" +
+                                "ver 5.1a - inclusion of OT hour calculation into processing\n" +
                                 "Released on 26th April 2012 - Inclusion of job cat, perm state and designation into the processed data\n" +
                                 "5.1c - Released on 4th May to ignore duplicated depts in Pro att recs\n" +
-                                "5.2  - Fixed an error which is in the Master Information forms, added new fields for adding opening balance and account details to the employee form. \n" + 
+                                "5.2  - Fixed an error which is in the Master Information forms, added new fields for adding opening balance and account details to the employee form. \n" +
                                 "Also improvemnts to download data from text files which are downloaded from any attendance machine, \n Released on 2012-05-28" +
                                 "5.3 Process Att records, getting the max duration, generate monthly summ sql corrected Facility to define settings for data read for each machine" +
                                 "Released on 2012-08-14 - Added facility to insert the payment mode of employees \n" +
                                 "7.0 - Added the facility to insert Roster data by using an Excel Sheet importing program " +
-                                "Released on 2013-01-18."+
+                                "Released on 2013-01-18." +
                                 "7.0a - Released on 2013-01-24 - Roster import improved, Holiday cal improved" +
-                                "7.2 Released on 2013-02-18 - Resolve abnormalities to search by employee ID "+
-                                "7.3 - Modifications to time card feature, new facility to record DOB of employee"+
-                                "7.4 - easy roster"+
-                                "7.5 - Roster - to allow delete employees from a particular roster date, and re-set the confirmation status in rawdata"+
-                                "7.7 - Released on 1st Aug 2014 - Improvement to employee master form - contact & email swapping\n"+
-                                "8.3 - Released on 2016-08-01 -Improvements to downloads to select the settings file\n"+
-                                "8.4 - Released on 2016-09-30 -Improvement to holiday types and selection of cover days \n"+
-                                "8.5 - Released on 2016-12-14 -Extended the emp id length to have 15 characters \n" + "Modifications to log data extractor Version 3"+
-                                "8.5a - Released on 2017-06-30 Restricts modification to salaries if not admin - interim solution "+
-                                "8.6 - Released on 2017-08-02 Salary modification restriction to selected user\n NIC information calculator as a separate class object"+
-                                "8.7 - Released on 2017-08-011 -AC121 Download option, 12 Character ID length through settings "+
-                                "8.8 - Released on 2017-09-21 -User defined fields, Inout time CSV upload "+
-                                "10.2 - Released on 2018-05-17 -resolve abnormalities, Data upload 10 ,12 digit issue,occ form "+
-                                "10.4.2 - Released on 2018-11-14 -Data download with IN OUT mark and intelligent identification of int/out "; ; 
+                                "7.2 Released on 2013-02-18 - Resolve abnormalities to search by employee ID " +
+                                "7.3 - Modifications to time card feature, new facility to record DOB of employee" +
+                                "7.4 - easy roster" +
+                                "7.5 - Roster - to allow delete employees from a particular roster date, and re-set the confirmation status in rawdata" +
+                                "7.7 - Released on 1st Aug 2014 - Improvement to employee master form - contact & email swapping\n" +
+                                "8.3 - Released on 2016-08-01 -Improvements to downloads to select the settings file\n" +
+                                "8.4 - Released on 2016-09-30 -Improvement to holiday types and selection of cover days \n" +
+                                "8.5 - Released on 2016-12-14 -Extended the emp id length to have 15 characters \n" + "Modifications to log data extractor Version 3" +
+                                "8.5a - Released on 2017-06-30 Restricts modification to salaries if not admin - interim solution " +
+                                "8.6 - Released on 2017-08-02 Salary modification restriction to selected user\n NIC information calculator as a separate class object" +
+                                "8.7 - Released on 2017-08-011 -AC121 Download option, 12 Character ID length through settings " +
+                                "8.8 - Released on 2017-09-21 -User defined fields, Inout time CSV upload " +
+                                "10.2 - Released on 2018-05-17 -resolve abnormalities, Data upload 10 ,12 digit issue,occ form " +
+                                "10.4.2 - Released on 2018-11-14 -Data download with IN OUT mark and intelligent identification of int/out " +
+                                "10.4.2a - Released on 2018-12-11 -Abnormality Resolving to provide a comment ";
+ 
                                      /*
                                      * "in version 4.5 Modify Payroll working details and keep state\n"+ 
                                      * "of payroll process.view emp image on Employee report and modify EPF report\n";
